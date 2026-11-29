@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-24T23:03:16+00:00",
+ "fecha": "2026-11-29T11:29:50+00:00",
  "configuracion": "5248bb54f469",
  "publicada": true,
  "capturas": 1,
@@ -10,5 +10,6 @@
  "hasta": "2019-09-30",
  "sin_explicar": 0,
  "faltan": [],
- "anteriores": 0
+ "anteriores": 0,
+ "fuentes": "portada|"
 }
