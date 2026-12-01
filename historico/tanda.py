@@ -14,7 +14,7 @@ import subprocess
 import time
 
 from . import RAIZ, configuracion
-from . import cadena, capturas, coherencia, faltantes, reedicion
+from . import cadena, capturas, coherencia, commoncrawl, faltantes, reedicion
 
 ESTADO = RAIZ / "estado"
 INFORMES = RAIZ / "coherencia"
@@ -30,8 +30,10 @@ def leer_estado(clave: str) -> dict | None:
 
 def fuentes_de(doc: dict) -> str:
     """De dónde salen las versiones del documento según lo declarado: cómo se
-    fechan sus capturas y si cuenta con la edición para móvil."""
-    return f"{capturas.fechada_por(doc['clave'])}|{doc.get('movil', '')}"
+    fechan sus capturas, si cuenta con la edición para móvil y cuántos
+    registros de Common Crawl tiene."""
+    propios = len(commoncrawl.del_documento(doc.get("archivos", "")))
+    return f"{capturas.fechada_por(doc['clave'])}|{doc.get('movil', '')}" + (f"|cc{propios}" if propios else "")
 
 
 def sin_intentar() -> list[dict]:

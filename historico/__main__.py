@@ -4,7 +4,7 @@ import pathlib
 import sys
 
 from . import RAIZ, documento
-from . import almacen, cadena, capturas, coherencia, declarar, reedicion, tanda
+from . import almacen, cadena, capturas, coherencia, commoncrawl, declarar, reedicion, tanda
 
 EXTRACTOR = {"constitucion": "constitucion-extractor", "federal": "fiscal-extractor"}
 
@@ -54,7 +54,15 @@ def main(argv=None) -> int:
     sp.add_argument("--capturas", default=RAIZ / "capturas", type=pathlib.Path)
     sp.add_argument("--minutos", default=240, type=int)
 
+    sp = sub.add_parser("commoncrawl", help="rehace el registro de lo que Common Crawl guarda y Wayback no")
+    sp.add_argument("--capturas", default=RAIZ / "capturas", type=pathlib.Path)
+
     args = p.parse_args(argv)
+    if args.orden == "commoncrawl":
+        capturas.listar(".*", args.capturas / "_cdx.txt")
+        en_wayback = {l.split()[-1] for l in (args.capturas / "_cdx.txt").read_text().splitlines() if l.strip()}
+        print(f"{commoncrawl.sondear(args.capturas / '_cc', en_wayback)} registros de Common Crawl")
+        return 0
     if args.orden == "almacen":
         r = almacen.copiar(args.capturas, args.minutos)
         print(json.dumps(r, ensure_ascii=False))

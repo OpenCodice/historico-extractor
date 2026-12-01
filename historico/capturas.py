@@ -15,12 +15,12 @@ import urllib.request
 
 import pdfplumber
 
-from . import MANIFIESTOS, almacen, configuracion
+from . import MANIFIESTOS, almacen, commoncrawl, configuracion
 
 CDX = "https://web.archive.org/cdx/search/cdx"
 CARPETA_PDF = "diputados.gob.mx/LeyesBiblio/pdf/"
 CARPETA_MOVIL = "diputados.gob.mx/LeyesBiblio/pdf_mov/"
-COLUMNAS = ("archivo", "captura", "url", "sha256", "bytes", "version", "paginas", "origen", "fechada_por")
+COLUMNAS = ("archivo", "captura", "url", "sha256", "bytes", "version", "paginas", "origen", "fechada_por", "registro")
 NOTA_DOF = re.compile(r"DOF (\d{2})-(\d{2})-\s?(\d{4})")
 PORTADA = re.compile(
     r"[ÚU]ltimas?\s+[Rr]eformas?\s+(?:publicadas?\s+)?(?:en\s+el\s+)?(?:DOF|D\.O\.F\.)?"
@@ -141,13 +141,27 @@ def es_movil(fila: dict) -> bool:
     return "/pdf_mov/" in fila.get("url", "")
 
 
+def fuente(fila: dict) -> str:
+    """La dirección pública de la que se puede volver a bajar la captura."""
+    if fila.get("registro"):
+        return commoncrawl.direccion(fila["registro"])
+    return f"https://web.archive.org/web/{fila['captura']}id_/{fila['url']}"
+
+
+def _de_origen(fila: dict) -> bytes | None:
+    if fila.get("registro"):
+        return commoncrawl.bajar(fila["registro"])
+    return _bajar(fuente(fila))
+
+
 def descargar(clave: str, patron: str, destino: pathlib.Path, capturas=None,
               movil: str | None = None) -> list[dict]:
     """Deja el manifiesto al día: baja y fecha las capturas que aún no están
     en él. Las ya registradas no se vuelven a pedir (`asegurar` las trae si
     hacen falta). Se puede relanzar. `movil`: el patrón del nombre de la edición para
     móvil de la ley, que la Cámara publica en otra carpeta desde 2019 y se
-    archivó en otros días que el PDF principal."""
+    archivó en otros días que el PDF principal. A las de Wayback se suman los
+    registros de Common Crawl del documento (`commoncrawl.tsv`)."""
     destino.mkdir(parents=True, exist_ok=True)
     filas = {f["archivo"]: f for f in leer_manifiesto(clave)}
     modo = fechada_por(clave)
@@ -155,8 +169,10 @@ def descargar(clave: str, patron: str, destino: pathlib.Path, capturas=None,
         capturas = listar(patron, destino.parent / "_cdx.txt")
         if movil:
             capturas += listar(movil, destino.parent / "_cdx_movil.txt", CARPETA_MOVIL)
-    for ts, url in capturas:
-        archivo = f"{ts}_{url.rsplit('/', 1)[-1]}"
+        capturas += [(r["captura"], r["url"], commoncrawl.lugar(r)) for r in commoncrawl.del_documento(patron)]
+    for ts, url, *resto in capturas:
+        registro = resto[0] if resto else ""
+        archivo = f"{ts}_{'cc_' if registro else ''}{url.rsplit('/', 1)[-1]}"
         ruta = destino / archivo
         # Una portada de la que no se leyó cuándo se publicó la ley se vuelve
         # a leer: sin ese dato sus capturas se mezclan con las de otra ley.
@@ -164,7 +180,7 @@ def descargar(clave: str, patron: str, destino: pathlib.Path, capturas=None,
                 and (filas[archivo].get("fechada_por") or "portada") == modo:
             continue
         if not ruta.exists():
-            datos = _bajar(f"https://web.archive.org/web/{ts}id_/{url}")
+            datos = _de_origen({"captura": ts, "url": url, "registro": registro})
             if datos is None:
                 continue
             ruta.write_bytes(datos)
@@ -175,7 +191,7 @@ def descargar(clave: str, patron: str, destino: pathlib.Path, capturas=None,
         filas[archivo] = {"archivo": archivo, "captura": ts, "url": url,
                           "sha256": hashlib.sha256(datos).hexdigest(), "bytes": len(datos),
                           "version": version, "paginas": paginas, "origen": origen,
-                          "fechada_por": modo}
+                          "fechada_por": modo, "registro": registro}
         escribir_manifiesto(clave, list(filas.values()))
     return list(filas.values())
 
@@ -188,9 +204,9 @@ def asegurar(fila: dict, destino: pathlib.Path) -> pathlib.Path:
         # Primero la copia propia: no depende de Wayback ni de su ritmo.
         datos = almacen.traer(fila["sha256"])
         if datos is None:
-            datos = _bajar(f"https://web.archive.org/web/{fila['captura']}id_/{fila['url']}")
+            datos = _de_origen(fila)
             if datos is None or hashlib.sha256(datos).hexdigest() != fila["sha256"]:
-                raise RuntimeError(f"{fila['archivo']}: ni el almacén ni Wayback entregan la captura registrada")
+                raise RuntimeError(f"{fila['archivo']}: ni el almacén ni su archivo entregan la captura registrada")
             almacen.guardar(datos)
             time.sleep(PAUSA)
         destino.mkdir(parents=True, exist_ok=True)
@@ -211,11 +227,19 @@ def _bajar(url: str) -> bytes | None:
     return None
 
 
+def _rango(fila: dict) -> int:
+    """Qué captura se prefiere para una misma versión: el PDF principal de
+    Wayback, luego el de Common Crawl y al final la edición para móvil."""
+    return 2 if es_movil(fila) else 1 if fila.get("registro") else 0
+
+
 def versiones(clave: str) -> dict[str, dict]:
     """Versión → su captura más reciente: la Cámara corrige erratas y notas
     sin cambiar la fecha de la portada, y la última captura las trae. La
     edición para móvil solo entra en las versiones sin captura del PDF
-    principal: es el mismo texto con otros renglones. Solo
+    principal: es el mismo texto con otros renglones. Un registro de Common
+    Crawl, que sí es el PDF principal, entra cuando Wayback no tiene esa
+    versión: así sumarlo nunca cambia de qué captura sale una ya publicada. Solo
     cuentan las capturas de la ley vigente: las de otra con otro día de
     publicación son de la ley que esta abrogó. Las versiones declaradas en
     `versiones_fuera` no entran: su lectura no es fiel al PDF."""
@@ -223,8 +247,8 @@ def versiones(clave: str) -> dict[str, dict]:
     vigente = next((f["origen"] for f in reversed(filas) if f.get("origen")), "")
     elegidas = {}
     for f in filas:
-        principal = f["version"] in elegidas and not es_movil(elegidas[f["version"]])
-        if f.get("origen", "") in ("", vigente) and not (es_movil(f) and principal):
+        actual = elegidas.get(f["version"])
+        if f.get("origen", "") in ("", vigente) and (actual is None or _rango(f) <= _rango(actual)):
             elegidas[f["version"]] = f
     fuera = configuracion().get("versiones_fuera", {}).get(clave, {})
     return dict(sorted((v, f) for v, f in elegidas.items() if v not in fuera))

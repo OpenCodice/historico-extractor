@@ -18,7 +18,7 @@ import shutil
 import subprocess
 
 from . import configuracion
-from .capturas import asegurar, versiones
+from .capturas import asegurar, fuente, versiones
 
 # Identidad fija: con ella, las mismas capturas y el mismo extractor dan los
 # mismos hashes a quien regenere la rama.
@@ -166,7 +166,7 @@ def mensaje(doc: dict, fila: dict, extractor_sha: str, cambios: dict | None) -> 
     for estado, nombre in (("A", "Adicionados"), ("M", "Modificados"), ("D", "Retirados")):
         if cambios and cambios[estado]:
             lineas.append(f"Articulos-{nombre}: {', '.join(cambios[estado])}")
-    lineas += [f"Fuente: https://web.archive.org/web/{fila['captura']}id_/{fila['url']}",
+    lineas += [f"Fuente: {fuente(fila)}",
                f"Fuente-Sha256: {fila['sha256']}",
                f"Extractor: {REPO_DE[doc['extractor']]}@{extractor_sha}",
                f"Configuracion: {sello_de_configuracion(doc['clave'])}"]

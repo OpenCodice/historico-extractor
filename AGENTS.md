@@ -33,6 +33,7 @@ Publicacion).
 |---|---|
 | `documentos.json` | Los documentos declarados (clave, extractor, nombres de archivo que ha tenido su PDF) y los encabezados de página de los formatos antiguos. |
 | `historico/capturas.py` | Lista en el CDX de Wayback las capturas distintas del PDF, las baja a `capturas/` (fuera de git) y lee de cada portada su «Última reforma». Deja `manifiestos/<clave>.tsv`, que sí se versiona: es la procedencia. |
+| `historico/commoncrawl.py`, `commoncrawl.tsv` | Los PDF de LeyesBiblio que guarda Common Crawl y Wayback no: el registro (archivo WARC, posición y longitud de cada uno) y cómo se bajan. Ver «Versiones que faltan». |
 | `historico/declarar.py` | Declara en `documentos.json` las leyes federales del registro vigente (`leyes-federales/fuentes.json`), con el número que tuvo su PDF antes de nombrarse por sigla; lo saca de los índices de LeyesBiblio archivados. |
 | `historico/cadena.py` | Por cada versión, en orden: extrae, pasa las compuertas del extractor y hace el commit en la rama del documento, fechado el día del DOF. Continúa una rama a medias si es prefijo del plan con el mismo extractor. |
 | `historico/coherencia.py` | La compuerta de la cadena (ver abajo). |
@@ -95,8 +96,19 @@ cada ley con ese archivo por el índice de LeyesBiblio (`movil` en
 `documentos.json`) y sus capturas entran al manifiesto; una de ellas hace
 versión solo cuando no hay captura del PDF principal con esa fecha.
 
+Common Crawl guarda unos cuantos PDF de LeyesBiblio que Wayback no tiene.
+`commoncrawl.tsv` registra los que sirven: PDF completos (Common Crawl corta
+los grandes, y un registro solo entra si trae tantos bytes como declaró el
+servidor) de documentos declarados, con un contenido que Wayback no guarda.
+Entran al manifiesto de su documento con su lugar en la columna `registro`
+y hacen versión solo cuando Wayback no tiene esa fecha. `python -m historico
+commoncrawl` rehace el registro recorriendo todos los índices; se corre a
+mano, de vez en cuando: los rastreos nuevos casi nunca traen algo que
+Wayback no tenga.
+
 Cuando cambia de dónde salen las versiones de un documento (se declara
-`version_por_notas` o su edición para móvil), la tanda sin claves lo vuelve a
+`version_por_notas` o su edición para móvil, o gana registros de Common
+Crawl), la tanda sin claves lo vuelve a
 tomar como si no se hubiera intentado: su estado guarda las fuentes con que
 se hizo (`fuentes`) y declara trabajo pendiente mientras alguna difiera.
 
@@ -208,6 +220,12 @@ Fuente-Sha256: …
 Extractor: OpenCodice/fiscal-extractor@<sha>
 Configuracion: <huella de lo declarado en documentos.json>
 ```
+
+En una versión que sale de Common Crawl, `Fuente` es la dirección de su
+registro con el rango de bytes que ocupa:
+`https://data.commoncrawl.org/<archivo>#bytes=<desde>-<hasta>`. El registro
+es la respuesta del servidor comprimida; `Fuente-Sha256` es el del PDF que
+trae dentro.
 
 Los commits van firmados como «OpenCodice», con una identidad fija, para
 que regenerar una rama con las mismas capturas y el mismo extractor dé los
