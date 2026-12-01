@@ -73,9 +73,9 @@
  },
  {
   "desde": "2008-07-24",
-  "hasta": "2010-04-28",
+  "hasta": "2009-11-27",
   "fuente_antes": "820696b795ae58279b7286b47ba2d8dba528d4958a595f51ec3573f231f88af5",
-  "fuente_despues": "1eb678e8c505ba410007f3f992f881684d04dff0a6f2ea83bbf5752693dceb09",
+  "fuente_despues": "08b645a3d7876ad27f832a51665cc835a259113226e5c19586ef385794ab7488",
   "pendientes": [],
   "explicado": [
    "002",
@@ -86,7 +86,6 @@
    "008",
    "010",
    "011",
-   "013",
    "014",
    "018-a",
    "019",
@@ -95,6 +94,29 @@
   "solo_notas": [],
   "solo_forma": [],
   "reedicion": [],
+  "nota_en_el_cuerpo": [],
+  "solo_puntuacion": [],
+  "otro_orden": [],
+  "formula": [],
+  "juzgado": [],
+  "sin_explicar": []
+ },
+ {
+  "desde": "2009-11-27",
+  "hasta": "2010-04-28",
+  "fuente_antes": "08b645a3d7876ad27f832a51665cc835a259113226e5c19586ef385794ab7488",
+  "fuente_despues": "1eb678e8c505ba410007f3f992f881684d04dff0a6f2ea83bbf5752693dceb09",
+  "pendientes": [],
+  "explicado": [
+   "004",
+   "008",
+   "013"
+  ],
+  "solo_notas": [],
+  "solo_forma": [],
+  "reedicion": [
+   "002"
+  ],
   "nota_en_el_cuerpo": [],
   "solo_puntuacion": [],
   "otro_orden": [],

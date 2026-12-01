@@ -1,15 +1,33 @@
 [
  {
   "desde": "1998-01-23",
-  "hasta": "2011-06-01",
+  "hasta": "2009-06-12",
   "fuente_antes": "cb7c0ad8b01034e243227621056cf081be840c25d8766a54d455b38989afcd25",
+  "fuente_despues": "663c010023abde3acd38f2dfa05cb50319ab89bd9d027f7e65f04ddf25d3424e",
+  "pendientes": [],
+  "explicado": [
+   "171",
+   "175-bis"
+  ],
+  "solo_notas": [],
+  "solo_forma": [],
+  "reedicion": [],
+  "nota_en_el_cuerpo": [],
+  "solo_puntuacion": [],
+  "otro_orden": [],
+  "formula": [],
+  "juzgado": [],
+  "sin_explicar": []
+ },
+ {
+  "desde": "2009-06-12",
+  "hasta": "2011-06-01",
+  "fuente_antes": "663c010023abde3acd38f2dfa05cb50319ab89bd9d027f7e65f04ddf25d3424e",
   "fuente_despues": "55cf1fc2b9ecb051b358f08c8248a87e288ae2c3cadaa666ed39a0ff2a255338",
   "pendientes": [],
   "explicado": [
    "164",
    "170",
-   "171",
-   "175-bis",
    "191",
    "193",
    "195"

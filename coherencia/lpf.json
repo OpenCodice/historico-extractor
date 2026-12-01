@@ -1,5 +1,24 @@
 [
  {
+  "desde": "2009-06-01",
+  "hasta": "2010-11-30",
+  "fuente_antes": "6f7bed754387807e8c81a59b9a65807a85c74503797503bad23c3b07a7794924",
+  "fuente_despues": "33e890f181870ea71f0a444ef39196d69fb28cbec87e943b6c5754a24aece72c",
+  "pendientes": [],
+  "explicado": [
+   "051"
+  ],
+  "solo_notas": [],
+  "solo_forma": [],
+  "reedicion": [],
+  "nota_en_el_cuerpo": [],
+  "solo_puntuacion": [],
+  "otro_orden": [],
+  "formula": [],
+  "juzgado": [],
+  "sin_explicar": []
+ },
+ {
   "desde": "2010-11-30",
   "hasta": "2011-05-25",
   "fuente_antes": "33e890f181870ea71f0a444ef39196d69fb28cbec87e943b6c5754a24aece72c",

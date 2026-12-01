@@ -1,8 +1,9 @@
 {
- "fecha": "2026-11-26T17:22:36+00:00",
+ "fecha": "2026-12-01T09:30:04+00:00",
  "configuracion": "5248bb54f469",
+ "fuentes": "notas|(Ley_de_Fiscalizacion_y_Rendicion_de_Cuentas_de_la_Federacion)\\.pdf|cc1",
  "publicada": true,
- "capturas": 12,
+ "capturas": 13,
  "versiones_archivadas": 4,
  "fuera": [],
  "versiones": 4,
@@ -12,6 +13,5 @@
  "faltan": [
   "2026-05-14"
  ],
- "anteriores": 0,
- "fuentes": "notas|(Ley_de_Fiscalizacion_y_Rendicion_de_Cuentas_de_la_Federacion)\\.pdf"
+ "anteriores": 0
 }

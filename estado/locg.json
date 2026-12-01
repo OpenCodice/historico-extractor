@@ -1,12 +1,12 @@
 {
- "fecha": "2026-11-27T12:02:37+00:00",
+ "fecha": "2026-12-01T10:02:07+00:00",
  "configuracion": "5248bb54f469",
- "fuentes": "portada|(Ley_Organica_del_Congreso)\\.pdf",
+ "fuentes": "portada|(Ley_Organica_del_Congreso)\\.pdf|cc2",
  "publicada": true,
- "capturas": 30,
- "versiones_archivadas": 23,
+ "capturas": 32,
+ "versiones_archivadas": 25,
  "fuera": [],
- "versiones": 23,
+ "versiones": 25,
  "desde": "2006-09-13",
  "hasta": "2025-07-07",
  "sin_explicar": 0,
@@ -15,8 +15,6 @@
   "2013-04-02",
   "2016-10-04",
   "2016-12-28",
-  "2017-01-27",
-  "2017-12-07",
   "2025-07-02"
  ],
  "anteriores": 12

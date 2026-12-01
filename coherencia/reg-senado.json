@@ -140,18 +140,36 @@
  },
  {
   "desde": "2017-12-19",
-  "hasta": "2018-05-23",
+  "hasta": "2018-04-13",
   "fuente_antes": "fc43303fb215824a5da7d13e2abd4183b0f0274948543c3894b844b701a4164c",
-  "fuente_despues": "3ccfabdde1e0ae7d293431bd0736c5aa90b20b5b3e5fe9adce2ead6449e6883d",
+  "fuente_despues": "0b1183af593adc327c5e77f2c0e4d00e122a5ec35b5a36149104195b68e95eef",
   "pendientes": [],
   "explicado": [
    "073",
+   "212",
+   "214",
+   "217"
+  ],
+  "solo_notas": [],
+  "solo_forma": [],
+  "reedicion": [],
+  "nota_en_el_cuerpo": [],
+  "solo_puntuacion": [],
+  "otro_orden": [],
+  "formula": [],
+  "juzgado": [],
+  "sin_explicar": []
+ },
+ {
+  "desde": "2018-04-13",
+  "hasta": "2018-05-23",
+  "fuente_antes": "0b1183af593adc327c5e77f2c0e4d00e122a5ec35b5a36149104195b68e95eef",
+  "fuente_despues": "3ccfabdde1e0ae7d293431bd0736c5aa90b20b5b3e5fe9adce2ead6449e6883d",
+  "pendientes": [],
+  "explicado": [
    "128",
    "139",
    "151",
-   "212",
-   "214",
-   "217",
    "230",
    "265",
    "309"

@@ -1,19 +1,18 @@
 {
- "fecha": "2026-11-27T17:26:33+00:00",
+ "fecha": "2026-12-01T10:16:57+00:00",
  "configuracion": "5248bb54f469",
- "fuentes": "notas|(Reglamento_del_Senado)\\.pdf",
+ "fuentes": "notas|(Reglamento_del_Senado)\\.pdf|cc1",
  "publicada": true,
- "capturas": 28,
- "versiones_archivadas": 16,
+ "capturas": 29,
+ "versiones_archivadas": 17,
  "fuera": [],
- "versiones": 16,
+ "versiones": 17,
  "desde": "2011-02-09",
  "hasta": "2024-12-06",
  "sin_explicar": 0,
  "faltan": [
   "2014-12-18",
   "2018-04-06",
-  "2018-04-13",
   "2022-10-25"
  ],
  "anteriores": 1
