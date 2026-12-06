@@ -1630,5 +1630,43 @@
   "formula": [],
   "juzgado": [],
   "sin_explicar": []
+ },
+ {
+  "desde": "2026-03-13",
+  "hasta": "2026-11-13",
+  "fuente_antes": "a2d80c4383c5fbc8453cf290c19b7853eb0a5a05d1e366572da384edfafda88c",
+  "fuente_despues": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025",
+  "pendientes": [],
+  "explicado": [
+   "011-bis",
+   "424-bis",
+   "424-quater",
+   "424-ter",
+   "424",
+   "425",
+   "426",
+   "427-bis",
+   "427-quater",
+   "427-quinquies",
+   "427-ter",
+   "427",
+   "428-bis",
+   "428",
+   "429",
+   "430",
+   "431",
+   "432",
+   "433",
+   "434"
+  ],
+  "solo_notas": [],
+  "solo_forma": [],
+  "reedicion": [],
+  "nota_en_el_cuerpo": [],
+  "solo_puntuacion": [],
+  "otro_orden": [],
+  "formula": [],
+  "juzgado": [],
+  "sin_explicar": []
  }
 ]

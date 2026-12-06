@@ -1,10 +1,10 @@
 {
- "fecha": "2026-11-26T06:19:17+00:00",
+ "fecha": "2026-12-06T09:08:02+00:00",
  "configuracion": "5695e77b17ed",
  "fuentes": "portada|(Codigo_Penal_Federal)\\.pdf",
  "publicada": true,
- "capturas": 73,
- "versiones_archivadas": 48,
+ "capturas": 74,
+ "versiones_archivadas": 49,
  "fuera": [
   {
    "version": "2018-11-05",
@@ -12,9 +12,9 @@
    "motivo": "auditar:   cpf/217-bis: no_literal «ielservidorpublicoqueapruebeorefrendeelpagooquesuscribaelcomprobantechequeconlod»; no_literal «iiquienrecibaunpagoindebidoenlosterminosdelafraccionanteriorsinrealizarelrepor"
   }
  ],
- "versiones": 47,
+ "versiones": 48,
  "desde": "2006-06-30",
- "hasta": "2026-03-13",
+ "hasta": "2026-11-13",
  "sin_explicar": 0,
  "faltan": [
   "2007-03-27",

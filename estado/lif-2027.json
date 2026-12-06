@@ -1,9 +1,15 @@
 {
- "fecha": "2026-11-29T11:29:50+00:00",
+ "fecha": "2026-12-06T11:59:48+00:00",
  "configuracion": "5248bb54f469",
  "fuentes": "portada|",
- "publicada": false,
- "capturas": 0,
- "versiones_archivadas": 0,
- "motivo": "sin capturas con fecha de versión"
+ "publicada": true,
+ "capturas": 1,
+ "versiones_archivadas": 1,
+ "fuera": [],
+ "versiones": 1,
+ "desde": "2026-11-13",
+ "hasta": "2026-11-13",
+ "sin_explicar": 0,
+ "faltan": [],
+ "anteriores": 0
 }
