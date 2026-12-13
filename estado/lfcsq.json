@@ -1,15 +1,16 @@
 {
- "fecha": "2026-12-06T11:46:48+00:00",
+ "fecha": "2026-12-13T10:42:14+00:00",
  "configuracion": "5248bb54f469",
  "fuentes": "notas|(Ley_Federal_para_el_Control_de_Sustancias_Quimicas\\-Armas_Quimicas)\\.pdf",
- "publicada": true,
- "capturas": 12,
- "versiones_archivadas": 3,
+ "publicada": false,
+ "capturas": 13,
+ "versiones_archivadas": 4,
  "fuera": [],
- "versiones": 3,
+ "versiones": 4,
  "desde": "2009-07-03",
- "hasta": "2024-06-14",
- "sin_explicar": 0,
+ "hasta": "2025-11-14",
+ "sin_explicar": 1,
  "faltan": [],
- "anteriores": 0
+ "anteriores": 0,
+ "motivo": "la coherencia deja artículos sin explicar"
 }

@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-06T11:22:18+00:00",
+ "fecha": "2026-12-13T10:19:02+00:00",
  "configuracion": "5248bb54f469",
  "fuentes": "notas|(Ley_de_Inversion_Extranjera)\\.pdf",
  "publicada": true,
- "capturas": 18,
- "versiones_archivadas": 11,
+ "capturas": 20,
+ "versiones_archivadas": 12,
  "fuera": [],
- "versiones": 11,
+ "versiones": 12,
  "desde": "2006-07-18",
- "hasta": "2024-05-27",
+ "hasta": "2026-11-19",
  "sin_explicar": 0,
  "faltan": [
   "2014-07-14"

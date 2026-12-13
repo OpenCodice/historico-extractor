@@ -192,5 +192,34 @@
   "formula": [],
   "juzgado": [],
   "sin_explicar": []
+ },
+ {
+  "desde": "2024-05-27",
+  "hasta": "2026-11-19",
+  "fuente_antes": "14cd17e37e96e766c8ab74950c71186d579c0ba6cc10ac9e8b06f6194af7d953",
+  "fuente_despues": "894055609aa9c4f2f2a6ba0c14c586e233ba1701277c59f50b00863b38b56977",
+  "pendientes": [],
+  "explicado": [
+   "023",
+   "027",
+   "028",
+   "029",
+   "030-bis",
+   "030-quater",
+   "030-quinquies",
+   "030-sexies",
+   "030-ter",
+   "030",
+   "038"
+  ],
+  "solo_notas": [],
+  "solo_forma": [],
+  "reedicion": [],
+  "nota_en_el_cuerpo": [],
+  "solo_puntuacion": [],
+  "otro_orden": [],
+  "formula": [],
+  "juzgado": [],
+  "sin_explicar": []
  }
 ]

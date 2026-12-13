@@ -1,8 +1,9 @@
 {
- "fecha": "2026-12-06T10:56:11+00:00",
+ "fecha": "2026-12-13T09:54:08+00:00",
  "configuracion": "5248bb54f469",
+ "fuentes": "notas|(Ley_Federal_de_los_Trabajadores_al_Servicio_del_Estado_Reglamentaria\\-Apartado_B\\-Articulo_123)\\.pdf",
  "publicada": true,
- "capturas": 23,
+ "capturas": 24,
  "versiones_archivadas": 10,
  "fuera": [],
  "versiones": 10,
@@ -14,6 +15,5 @@
   "2025-11-14",
   "2025-12-15"
  ],
- "anteriores": 15,
- "fuentes": "notas|(Ley_Federal_de_los_Trabajadores_al_Servicio_del_Estado_Reglamentaria\\-Apartado_B\\-Articulo_123)\\.pdf"
+ "anteriores": 15
 }
