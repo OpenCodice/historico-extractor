@@ -3,8 +3,8 @@ import json
 import pathlib
 import sys
 
-from . import RAIZ, documento
-from . import almacen, cadena, capturas, coherencia, commoncrawl, declarar, reedicion, tanda
+from . import RAIZ, configuracion, documento
+from . import almacen, cadena, capturas, coherencia, commoncrawl, declarar, reconstruccion, reedicion, tanda
 
 EXTRACTOR = {"constitucion": "constitucion-extractor", "federal": "fiscal-extractor"}
 
@@ -57,7 +57,25 @@ def main(argv=None) -> int:
     sp = sub.add_parser("commoncrawl", help="rehace el registro de lo que Common Crawl guarda y Wayback no")
     sp.add_argument("--capturas", default=RAIZ / "capturas", type=pathlib.Path)
 
+    sp = sub.add_parser("linea", help="la línea del tiempo desde el texto original, un commit por publicación")
+    sp.add_argument("clave")
+    sp.add_argument("--out", required=True, type=pathlib.Path, help="repo donde queda la rama")
+    sp.add_argument("--anclas", required=True, type=pathlib.Path, help="clon de OpenCodice/historico")
+    sp.add_argument("--transcripcion", required=True, type=pathlib.Path, help="clon de la transcripción declarada")
+    sp.add_argument("--cronologia", required=True, type=pathlib.Path,
+                    help="cronologia/<clave>.json de congreso-mexicano")
+    sp.add_argument("--json", type=pathlib.Path)
+
     args = p.parse_args(argv)
+    if args.orden == "linea":
+        linea = configuracion()["lineas"][args.clave]
+        informe = reconstruccion.construir(
+            linea["transcripcion"], args.transcripcion, args.anclas, f"origin/{linea['anclas']}",
+            json.loads(args.cronologia.read_text(encoding="utf-8")), args.out, linea["rama"])
+        if args.json:
+            args.json.write_text(json.dumps(informe, ensure_ascii=False, indent=1) + "\n")
+        print(reconstruccion.resumen(informe))
+        return 1 if any(p["sin_causa"] for p in informe["pasos"]) else 0
     if args.orden == "commoncrawl":
         capturas.listar(".*", args.capturas / "_cdx.txt")
         en_wayback = {l.split()[-1] for l in (args.capturas / "_cdx.txt").read_text().splitlines() if l.strip()}

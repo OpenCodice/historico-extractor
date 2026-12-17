@@ -1,0 +1,66 @@
+from historico import reconstruccion as r
+
+
+def test_los_parrafos_de_la_transcripcion_se_parten_por_renglon_en_blanco_o_inciso():
+    rst = ("**Artículo 73**\n\nEl Congreso tiene\nfacultad:\n\n"
+           "I. Para admitir\n   nuevos Estados.\n\n"
+           "   1. Sobre comercio;\n   2. Sobre el\n      aprovechamiento;\n")
+    assert r.cuerpo_de_rst(rst) == ["El Congreso tiene facultad:", "I. Para admitir nuevos Estados.",
+                                    "1. Sobre comercio;", "2. Sobre el aprovechamiento;"]
+
+
+def test_un_articulo_extraido_se_lee_sin_sus_notas():
+    md = "# Artículo 82.\n\nPara ser Presidente se requiere:\n\n_Párrafo reformado DOF 07-10-2026_\n\nI. Ser ciudadano.\n"
+    assert r.parrafos_de_md(md) == ("# Artículo 82.", ["Para ser Presidente se requiere:", "I. Ser ciudadano."])
+    assert r.fechas_de_notas(md) == {"2026-10-07"}
+
+
+def test_alinear_empareja_lo_parecido_y_deja_solo_lo_que_no_tiene_par():
+    suyos = ("Uno igual.", "La calidad de mexicanos se adquiere por nacimiento.", "Derogada.")
+    oficiales = ("Uno igual.", "La nacionalidad mexicana se adquiere por nacimiento.", "Un párrafo que faltaba entero.")
+    pares, solos, nuevos = r.alinear(suyos, oficiales)
+    assert pares == {0: (0,), 1: (1,)} and solos == {2} and nuevos == {2}
+
+
+def test_un_parrafo_que_el_oficial_parte_en_dos_cuenta_como_par():
+    pares, solos, nuevos = r.alinear(("Primera parte. Segunda parte.",), ("Primera parte.", "Segunda parte."))
+    assert pares == {0: (0, 1)} and not solos and not nuevos
+
+
+def _paso(fecha, textos):
+    return {"fecha": fecha, "toca": set(textos), "texto": {k: "\n\n".join(v) for k, v in textos.items()}}
+
+
+def _articulo(pasos, anclas):
+    anclas = [{"fecha": f, "texto": {"001": "# Artículo 1o.\n\n" + "\n\n".join(ps)}} for f, ps in anclas]
+    fechas, cubre, ancla_de = r.planear(pasos, anclas)
+    articulo = r.Articulo("001", pasos, anclas, fechas, cubre)
+    return [[p for p in articulo.texto(i, ancla_de[i])[1]] for i in range(len(pasos))]
+
+
+def test_la_redaccion_oficial_vale_desde_que_nacio_el_parrafo_y_lo_reemplazado_queda_transcrito():
+    pasos = [_paso("1917-02-05", {"001": ["Todo individuo gozara de garantias.", "Queda prohibida la esclavitud vieja."]}),
+             _paso("1950-01-01", {"001": ["Todo individuo gozara de garantias.", "Está prohibida la esclavitud."]}),
+             _paso("2006-04-07", {})]
+    oficial = ["Todo individuo gozará de garantías.", "Está prohibida la esclavitud."]
+    en_1917, en_1950, en_2006 = _articulo(pasos, [("2006-04-07", oficial)])
+    assert en_1917 == [("Todo individuo gozará de garantías.", True), ("Queda prohibida la esclavitud vieja.", False)]
+    assert en_1950 == en_2006 == [(p, True) for p in oficial]
+
+
+def test_una_reforma_que_la_transcripcion_omitio_no_se_adelanta():
+    pasos = [_paso("1917-02-05", {"001": ["La calidad de mexicanos se adquiere por nacimiento o naturalización."]}),
+             _paso("1997-03-20", {}), _paso("2006-04-07", {})]
+    oficial = ["La nacionalidad mexicana se adquiere por nacimiento o naturalización.",
+               "_Párrafo reformado DOF 20-03-1997_"]
+    en_1917, en_1997, _ = _articulo(pasos, [("2006-04-07", oficial)])
+    assert en_1917 == [("La calidad de mexicanos se adquiere por nacimiento o naturalización.", False)]
+    assert en_1997 == [("La nacionalidad mexicana se adquiere por nacimiento o naturalización.", True)]
+
+
+def test_entre_dos_anclas_un_articulo_al_que_no_le_paso_nada_lleva_la_lectura_mas_reciente():
+    pasos = [_paso("2006-04-07", {"001": ["El periodo dura seis años."]}), _paso("2007-01-01", {}),
+             _paso("2008-06-18", {})]
+    estados = _articulo(pasos, [("2006-04-07", ["El periodo dura seis años."]),
+                                ("2008-06-18", ["El período dura seis años."])])
+    assert estados == [[("El período dura seis años.", True)]] * 3

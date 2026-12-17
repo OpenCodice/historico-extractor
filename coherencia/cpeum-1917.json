@@ -1,0 +1,5407 @@
+{
+ "pasos": [
+  {
+   "fecha": "1917-02-05",
+   "tipo": "alta",
+   "decretos": [],
+   "articulos": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065",
+    "066",
+    "067",
+    "068",
+    "069",
+    "070",
+    "071",
+    "072",
+    "073",
+    "074",
+    "075",
+    "076",
+    "077",
+    "078",
+    "079",
+    "080",
+    "081",
+    "082",
+    "083",
+    "084",
+    "085",
+    "086",
+    "087",
+    "088",
+    "089",
+    "090",
+    "091",
+    "092",
+    "093",
+    "094",
+    "095",
+    "096",
+    "097",
+    "098",
+    "099",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136"
+   ],
+   "transitorios": [
+    "000"
+   ],
+   "extraido": false,
+   "sin_cotejar": 332,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1917-02-06",
+   "tipo": "erratas",
+   "decretos": [],
+   "articulos": [
+    "020",
+    "037",
+    "073",
+    "085"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 331,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1921-07-08",
+   "tipo": "reforma",
+   "decretos": [
+    1
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "000"
+   ],
+   "extraido": false,
+   "sin_cotejar": 332,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1923-11-24",
+   "tipo": "reforma",
+   "decretos": [
+    2
+   ],
+   "articulos": [
+    "067",
+    "069",
+    "072",
+    "079",
+    "084",
+    "089"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 329,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1927-01-22",
+   "tipo": "reforma",
+   "decretos": [
+    3
+   ],
+   "articulos": [
+    "082",
+    "083"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 329,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1928-01-24",
+   "tipo": "reforma",
+   "decretos": [
+    4
+   ],
+   "articulos": [
+    "083"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 328,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1928-08-20",
+   "tipo": "reforma",
+   "decretos": [
+    5
+   ],
+   "articulos": [
+    "073",
+    "074",
+    "076",
+    "079",
+    "089",
+    "094",
+    "096",
+    "097",
+    "098",
+    "099",
+    "100",
+    "111"
+   ],
+   "transitorios": [
+    "005"
+   ],
+   "extraido": false,
+   "sin_cotejar": 336,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1928-08-20",
+   "tipo": "reforma",
+   "decretos": [
+    6
+   ],
+   "articulos": [
+    "052",
+    "115"
+   ],
+   "transitorios": [
+    "006"
+   ],
+   "extraido": false,
+   "sin_cotejar": 336,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1928-08-20",
+   "tipo": "reforma",
+   "decretos": [
+    7
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "007"
+   ],
+   "extraido": false,
+   "sin_cotejar": 336,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1929-09-06",
+   "tipo": "reforma",
+   "decretos": [
+    8
+   ],
+   "articulos": [
+    "073",
+    "123"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 336,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1931-12-19",
+   "tipo": "reforma",
+   "decretos": [
+    10
+   ],
+   "articulos": [
+    "043",
+    "045"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 340,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1933-04-27",
+   "tipo": "reforma",
+   "decretos": [
+    11
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "008"
+   ],
+   "extraido": false,
+   "sin_cotejar": 340,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1933-04-29",
+   "tipo": "reforma",
+   "decretos": [
+    12
+   ],
+   "articulos": [
+    "051",
+    "055",
+    "056",
+    "058",
+    "059",
+    "073",
+    "079",
+    "083",
+    "084",
+    "085",
+    "115"
+   ],
+   "transitorios": [
+    "012"
+   ],
+   "extraido": false,
+   "sin_cotejar": 332,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1933-11-04",
+   "tipo": "reforma",
+   "decretos": [
+    13
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 332,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-01-10",
+   "tipo": "reforma",
+   "decretos": [
+    14
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [
+    "014"
+   ],
+   "extraido": false,
+   "sin_cotejar": 344,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-01-18",
+   "tipo": "reforma",
+   "decretos": [
+    15
+   ],
+   "articulos": [
+    "042"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 344,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-01-18",
+   "tipo": "reforma",
+   "decretos": [
+    16
+   ],
+   "articulos": [
+    "030",
+    "037",
+    "073",
+    "133"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 346,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-01-18",
+   "tipo": "reforma",
+   "decretos": [
+    17
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 346,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-01-18",
+   "tipo": "reforma",
+   "decretos": [
+    18
+   ],
+   "articulos": [
+    "104"
+   ],
+   "transitorios": [
+    "018"
+   ],
+   "extraido": false,
+   "sin_cotejar": 346,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-03-22",
+   "tipo": "reforma",
+   "decretos": [
+    19
+   ],
+   "articulos": [
+    "027",
+    "045"
+   ],
+   "transitorios": [
+    "019"
+   ],
+   "extraido": false,
+   "sin_cotejar": 347,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-12-13",
+   "tipo": "reforma",
+   "decretos": [
+    20
+   ],
+   "articulos": [
+    "003"
+   ],
+   "transitorios": [
+    "020"
+   ],
+   "extraido": false,
+   "sin_cotejar": 353,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-12-15",
+   "tipo": "reforma",
+   "decretos": [
+    21
+   ],
+   "articulos": [
+    "073",
+    "094",
+    "095"
+   ],
+   "transitorios": [
+    "021"
+   ],
+   "extraido": false,
+   "sin_cotejar": 353,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1934-12-15",
+   "tipo": "reforma",
+   "decretos": [
+    22
+   ],
+   "articulos": [
+    "032"
+   ],
+   "transitorios": [
+    "022"
+   ],
+   "extraido": false,
+   "sin_cotejar": 353,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1935-01-16",
+   "tipo": "reforma",
+   "decretos": [
+    23
+   ],
+   "articulos": [
+    "043",
+    "045"
+   ],
+   "transitorios": [
+    "023"
+   ],
+   "extraido": false,
+   "sin_cotejar": 348,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1935-01-18",
+   "tipo": "reforma",
+   "decretos": [
+    24
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 348,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1937-12-06",
+   "tipo": "reforma",
+   "decretos": [
+    25
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 350,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1938-08-12",
+   "tipo": "reforma",
+   "decretos": [
+    26
+   ],
+   "articulos": [
+    "049"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 349,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1938-12-31",
+   "tipo": "reforma",
+   "decretos": [
+    27
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 349,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1940-09-11",
+   "tipo": "reforma",
+   "decretos": [
+    28
+   ],
+   "articulos": [
+    "097",
+    "102"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 349,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1940-11-09",
+   "tipo": "reforma",
+   "decretos": [
+    29
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 349,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1940-12-14",
+   "tipo": "reforma",
+   "decretos": [
+    30
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 349,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1940-12-14",
+   "tipo": "reforma",
+   "decretos": [
+    31
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 351,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1942-10-24",
+   "tipo": "reforma",
+   "decretos": [
+    32
+   ],
+   "articulos": [
+    "073",
+    "117"
+   ],
+   "transitorios": [
+    "032"
+   ],
+   "extraido": false,
+   "sin_cotejar": 352,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1942-11-17",
+   "tipo": "reforma",
+   "decretos": [
+    33
+   ],
+   "articulos": [
+    "005"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 352,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1942-11-18",
+   "tipo": "reforma",
+   "decretos": [
+    34
+   ],
+   "articulos": [
+    "073",
+    "123"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 353,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1942-12-30",
+   "tipo": "reforma",
+   "decretos": [
+    35
+   ],
+   "articulos": [
+    "052"
+   ],
+   "transitorios": [
+    "035"
+   ],
+   "extraido": false,
+   "sin_cotejar": 353,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1943-01-08",
+   "tipo": "reforma",
+   "decretos": [
+    36
+   ],
+   "articulos": [
+    "082",
+    "115"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 352,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1944-02-10",
+   "tipo": "reforma",
+   "decretos": [
+    37
+   ],
+   "articulos": [
+    "032",
+    "073",
+    "076",
+    "089"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 349,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1944-09-21",
+   "tipo": "reforma",
+   "decretos": [
+    38
+   ],
+   "articulos": [
+    "073",
+    "094",
+    "111"
+   ],
+   "transitorios": [
+    "038"
+   ],
+   "extraido": false,
+   "sin_cotejar": 351,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1945-04-21",
+   "tipo": "reforma",
+   "decretos": [
+    39
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 351,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1946-12-30",
+   "tipo": "reforma",
+   "decretos": [
+    40
+   ],
+   "articulos": [
+    "104"
+   ],
+   "transitorios": [
+    "040"
+   ],
+   "extraido": false,
+   "sin_cotejar": 351,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1946-12-30",
+   "tipo": "reforma",
+   "decretos": [
+    41
+   ],
+   "articulos": [
+    "003"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 351,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1946-12-30",
+   "tipo": "reforma",
+   "decretos": [
+    42
+   ],
+   "articulos": [
+    "073",
+    "117"
+   ],
+   "transitorios": [
+    "042"
+   ],
+   "extraido": false,
+   "sin_cotejar": 352,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1947-02-12",
+   "tipo": "reforma",
+   "decretos": [
+    43
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 359,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1947-02-12",
+   "tipo": "reforma",
+   "decretos": [
+    44
+   ],
+   "articulos": [
+    "115"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 360,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1947-12-29",
+   "tipo": "reforma",
+   "decretos": [
+    45
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 360,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1948-12-02",
+   "tipo": "reforma",
+   "decretos": [
+    46
+   ],
+   "articulos": [
+    "020"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 361,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1948-12-02",
+   "tipo": "reforma",
+   "decretos": [
+    47
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [
+    "047"
+   ],
+   "extraido": false,
+   "sin_cotejar": 362,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1949-02-10",
+   "tipo": "reforma",
+   "decretos": [
+    48
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 362,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1951-02-19",
+   "tipo": "reforma",
+   "decretos": [
+    49
+   ],
+   "articulos": [
+    "073",
+    "094",
+    "097",
+    "098",
+    "107"
+   ],
+   "transitorios": [
+    "049"
+   ],
+   "extraido": false,
+   "sin_cotejar": 377,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1951-03-14",
+   "tipo": "erratas",
+   "decretos": [
+    49
+   ],
+   "articulos": [
+    "073",
+    "094",
+    "098",
+    "107"
+   ],
+   "transitorios": [
+    "049"
+   ],
+   "extraido": false,
+   "sin_cotejar": 361,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1951-03-28",
+   "tipo": "reforma",
+   "decretos": [
+    50
+   ],
+   "articulos": [
+    "049",
+    "131"
+   ],
+   "transitorios": [
+    "050"
+   ],
+   "extraido": false,
+   "sin_cotejar": 360,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1951-06-11",
+   "tipo": "reforma",
+   "decretos": [
+    51
+   ],
+   "articulos": [
+    "052"
+   ],
+   "transitorios": [
+    "051"
+   ],
+   "extraido": false,
+   "sin_cotejar": 360,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1952-01-16",
+   "tipo": "reforma",
+   "decretos": [
+    52
+   ],
+   "articulos": [
+    "043",
+    "045"
+   ],
+   "transitorios": [
+    "052"
+   ],
+   "extraido": false,
+   "sin_cotejar": 359,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1953-10-17",
+   "tipo": "reforma",
+   "decretos": [
+    53
+   ],
+   "articulos": [
+    "034",
+    "115"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 358,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1960-01-20",
+   "tipo": "reforma",
+   "decretos": [
+    54
+   ],
+   "articulos": [
+    "027",
+    "042",
+    "048"
+   ],
+   "transitorios": [
+    "054"
+   ],
+   "extraido": false,
+   "sin_cotejar": 351,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1960-12-05",
+   "tipo": "reforma",
+   "decretos": [
+    55
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "055"
+   ],
+   "extraido": false,
+   "sin_cotejar": 357,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1960-12-20",
+   "tipo": "reforma",
+   "decretos": [
+    56
+   ],
+   "articulos": [
+    "052"
+   ],
+   "transitorios": [
+    "056"
+   ],
+   "extraido": false,
+   "sin_cotejar": 357,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1960-12-29",
+   "tipo": "reforma",
+   "decretos": [
+    57
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [
+    "057"
+   ],
+   "extraido": false,
+   "sin_cotejar": 357,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1961-01-07",
+   "tipo": "erratas",
+   "decretos": [
+    57
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 356,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1961-11-27",
+   "tipo": "reforma",
+   "decretos": [
+    58
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "058"
+   ],
+   "extraido": false,
+   "sin_cotejar": 355,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1962-11-02",
+   "tipo": "reforma",
+   "decretos": [
+    59
+   ],
+   "articulos": [
+    "107"
+   ],
+   "transitorios": [
+    "059"
+   ],
+   "extraido": false,
+   "sin_cotejar": 356,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1962-11-21",
+   "tipo": "reforma",
+   "decretos": [
+    60
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "060"
+   ],
+   "extraido": false,
+   "sin_cotejar": 355,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1963-06-22",
+   "tipo": "reforma",
+   "decretos": [
+    61
+   ],
+   "articulos": [
+    "054",
+    "063"
+   ],
+   "transitorios": [
+    "061"
+   ],
+   "extraido": false,
+   "sin_cotejar": 361,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1965-02-23",
+   "tipo": "reforma",
+   "decretos": [
+    62
+   ],
+   "articulos": [
+    "018"
+   ],
+   "transitorios": [
+    "062"
+   ],
+   "extraido": false,
+   "sin_cotejar": 360,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1966-01-13",
+   "tipo": "reforma",
+   "decretos": [
+    63
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "063"
+   ],
+   "extraido": false,
+   "sin_cotejar": 360,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1966-10-21",
+   "tipo": "reforma",
+   "decretos": [
+    64
+   ],
+   "articulos": [
+    "073",
+    "089",
+    "117",
+    "135"
+   ],
+   "transitorios": [
+    "064"
+   ],
+   "extraido": false,
+   "sin_cotejar": 358,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1966-10-22",
+   "tipo": "erratas",
+   "decretos": [
+    64,
+    65
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 357,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1966-10-21",
+   "tipo": "reforma",
+   "decretos": [
+    65
+   ],
+   "articulos": [
+    "079",
+    "088",
+    "089",
+    "135"
+   ],
+   "transitorios": [
+    "065"
+   ],
+   "extraido": false,
+   "sin_cotejar": 357,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1967-10-24",
+   "tipo": "reforma",
+   "decretos": [
+    66
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "066"
+   ],
+   "extraido": false,
+   "sin_cotejar": 358,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1967-10-25",
+   "tipo": "reforma",
+   "decretos": [
+    67
+   ],
+   "articulos": [
+    "094",
+    "098",
+    "100",
+    "102",
+    "104",
+    "105",
+    "107"
+   ],
+   "transitorios": [
+    "067"
+   ],
+   "extraido": false,
+   "sin_cotejar": 361,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1969-12-22",
+   "tipo": "reforma",
+   "decretos": [
+    68
+   ],
+   "articulos": [
+    "034"
+   ],
+   "transitorios": [
+    "068"
+   ],
+   "extraido": false,
+   "sin_cotejar": 359,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1969-12-26",
+   "tipo": "reforma",
+   "decretos": [
+    69
+   ],
+   "articulos": [
+    "030"
+   ],
+   "transitorios": [
+    "069"
+   ],
+   "extraido": false,
+   "sin_cotejar": 359,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1971-07-06",
+   "tipo": "reforma",
+   "decretos": [
+    70
+   ],
+   "articulos": [
+    "074",
+    "079"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 361,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1971-07-06",
+   "tipo": "reforma",
+   "decretos": [
+    71
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "071"
+   ],
+   "extraido": false,
+   "sin_cotejar": 360,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1971-10-22",
+   "tipo": "reforma",
+   "decretos": [
+    72
+   ],
+   "articulos": [
+    "010"
+   ],
+   "transitorios": [
+    "072"
+   ],
+   "extraido": false,
+   "sin_cotejar": 359,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1972-02-14",
+   "tipo": "reforma",
+   "decretos": [
+    73
+   ],
+   "articulos": [
+    "052",
+    "054",
+    "055",
+    "058"
+   ],
+   "transitorios": [
+    "073"
+   ],
+   "extraido": false,
+   "sin_cotejar": 358,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1972-02-14",
+   "tipo": "reforma",
+   "decretos": [
+    74
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "074"
+   ],
+   "extraido": false,
+   "sin_cotejar": 357,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1972-11-10",
+   "tipo": "reforma",
+   "decretos": [
+    75
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "075"
+   ],
+   "extraido": false,
+   "sin_cotejar": 357,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1974-01-31",
+   "tipo": "reforma",
+   "decretos": [
+    76
+   ],
+   "articulos": [
+    "093"
+   ],
+   "transitorios": [
+    "076"
+   ],
+   "extraido": false,
+   "sin_cotejar": 357,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1974-03-20",
+   "tipo": "reforma",
+   "decretos": [
+    77
+   ],
+   "articulos": [
+    "107"
+   ],
+   "transitorios": [
+    "077"
+   ],
+   "extraido": false,
+   "sin_cotejar": 358,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1974-10-08",
+   "tipo": "reforma",
+   "decretos": [
+    78
+   ],
+   "articulos": [
+    "027",
+    "043",
+    "045",
+    "052",
+    "055",
+    "073",
+    "074",
+    "076",
+    "079",
+    "082",
+    "089",
+    "104",
+    "107",
+    "111",
+    "123",
+    "131"
+   ],
+   "transitorios": [
+    "078"
+   ],
+   "extraido": false,
+   "sin_cotejar": 346,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1974-12-31",
+   "tipo": "reforma",
+   "decretos": [
+    79
+   ],
+   "articulos": [
+    "004",
+    "005",
+    "030",
+    "123"
+   ],
+   "transitorios": [
+    "079"
+   ],
+   "extraido": false,
+   "sin_cotejar": 333,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1975-02-06",
+   "tipo": "reforma",
+   "decretos": [
+    80
+   ],
+   "articulos": [
+    "027",
+    "073"
+   ],
+   "transitorios": [
+    "080"
+   ],
+   "extraido": false,
+   "sin_cotejar": 333,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1975-02-06",
+   "tipo": "reforma",
+   "decretos": [
+    81
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "081"
+   ],
+   "extraido": false,
+   "sin_cotejar": 333,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1975-03-17",
+   "tipo": "erratas",
+   "decretos": [
+    81
+   ],
+   "articulos": [
+    "107",
+    "123"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 332,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1975-02-17",
+   "tipo": "reforma",
+   "decretos": [
+    82
+   ],
+   "articulos": [
+    "107"
+   ],
+   "transitorios": [
+    "082"
+   ],
+   "extraido": false,
+   "sin_cotejar": 331,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1976-02-06",
+   "tipo": "reforma",
+   "decretos": [
+    83
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [
+    "083"
+   ],
+   "extraido": false,
+   "sin_cotejar": 331,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1976-02-06",
+   "tipo": "reforma",
+   "decretos": [
+    84
+   ],
+   "articulos": [
+    "027",
+    "073",
+    "115"
+   ],
+   "transitorios": [
+    "084"
+   ],
+   "extraido": false,
+   "sin_cotejar": 333,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1977-02-04",
+   "tipo": "reforma",
+   "decretos": [
+    85
+   ],
+   "articulos": [
+    "018"
+   ],
+   "transitorios": [
+    "085"
+   ],
+   "extraido": false,
+   "sin_cotejar": 333,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1977-12-06",
+   "tipo": "reforma",
+   "decretos": [
+    86
+   ],
+   "articulos": [
+    "006",
+    "041",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "060",
+    "061",
+    "065",
+    "070",
+    "073",
+    "074",
+    "076",
+    "093",
+    "097",
+    "115"
+   ],
+   "transitorios": [
+    "086"
+   ],
+   "extraido": false,
+   "sin_cotejar": 337,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1978-01-09",
+   "tipo": "reforma",
+   "decretos": [
+    87
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "087"
+   ],
+   "extraido": false,
+   "sin_cotejar": 336,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1978-01-09",
+   "tipo": "reforma",
+   "decretos": [
+    88
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "088"
+   ],
+   "extraido": false,
+   "sin_cotejar": 337,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1978-01-13",
+   "tipo": "erratas",
+   "decretos": [
+    88
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 336,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1978-12-19",
+   "tipo": "reforma",
+   "decretos": [
+    89
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "089"
+   ],
+   "extraido": false,
+   "sin_cotejar": 336,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1979-08-06",
+   "tipo": "reforma",
+   "decretos": [
+    90
+   ],
+   "articulos": [
+    "107"
+   ],
+   "transitorios": [
+    "090"
+   ],
+   "extraido": false,
+   "sin_cotejar": 331,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1980-03-18",
+   "tipo": "reforma",
+   "decretos": [
+    91
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [
+    "091"
+   ],
+   "extraido": false,
+   "sin_cotejar": 332,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1980-06-09",
+   "tipo": "reforma",
+   "decretos": [
+    92
+   ],
+   "articulos": [
+    "003"
+   ],
+   "transitorios": [
+    "092"
+   ],
+   "extraido": false,
+   "sin_cotejar": 333,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1980-12-29",
+   "tipo": "reforma",
+   "decretos": [
+    93
+   ],
+   "articulos": [
+    "078"
+   ],
+   "transitorios": [
+    "093"
+   ],
+   "extraido": false,
+   "sin_cotejar": 333,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1981-04-21",
+   "tipo": "reforma",
+   "decretos": [
+    94
+   ],
+   "articulos": [
+    "029",
+    "090",
+    "092"
+   ],
+   "transitorios": [
+    "094"
+   ],
+   "extraido": false,
+   "sin_cotejar": 330,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1981-04-21",
+   "tipo": "reforma",
+   "decretos": [
+    95
+   ],
+   "articulos": [
+    "117"
+   ],
+   "transitorios": [
+    "095"
+   ],
+   "extraido": false,
+   "sin_cotejar": 328,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1981-04-22",
+   "tipo": "reforma",
+   "decretos": [
+    96
+   ],
+   "articulos": [
+    "060"
+   ],
+   "transitorios": [
+    "096"
+   ],
+   "extraido": false,
+   "sin_cotejar": 328,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1982-11-17",
+   "tipo": "reforma",
+   "decretos": [
+    97
+   ],
+   "articulos": [
+    "028",
+    "073",
+    "123"
+   ],
+   "transitorios": [
+    "097"
+   ],
+   "extraido": false,
+   "sin_cotejar": 330,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1982-11-17",
+   "tipo": "reforma",
+   "decretos": [
+    98
+   ],
+   "articulos": [
+    "074"
+   ],
+   "transitorios": [
+    "098"
+   ],
+   "extraido": false,
+   "sin_cotejar": 330,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1982-12-28",
+   "tipo": "reforma",
+   "decretos": [
+    99
+   ],
+   "articulos": [
+    "022",
+    "073",
+    "074",
+    "076",
+    "089",
+    "094",
+    "097",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "127",
+    "134"
+   ],
+   "transitorios": [
+    "099"
+   ],
+   "extraido": false,
+   "sin_cotejar": 315,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1983-02-03",
+   "tipo": "reforma",
+   "decretos": [
+    100
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [
+    "100"
+   ],
+   "extraido": false,
+   "sin_cotejar": 315,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1983-02-03",
+   "tipo": "reforma",
+   "decretos": [
+    101
+   ],
+   "articulos": [
+    "021"
+   ],
+   "transitorios": [
+    "101"
+   ],
+   "extraido": false,
+   "sin_cotejar": 314,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1983-02-03",
+   "tipo": "reforma",
+   "decretos": [
+    102
+   ],
+   "articulos": [
+    "016",
+    "025",
+    "026",
+    "027",
+    "028",
+    "073"
+   ],
+   "transitorios": [
+    "102"
+   ],
+   "extraido": false,
+   "sin_cotejar": 313,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1983-02-03",
+   "tipo": "reforma",
+   "decretos": [
+    103
+   ],
+   "articulos": [
+    "115"
+   ],
+   "transitorios": [
+    "103"
+   ],
+   "extraido": false,
+   "sin_cotejar": 323,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1983-02-07",
+   "tipo": "reforma",
+   "decretos": [
+    104
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [
+    "104"
+   ],
+   "extraido": false,
+   "sin_cotejar": 323,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1985-01-14",
+   "tipo": "reforma",
+   "decretos": [
+    105
+   ],
+   "articulos": [
+    "020"
+   ],
+   "transitorios": [
+    "105"
+   ],
+   "extraido": false,
+   "sin_cotejar": 325,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1985-02-08",
+   "tipo": "reforma",
+   "decretos": [
+    106
+   ],
+   "articulos": [
+    "079"
+   ],
+   "transitorios": [
+    "106"
+   ],
+   "extraido": false,
+   "sin_cotejar": 325,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1986-04-07",
+   "tipo": "reforma",
+   "decretos": [
+    107
+   ],
+   "articulos": [
+    "065",
+    "066",
+    "069"
+   ],
+   "transitorios": [
+    "107"
+   ],
+   "extraido": false,
+   "sin_cotejar": 324,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1986-04-07",
+   "tipo": "reforma",
+   "decretos": [
+    108
+   ],
+   "articulos": [
+    "106",
+    "107"
+   ],
+   "transitorios": [
+    "108"
+   ],
+   "extraido": false,
+   "sin_cotejar": 319,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1986-12-15",
+   "tipo": "reforma",
+   "decretos": [
+    109
+   ],
+   "articulos": [
+    "052",
+    "053",
+    "054",
+    "056",
+    "060",
+    "077"
+   ],
+   "transitorios": [
+    "107",
+    "109"
+   ],
+   "extraido": false,
+   "sin_cotejar": 322,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1986-12-23",
+   "tipo": "reforma",
+   "decretos": [
+    110
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "110"
+   ],
+   "extraido": false,
+   "sin_cotejar": 318,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1987-03-17",
+   "tipo": "reforma",
+   "decretos": [
+    111
+   ],
+   "articulos": [
+    "017",
+    "046",
+    "115",
+    "116"
+   ],
+   "transitorios": [
+    "111"
+   ],
+   "extraido": false,
+   "sin_cotejar": 309,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1987-03-17",
+   "tipo": "reforma",
+   "decretos": [
+    112
+   ],
+   "articulos": [
+    "074"
+   ],
+   "transitorios": [
+    "112"
+   ],
+   "extraido": false,
+   "sin_cotejar": 308,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1987-08-10",
+   "tipo": "reforma",
+   "decretos": [
+    113
+   ],
+   "articulos": [
+    "073",
+    "094",
+    "097",
+    "101",
+    "104",
+    "107"
+   ],
+   "transitorios": [
+    "113"
+   ],
+   "extraido": false,
+   "sin_cotejar": 299,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1987-08-10",
+   "tipo": "reforma",
+   "decretos": [
+    114
+   ],
+   "articulos": [
+    "073",
+    "074",
+    "079",
+    "089",
+    "110",
+    "111",
+    "127"
+   ],
+   "transitorios": [
+    "114"
+   ],
+   "extraido": false,
+   "sin_cotejar": 324,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1987-08-10",
+   "tipo": "reforma",
+   "decretos": [
+    115
+   ],
+   "articulos": [
+    "078"
+   ],
+   "transitorios": [
+    "115"
+   ],
+   "extraido": false,
+   "sin_cotejar": 323,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1987-08-10",
+   "tipo": "reforma",
+   "decretos": [
+    116
+   ],
+   "articulos": [
+    "027",
+    "073"
+   ],
+   "transitorios": [
+    "116"
+   ],
+   "extraido": false,
+   "sin_cotejar": 322,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1988-05-11",
+   "tipo": "reforma",
+   "decretos": [
+    117
+   ],
+   "articulos": [
+    "089"
+   ],
+   "transitorios": [
+    "117"
+   ],
+   "extraido": false,
+   "sin_cotejar": 321,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1990-04-06",
+   "tipo": "reforma",
+   "decretos": [
+    118
+   ],
+   "articulos": [
+    "005",
+    "035",
+    "036",
+    "041",
+    "054",
+    "060",
+    "073"
+   ],
+   "transitorios": [
+    "107",
+    "115",
+    "118"
+   ],
+   "extraido": false,
+   "sin_cotejar": 330,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1990-06-27",
+   "tipo": "reforma",
+   "decretos": [
+    119
+   ],
+   "articulos": [
+    "028",
+    "123"
+   ],
+   "transitorios": [
+    "119"
+   ],
+   "extraido": false,
+   "sin_cotejar": 328,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1992-01-06",
+   "tipo": "reforma",
+   "decretos": [
+    120
+   ],
+   "articulos": [
+    "027"
+   ],
+   "transitorios": [
+    "120"
+   ],
+   "extraido": false,
+   "sin_cotejar": 297,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1992-01-28",
+   "tipo": "reforma",
+   "decretos": [
+    121
+   ],
+   "articulos": [
+    "003",
+    "005",
+    "024",
+    "027",
+    "130"
+   ],
+   "transitorios": [
+    "000",
+    "121"
+   ],
+   "extraido": false,
+   "sin_cotejar": 267,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1992-01-28",
+   "tipo": "reforma",
+   "decretos": [
+    122
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [
+    "122"
+   ],
+   "extraido": false,
+   "sin_cotejar": 268,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1992-01-28",
+   "tipo": "reforma",
+   "decretos": [
+    123
+   ],
+   "articulos": [
+    "102"
+   ],
+   "transitorios": [
+    "123"
+   ],
+   "extraido": false,
+   "sin_cotejar": 270,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-03-05",
+   "tipo": "reforma",
+   "decretos": [
+    124
+   ],
+   "articulos": [
+    "003",
+    "031"
+   ],
+   "transitorios": [
+    "124"
+   ],
+   "extraido": false,
+   "sin_cotejar": 266,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-03-09",
+   "tipo": "erratas",
+   "decretos": [
+    124
+   ],
+   "articulos": [
+    "003"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 266,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-08-20",
+   "tipo": "reforma",
+   "decretos": [
+    125
+   ],
+   "articulos": [
+    "082"
+   ],
+   "transitorios": [
+    "125"
+   ],
+   "extraido": false,
+   "sin_cotejar": 265,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-08-20",
+   "tipo": "reforma",
+   "decretos": [
+    126
+   ],
+   "articulos": [
+    "028",
+    "073",
+    "123"
+   ],
+   "transitorios": [
+    "126"
+   ],
+   "extraido": false,
+   "sin_cotejar": 264,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-08-23",
+   "tipo": "erratas",
+   "decretos": [
+    126
+   ],
+   "articulos": [
+    "028"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 263,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-09-03",
+   "tipo": "reforma",
+   "decretos": [
+    127
+   ],
+   "articulos": [
+    "065",
+    "066"
+   ],
+   "transitorios": [
+    "127"
+   ],
+   "extraido": false,
+   "sin_cotejar": 262,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-09-03",
+   "tipo": "reforma",
+   "decretos": [
+    128
+   ],
+   "articulos": [
+    "041",
+    "054",
+    "056",
+    "060",
+    "063",
+    "074",
+    "100"
+   ],
+   "transitorios": [
+    "128"
+   ],
+   "extraido": false,
+   "sin_cotejar": 265,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-09-03",
+   "tipo": "reforma",
+   "decretos": [
+    129
+   ],
+   "articulos": [
+    "016",
+    "019",
+    "020",
+    "107",
+    "119"
+   ],
+   "transitorios": [
+    "129"
+   ],
+   "extraido": false,
+   "sin_cotejar": 255,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1993-10-25",
+   "tipo": "reforma",
+   "decretos": [
+    130
+   ],
+   "articulos": [
+    "031",
+    "044",
+    "073",
+    "074",
+    "076",
+    "079",
+    "089",
+    "104",
+    "105",
+    "107",
+    "119",
+    "122"
+   ],
+   "transitorios": [
+    "130"
+   ],
+   "extraido": false,
+   "sin_cotejar": 271,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1994-04-19",
+   "tipo": "reforma",
+   "decretos": [
+    131
+   ],
+   "articulos": [
+    "041"
+   ],
+   "transitorios": [
+    "131"
+   ],
+   "extraido": false,
+   "sin_cotejar": 271,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1994-07-01",
+   "tipo": "reforma",
+   "decretos": [
+    132
+   ],
+   "articulos": [
+    "082"
+   ],
+   "transitorios": [
+    "132"
+   ],
+   "extraido": false,
+   "sin_cotejar": 270,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1994-12-31",
+   "tipo": "reforma",
+   "decretos": [
+    133
+   ],
+   "articulos": [
+    "021",
+    "055",
+    "073",
+    "076",
+    "079",
+    "089",
+    "093",
+    "094",
+    "095",
+    "096",
+    "097",
+    "098",
+    "099",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "110",
+    "111",
+    "116",
+    "122",
+    "123"
+   ],
+   "transitorios": [
+    "133"
+   ],
+   "extraido": false,
+   "sin_cotejar": 241,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1995-01-03",
+   "tipo": "erratas",
+   "decretos": [
+    133
+   ],
+   "articulos": [
+    "122"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 241,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1995-03-02",
+   "tipo": "reforma",
+   "decretos": [
+    134
+   ],
+   "articulos": [
+    "028"
+   ],
+   "transitorios": [
+    "134"
+   ],
+   "extraido": false,
+   "sin_cotejar": 240,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1996-07-03",
+   "tipo": "reforma",
+   "decretos": [
+    135
+   ],
+   "articulos": [
+    "016",
+    "020",
+    "021",
+    "022",
+    "073"
+   ],
+   "transitorios": [
+    "135"
+   ],
+   "extraido": false,
+   "sin_cotejar": 236,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1996-08-22",
+   "tipo": "reforma",
+   "decretos": [
+    136
+   ],
+   "articulos": [
+    "035",
+    "036",
+    "041",
+    "054",
+    "056",
+    "060",
+    "073",
+    "074",
+    "094",
+    "098",
+    "099",
+    "101",
+    "105",
+    "108",
+    "110",
+    "111",
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "136"
+   ],
+   "extraido": false,
+   "sin_cotejar": 109,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1997-03-20",
+   "tipo": "reforma",
+   "decretos": [
+    137
+   ],
+   "articulos": [
+    "030",
+    "032",
+    "037"
+   ],
+   "transitorios": [
+    "137"
+   ],
+   "extraido": false,
+   "sin_cotejar": 93,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-02-26",
+   "tipo": "reforma",
+   "decretos": [
+    138
+   ],
+   "articulos": [],
+   "transitorios": [
+    "137",
+    "138"
+   ],
+   "extraido": false,
+   "sin_cotejar": 93,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-03-08",
+   "tipo": "reforma",
+   "decretos": [
+    139
+   ],
+   "articulos": [
+    "016",
+    "019",
+    "022",
+    "123"
+   ],
+   "transitorios": [
+    "139"
+   ],
+   "extraido": false,
+   "sin_cotejar": 87,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-06-11",
+   "tipo": "reforma",
+   "decretos": [
+    140
+   ],
+   "articulos": [
+    "094",
+    "097",
+    "100",
+    "107"
+   ],
+   "transitorios": [
+    "140"
+   ],
+   "extraido": false,
+   "sin_cotejar": 76,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-06-28",
+   "tipo": "reforma",
+   "decretos": [
+    141
+   ],
+   "articulos": [
+    "004",
+    "025"
+   ],
+   "transitorios": [
+    "141"
+   ],
+   "extraido": false,
+   "sin_cotejar": 75,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-06-28",
+   "tipo": "reforma",
+   "decretos": [
+    142
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "142"
+   ],
+   "extraido": false,
+   "sin_cotejar": 75,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-06-28",
+   "tipo": "reforma",
+   "decretos": [
+    143
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "143"
+   ],
+   "extraido": false,
+   "sin_cotejar": 76,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-07-29",
+   "tipo": "reforma",
+   "decretos": [
+    144
+   ],
+   "articulos": [
+    "058"
+   ],
+   "transitorios": [
+    "144"
+   ],
+   "extraido": false,
+   "sin_cotejar": 75,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-07-30",
+   "tipo": "reforma",
+   "decretos": [
+    145
+   ],
+   "articulos": [
+    "073",
+    "074",
+    "078",
+    "079"
+   ],
+   "transitorios": [
+    "145"
+   ],
+   "extraido": false,
+   "sin_cotejar": 61,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-09-13",
+   "tipo": "reforma",
+   "decretos": [
+    146
+   ],
+   "articulos": [
+    "102"
+   ],
+   "transitorios": [
+    "146"
+   ],
+   "extraido": false,
+   "sin_cotejar": 59,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1999-12-23",
+   "tipo": "reforma",
+   "decretos": [
+    147
+   ],
+   "articulos": [
+    "115"
+   ],
+   "transitorios": [
+    "147"
+   ],
+   "extraido": false,
+   "sin_cotejar": 44,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2000-04-07",
+   "tipo": "reforma",
+   "decretos": [
+    148
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [
+    "148"
+   ],
+   "extraido": false,
+   "sin_cotejar": 44,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2000-04-12",
+   "tipo": "erratas",
+   "decretos": [
+    148
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 43,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2000-09-21",
+   "tipo": "reforma",
+   "decretos": [
+    149
+   ],
+   "articulos": [
+    "020"
+   ],
+   "transitorios": [
+    "149"
+   ],
+   "extraido": false,
+   "sin_cotejar": 37,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2000-09-21",
+   "tipo": "reforma",
+   "decretos": [
+    150
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "150"
+   ],
+   "extraido": false,
+   "sin_cotejar": 36,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2001-08-14",
+   "tipo": "reforma",
+   "decretos": [
+    151
+   ],
+   "articulos": [
+    "001",
+    "002",
+    "004",
+    "018",
+    "115"
+   ],
+   "transitorios": [
+    "151"
+   ],
+   "extraido": false,
+   "sin_cotejar": 34,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2002-06-14",
+   "tipo": "reforma",
+   "decretos": [
+    152
+   ],
+   "articulos": [
+    "113"
+   ],
+   "transitorios": [
+    "152"
+   ],
+   "extraido": false,
+   "sin_cotejar": 34,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2002-11-12",
+   "tipo": "reforma",
+   "decretos": [
+    153
+   ],
+   "articulos": [
+    "003",
+    "031"
+   ],
+   "transitorios": [
+    "153"
+   ],
+   "extraido": false,
+   "sin_cotejar": 29,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2003-09-29",
+   "tipo": "reforma",
+   "decretos": [
+    154
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "154"
+   ],
+   "extraido": false,
+   "sin_cotejar": 30,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2003-10-29",
+   "tipo": "reforma",
+   "decretos": [
+    155
+   ],
+   "articulos": [
+    "063",
+    "077"
+   ],
+   "transitorios": [
+    "155"
+   ],
+   "extraido": false,
+   "sin_cotejar": 27,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2004-04-05",
+   "tipo": "reforma",
+   "decretos": [
+    156
+   ],
+   "articulos": [
+    "073",
+    "089"
+   ],
+   "transitorios": [
+    "156"
+   ],
+   "extraido": false,
+   "sin_cotejar": 27,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2004-07-22",
+   "tipo": "reforma",
+   "decretos": [
+    157
+   ],
+   "articulos": [],
+   "transitorios": [
+    "137",
+    "157"
+   ],
+   "extraido": false,
+   "sin_cotejar": 27,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2004-07-30",
+   "tipo": "reforma",
+   "decretos": [
+    158
+   ],
+   "articulos": [
+    "074"
+   ],
+   "transitorios": [
+    "158"
+   ],
+   "extraido": false,
+   "sin_cotejar": 22,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2004-08-02",
+   "tipo": "reforma",
+   "decretos": [
+    159
+   ],
+   "articulos": [
+    "065"
+   ],
+   "transitorios": [
+    "159"
+   ],
+   "extraido": false,
+   "sin_cotejar": 21,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2004-09-27",
+   "tipo": "reforma",
+   "decretos": [
+    160
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "160"
+   ],
+   "extraido": false,
+   "sin_cotejar": 20,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2005-06-20",
+   "tipo": "reforma",
+   "decretos": [
+    161
+   ],
+   "articulos": [
+    "021"
+   ],
+   "transitorios": [
+    "161"
+   ],
+   "extraido": false,
+   "sin_cotejar": 20,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2005-11-28",
+   "tipo": "reforma",
+   "decretos": [
+    162
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "162"
+   ],
+   "extraido": false,
+   "sin_cotejar": 20,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2005-12-08",
+   "tipo": "reforma",
+   "decretos": [
+    163
+   ],
+   "articulos": [
+    "046",
+    "073",
+    "076",
+    "105"
+   ],
+   "transitorios": [
+    "163"
+   ],
+   "extraido": false,
+   "sin_cotejar": 15,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2005-12-09",
+   "tipo": "reforma",
+   "decretos": [
+    164
+   ],
+   "articulos": [
+    "014",
+    "022"
+   ],
+   "transitorios": [
+    "164"
+   ],
+   "extraido": false,
+   "sin_cotejar": 12,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2005-12-12",
+   "tipo": "reforma",
+   "decretos": [
+    165
+   ],
+   "articulos": [
+    "018"
+   ],
+   "transitorios": [
+    "165"
+   ],
+   "extraido": false,
+   "sin_cotejar": 11,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2006-04-07",
+   "tipo": "reforma",
+   "decretos": [
+    166
+   ],
+   "articulos": [
+    "026",
+    "073"
+   ],
+   "transitorios": [
+    "166"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2006-09-14",
+   "tipo": "reforma",
+   "decretos": [
+    167
+   ],
+   "articulos": [
+    "105"
+   ],
+   "transitorios": [
+    "167"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2006-12-04",
+   "tipo": "reforma",
+   "decretos": [
+    168
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "168"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2006-12-04",
+   "tipo": "reforma",
+   "decretos": [
+    169
+   ],
+   "articulos": [
+    "001"
+   ],
+   "transitorios": [
+    "169"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-02-12",
+   "tipo": "reforma",
+   "decretos": [
+    170
+   ],
+   "articulos": [
+    "076",
+    "089"
+   ],
+   "transitorios": [
+    "170"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-06-19",
+   "tipo": "reforma",
+   "decretos": [
+    171
+   ],
+   "articulos": [
+    "082"
+   ],
+   "transitorios": [
+    "171"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-06-19",
+   "tipo": "reforma",
+   "decretos": [
+    172
+   ],
+   "articulos": [
+    "055"
+   ],
+   "transitorios": [
+    "172"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-07-20",
+   "tipo": "reforma",
+   "decretos": [
+    173
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "173"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-07-20",
+   "tipo": "reforma",
+   "decretos": [
+    174
+   ],
+   "articulos": [
+    "006"
+   ],
+   "transitorios": [
+    "174"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-08-02",
+   "tipo": "reforma",
+   "decretos": [
+    175
+   ],
+   "articulos": [
+    "029",
+    "073",
+    "090",
+    "092",
+    "093",
+    "095",
+    "110",
+    "111"
+   ],
+   "transitorios": [
+    "175"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-08-15",
+   "tipo": "reforma",
+   "decretos": [
+    176
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "176"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-09-27",
+   "tipo": "reforma",
+   "decretos": [
+    177
+   ],
+   "articulos": [
+    "099"
+   ],
+   "transitorios": [
+    "177"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2007-11-13",
+   "tipo": "reforma",
+   "decretos": [
+    178
+   ],
+   "articulos": [
+    "006",
+    "041",
+    "085",
+    "097",
+    "099",
+    "108",
+    "116",
+    "122",
+    "134"
+   ],
+   "transitorios": [
+    "178"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2008-05-07",
+   "tipo": "reforma",
+   "decretos": [
+    179
+   ],
+   "articulos": [
+    "073",
+    "074",
+    "079",
+    "116",
+    "122",
+    "134"
+   ],
+   "transitorios": [
+    "179"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2008-06-18",
+   "tipo": "reforma",
+   "decretos": [
+    180
+   ],
+   "articulos": [
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "073",
+    "115",
+    "123"
+   ],
+   "transitorios": [
+    "180"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2008-08-15",
+   "tipo": "reforma",
+   "decretos": [
+    181
+   ],
+   "articulos": [
+    "069",
+    "093"
+   ],
+   "transitorios": [
+    "181"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2008-08-29",
+   "tipo": "reforma",
+   "decretos": [
+    182
+   ],
+   "articulos": [
+    "088"
+   ],
+   "transitorios": [
+    "182"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2008-09-26",
+   "tipo": "reforma",
+   "decretos": [
+    183
+   ],
+   "articulos": [
+    "116"
+   ],
+   "transitorios": [
+    "183"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2009-04-30",
+   "tipo": "reforma",
+   "decretos": [
+    184
+   ],
+   "articulos": [
+    "004",
+    "073"
+   ],
+   "transitorios": [
+    "184"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2009-04-30",
+   "tipo": "reforma",
+   "decretos": [
+    185
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "185"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2009-05-04",
+   "tipo": "reforma",
+   "decretos": [
+    186
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "186"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2009-06-01",
+   "tipo": "reforma",
+   "decretos": [
+    187
+   ],
+   "articulos": [
+    "016"
+   ],
+   "transitorios": [
+    "187"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2009-06-25",
+   "tipo": "erratas",
+   "decretos": [
+    187
+   ],
+   "articulos": [
+    "016"
+   ],
+   "transitorios": [],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2009-08-14",
+   "tipo": "reforma",
+   "decretos": [
+    188
+   ],
+   "articulos": [],
+   "transitorios": [
+    "165",
+    "188"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2009-08-24",
+   "tipo": "reforma",
+   "decretos": [
+    189
+   ],
+   "articulos": [
+    "075",
+    "115",
+    "116",
+    "122",
+    "123",
+    "127"
+   ],
+   "transitorios": [
+    "189"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2010-04-27",
+   "tipo": "reforma",
+   "decretos": [
+    190
+   ],
+   "articulos": [
+    "122"
+   ],
+   "transitorios": [
+    "190"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2010-07-29",
+   "tipo": "reforma",
+   "decretos": [
+    191
+   ],
+   "articulos": [
+    "017"
+   ],
+   "transitorios": [
+    "191"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2011-04-13",
+   "tipo": "reforma",
+   "decretos": [
+    192
+   ],
+   "articulos": [
+    "043"
+   ],
+   "transitorios": [
+    "192"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2011-06-06",
+   "tipo": "reforma",
+   "decretos": [
+    193
+   ],
+   "articulos": [
+    "094",
+    "103",
+    "104",
+    "107"
+   ],
+   "transitorios": [
+    "193"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2011-06-10",
+   "tipo": "reforma",
+   "decretos": [
+    194
+   ],
+   "articulos": [
+    "001",
+    "003",
+    "011",
+    "015",
+    "018",
+    "029",
+    "033",
+    "089",
+    "097",
+    "102",
+    "105"
+   ],
+   "transitorios": [
+    "194"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2011-07-14",
+   "tipo": "reforma",
+   "decretos": [
+    195
+   ],
+   "articulos": [
+    "019",
+    "020",
+    "073"
+   ],
+   "transitorios": [
+    "195"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2011-08-17",
+   "tipo": "reforma",
+   "decretos": [
+    196
+   ],
+   "articulos": [
+    "071",
+    "072",
+    "078"
+   ],
+   "transitorios": [
+    "196"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2011-10-12",
+   "tipo": "reforma",
+   "decretos": [
+    197
+   ],
+   "articulos": [
+    "004",
+    "073"
+   ],
+   "transitorios": [
+    "197"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2011-10-12",
+   "tipo": "reforma",
+   "decretos": [
+    198
+   ],
+   "articulos": [
+    "004",
+    "073"
+   ],
+   "transitorios": [
+    "198"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2011-10-13",
+   "tipo": "reforma",
+   "decretos": [
+    199
+   ],
+   "articulos": [
+    "004",
+    "027"
+   ],
+   "transitorios": [
+    "199"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2012-02-08",
+   "tipo": "reforma",
+   "decretos": [
+    200
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [
+    "200"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2012-02-09",
+   "tipo": "reforma",
+   "decretos": [
+    201
+   ],
+   "articulos": [
+    "003",
+    "031"
+   ],
+   "transitorios": [
+    "201"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2012-06-25",
+   "tipo": "reforma",
+   "decretos": [
+    202
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "202"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2012-08-09",
+   "tipo": "reforma",
+   "decretos": [
+    203
+   ],
+   "articulos": [
+    "035",
+    "036",
+    "071",
+    "073",
+    "074",
+    "076",
+    "078",
+    "083",
+    "084",
+    "085",
+    "087",
+    "089",
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "203"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2012-10-15",
+   "tipo": "reforma",
+   "decretos": [
+    204
+   ],
+   "articulos": [
+    "046",
+    "076",
+    "105"
+   ],
+   "transitorios": [
+    "204"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2012-11-30",
+   "tipo": "reforma",
+   "decretos": [
+    205
+   ],
+   "articulos": [
+    "040"
+   ],
+   "transitorios": [
+    "205"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-02-26",
+   "tipo": "reforma",
+   "decretos": [
+    206
+   ],
+   "articulos": [
+    "003",
+    "073"
+   ],
+   "transitorios": [
+    "206"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-06-05",
+   "tipo": "reforma",
+   "decretos": [
+    207
+   ],
+   "articulos": [
+    "025",
+    "026"
+   ],
+   "transitorios": [
+    "207"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-06-11",
+   "tipo": "reforma",
+   "decretos": [
+    208
+   ],
+   "articulos": [
+    "006",
+    "007",
+    "027",
+    "028",
+    "073",
+    "078",
+    "094",
+    "105"
+   ],
+   "transitorios": [
+    "208"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-07-19",
+   "tipo": "reforma",
+   "decretos": [
+    209
+   ],
+   "articulos": [
+    "024"
+   ],
+   "transitorios": [
+    "209"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-09-30",
+   "tipo": "reforma",
+   "decretos": [
+    210
+   ],
+   "articulos": [
+    "037"
+   ],
+   "transitorios": [
+    "210"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-10-08",
+   "tipo": "reforma",
+   "decretos": [
+    211
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "211"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-12-20",
+   "tipo": "reforma",
+   "decretos": [
+    212
+   ],
+   "articulos": [
+    "025",
+    "027",
+    "028"
+   ],
+   "transitorios": [
+    "212"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-12-27",
+   "tipo": "reforma",
+   "decretos": [
+    213
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "213"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2013-12-27",
+   "tipo": "reforma",
+   "decretos": [
+    214
+   ],
+   "articulos": [
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "214"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2014-02-07",
+   "tipo": "reforma",
+   "decretos": [
+    215
+   ],
+   "articulos": [
+    "006",
+    "073",
+    "076",
+    "089",
+    "105",
+    "108",
+    "110",
+    "111",
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "215"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2014-02-10",
+   "tipo": "reforma",
+   "decretos": [
+    216
+   ],
+   "articulos": [
+    "026",
+    "028",
+    "029",
+    "035",
+    "041",
+    "054",
+    "055",
+    "059",
+    "065",
+    "069",
+    "073",
+    "074",
+    "076",
+    "078",
+    "082",
+    "083",
+    "084",
+    "089",
+    "090",
+    "093",
+    "095",
+    "099",
+    "102",
+    "105",
+    "107",
+    "110",
+    "111",
+    "115",
+    "116",
+    "119",
+    "122"
+   ],
+   "transitorios": [
+    "216"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2014-06-17",
+   "tipo": "reforma",
+   "decretos": [
+    217
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [
+    "217"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2014-06-17",
+   "tipo": "reforma",
+   "decretos": [
+    218
+   ],
+   "articulos": [
+    "108"
+   ],
+   "transitorios": [
+    "218"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2014-06-17",
+   "tipo": "reforma",
+   "decretos": [
+    219
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "219"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2014-07-07",
+   "tipo": "reforma",
+   "decretos": [
+    220
+   ],
+   "articulos": [
+    "041"
+   ],
+   "transitorios": [
+    "220"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2015-05-22",
+   "tipo": "reforma",
+   "decretos": [
+    221
+   ],
+   "articulos": [
+    "002"
+   ],
+   "transitorios": [
+    "221"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2015-05-26",
+   "tipo": "reforma",
+   "decretos": [
+    222
+   ],
+   "articulos": [
+    "025",
+    "073",
+    "079",
+    "116",
+    "117"
+   ],
+   "transitorios": [
+    "222"
+   ],
+   "extraido": false,
+   "sin_cotejar": 3,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2015-05-27",
+   "tipo": "reforma",
+   "decretos": [
+    223
+   ],
+   "articulos": [
+    "022",
+    "028",
+    "041",
+    "073",
+    "074",
+    "076",
+    "079",
+    "104",
+    "108",
+    "109",
+    "113",
+    "114",
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "223"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2015-07-02",
+   "tipo": "reforma",
+   "decretos": [
+    224
+   ],
+   "articulos": [
+    "018",
+    "073"
+   ],
+   "transitorios": [
+    "224"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2015-07-10",
+   "tipo": "reforma",
+   "decretos": [
+    225
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "225"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2016-01-27",
+   "tipo": "reforma",
+   "decretos": [
+    226
+   ],
+   "articulos": [
+    "026",
+    "041",
+    "123"
+   ],
+   "transitorios": [
+    "226"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2016-01-29",
+   "tipo": "reforma",
+   "decretos": [
+    227
+   ],
+   "articulos": [
+    "002",
+    "003",
+    "005",
+    "006",
+    "017",
+    "018",
+    "021",
+    "026",
+    "027",
+    "028",
+    "031",
+    "036",
+    "040",
+    "041",
+    "043",
+    "044",
+    "053",
+    "055",
+    "056",
+    "062",
+    "071",
+    "073",
+    "076",
+    "079",
+    "082",
+    "089",
+    "095",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "110",
+    "111",
+    "115",
+    "117",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "127",
+    "130",
+    "131",
+    "133",
+    "134",
+    "135"
+   ],
+   "transitorios": [
+    "227"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2016-07-25",
+   "tipo": "reforma",
+   "decretos": [
+    228
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "228"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2016-08-15",
+   "tipo": "reforma",
+   "decretos": [
+    229
+   ],
+   "articulos": [
+    "011"
+   ],
+   "transitorios": [
+    "229"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2017-02-05",
+   "tipo": "reforma",
+   "decretos": [
+    230
+   ],
+   "articulos": [
+    "025",
+    "073"
+   ],
+   "transitorios": [
+    "230"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2017-02-24",
+   "tipo": "reforma",
+   "decretos": [
+    231
+   ],
+   "articulos": [
+    "107",
+    "123"
+   ],
+   "transitorios": [
+    "231"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2017-09-15",
+   "tipo": "reforma",
+   "decretos": [
+    232
+   ],
+   "articulos": [
+    "016",
+    "017",
+    "073"
+   ],
+   "transitorios": [
+    "232"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2018-08-27",
+   "tipo": "reforma",
+   "decretos": [
+    233
+   ],
+   "articulos": [],
+   "transitorios": [
+    "216",
+    "233"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2019-03-14",
+   "tipo": "reforma",
+   "decretos": [
+    234
+   ],
+   "articulos": [
+    "022",
+    "073"
+   ],
+   "transitorios": [
+    "234"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2019-03-26",
+   "tipo": "reforma",
+   "decretos": [
+    235
+   ],
+   "articulos": [
+    "010",
+    "016",
+    "021",
+    "031",
+    "035",
+    "036",
+    "073",
+    "076",
+    "078",
+    "089"
+   ],
+   "transitorios": [
+    "235"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2019-04-12",
+   "tipo": "reforma",
+   "decretos": [
+    236
+   ],
+   "articulos": [
+    "019"
+   ],
+   "transitorios": [
+    "236"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2019-05-15",
+   "tipo": "reforma",
+   "decretos": [
+    237
+   ],
+   "articulos": [
+    "003",
+    "031",
+    "073"
+   ],
+   "transitorios": [
+    "237"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2019-06-06",
+   "tipo": "reforma",
+   "decretos": [
+    238
+   ],
+   "articulos": [
+    "002",
+    "004",
+    "035",
+    "041",
+    "052",
+    "053",
+    "056",
+    "094",
+    "115"
+   ],
+   "transitorios": [
+    "238"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2019-08-09",
+   "tipo": "reforma",
+   "decretos": [
+    239
+   ],
+   "articulos": [
+    "002"
+   ],
+   "transitorios": [
+    "239"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2019-12-20",
+   "tipo": "reforma",
+   "decretos": [
+    240
+   ],
+   "articulos": [
+    "035",
+    "036",
+    "041",
+    "081",
+    "084",
+    "099",
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "240"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2020-03-06",
+   "tipo": "reforma",
+   "decretos": [
+    241
+   ],
+   "articulos": [
+    "028"
+   ],
+   "transitorios": [
+    "241"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2020-05-08",
+   "tipo": "reforma",
+   "decretos": [
+    242
+   ],
+   "articulos": [
+    "004"
+   ],
+   "transitorios": [
+    "242"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2020-12-18",
+   "tipo": "reforma",
+   "decretos": [
+    243
+   ],
+   "articulos": [
+    "004",
+    "073",
+    "115",
+    "122"
+   ],
+   "transitorios": [
+    "243"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2020-12-24",
+   "tipo": "reforma",
+   "decretos": [
+    244
+   ],
+   "articulos": [
+    "004",
+    "073"
+   ],
+   "transitorios": [
+    "244"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2021-02-19",
+   "tipo": "reforma",
+   "decretos": [
+    245
+   ],
+   "articulos": [
+    "108",
+    "111"
+   ],
+   "transitorios": [
+    "245"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2021-03-11",
+   "tipo": "reforma",
+   "decretos": [
+    246
+   ],
+   "articulos": [
+    "094",
+    "097",
+    "099",
+    "100",
+    "105",
+    "107"
+   ],
+   "transitorios": [
+    "246"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2021-05-17",
+   "tipo": "reforma",
+   "decretos": [
+    247
+   ],
+   "articulos": [
+    "030"
+   ],
+   "transitorios": [
+    "247"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2021-05-17",
+   "tipo": "reforma",
+   "decretos": [
+    248
+   ],
+   "articulos": [
+    "043"
+   ],
+   "transitorios": [
+    "248"
+   ],
+   "extraido": false,
+   "sin_cotejar": 1,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2021-05-17",
+   "tipo": "reforma",
+   "decretos": [
+    249
+   ],
+   "articulos": [
+    "043"
+   ],
+   "transitorios": [
+    "249"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2021-05-17",
+   "tipo": "reforma",
+   "decretos": [
+    250
+   ],
+   "articulos": [
+    "074"
+   ],
+   "transitorios": [
+    "250"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2021-05-28",
+   "tipo": "reforma",
+   "decretos": [
+    251
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "251"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2022-11-18",
+   "tipo": "reforma",
+   "decretos": [
+    252
+   ],
+   "articulos": [],
+   "transitorios": [
+    "235",
+    "252"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2023-05-08",
+   "tipo": "reforma",
+   "decretos": [
+    253
+   ],
+   "articulos": [
+    "116"
+   ],
+   "transitorios": [
+    "253"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2023-05-29",
+   "tipo": "reforma",
+   "decretos": [
+    254
+   ],
+   "articulos": [
+    "038",
+    "102"
+   ],
+   "transitorios": [
+    "254"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2023-06-06",
+   "tipo": "reforma",
+   "decretos": [
+    255
+   ],
+   "articulos": [
+    "055",
+    "091"
+   ],
+   "transitorios": [
+    "255"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-01-24",
+   "tipo": "reforma",
+   "decretos": [
+    256
+   ],
+   "articulos": [
+    "065"
+   ],
+   "transitorios": [
+    "256"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-03-22",
+   "tipo": "reforma",
+   "decretos": [
+    257
+   ],
+   "articulos": [],
+   "transitorios": [
+    "257"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-09-15",
+   "tipo": "reforma",
+   "decretos": [
+    258
+   ],
+   "articulos": [
+    "017",
+    "020",
+    "076",
+    "089",
+    "094",
+    "095",
+    "096",
+    "097",
+    "098",
+    "099",
+    "100",
+    "101",
+    "105",
+    "107",
+    "110",
+    "111",
+    "113",
+    "116",
+    "122",
+    "123"
+   ],
+   "transitorios": [
+    "258"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-09-30",
+   "tipo": "reforma",
+   "decretos": [
+    259
+   ],
+   "articulos": [
+    "013",
+    "016",
+    "021",
+    "032",
+    "055",
+    "073",
+    "076",
+    "078",
+    "082",
+    "089",
+    "123",
+    "129"
+   ],
+   "transitorios": [
+    "259"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-09-30",
+   "tipo": "reforma",
+   "decretos": [
+    260
+   ],
+   "articulos": [
+    "002"
+   ],
+   "transitorios": [
+    "260"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-10-30",
+   "tipo": "reforma",
+   "decretos": [
+    261
+   ],
+   "articulos": [
+    "028"
+   ],
+   "transitorios": [
+    "261"
+   ],
+   "extraido": false,
+   "sin_cotejar": 1,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-10-31",
+   "tipo": "reforma",
+   "decretos": [
+    262
+   ],
+   "articulos": [
+    "025",
+    "027",
+    "028"
+   ],
+   "transitorios": [
+    "262"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-10-31",
+   "tipo": "reforma",
+   "decretos": [
+    263
+   ],
+   "articulos": [
+    "105",
+    "107"
+   ],
+   "transitorios": [
+    "263"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-11-15",
+   "tipo": "reforma",
+   "decretos": [
+    264
+   ],
+   "articulos": [
+    "004",
+    "021",
+    "041",
+    "073",
+    "116",
+    "122",
+    "123"
+   ],
+   "transitorios": [
+    "264"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-12-02",
+   "tipo": "reforma",
+   "decretos": [
+    265
+   ],
+   "articulos": [
+    "004",
+    "027"
+   ],
+   "transitorios": [
+    "265"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-12-02",
+   "tipo": "reforma",
+   "decretos": [
+    266
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "266"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-12-02",
+   "tipo": "reforma",
+   "decretos": [
+    267
+   ],
+   "articulos": [
+    "003",
+    "004",
+    "073"
+   ],
+   "transitorios": [
+    "267"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-12-20",
+   "tipo": "reforma",
+   "decretos": [
+    268
+   ],
+   "articulos": [
+    "003",
+    "006",
+    "026",
+    "027",
+    "028",
+    "041",
+    "076",
+    "078",
+    "089",
+    "105",
+    "113",
+    "116",
+    "123",
+    "134"
+   ],
+   "transitorios": [
+    "268"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-12-31",
+   "tipo": "reforma",
+   "decretos": [
+    269
+   ],
+   "articulos": [
+    "019"
+   ],
+   "transitorios": [
+    "269"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2024-12-31",
+   "tipo": "reforma",
+   "decretos": [
+    270
+   ],
+   "articulos": [
+    "021"
+   ],
+   "transitorios": [
+    "270"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2025-01-17",
+   "tipo": "reforma",
+   "decretos": [
+    271
+   ],
+   "articulos": [
+    "004",
+    "005"
+   ],
+   "transitorios": [
+    "271"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2025-03-17",
+   "tipo": "reforma",
+   "decretos": [
+    272
+   ],
+   "articulos": [
+    "004",
+    "027"
+   ],
+   "transitorios": [
+    "272"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2025-04-01",
+   "tipo": "reforma",
+   "decretos": [
+    273
+   ],
+   "articulos": [
+    "019",
+    "040"
+   ],
+   "transitorios": [
+    "273"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2025-04-01",
+   "tipo": "reforma",
+   "decretos": [
+    274
+   ],
+   "articulos": [
+    "055",
+    "059",
+    "082",
+    "115",
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "274"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2025-04-01",
+   "tipo": "reforma",
+   "decretos": [
+    275
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "275"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2025-04-15",
+   "tipo": "reforma",
+   "decretos": [
+    276
+   ],
+   "articulos": [
+    "025",
+    "073"
+   ],
+   "transitorios": [
+    "276"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2025-10-09",
+   "tipo": "reforma",
+   "decretos": [
+    277
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "277"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2025-10-15",
+   "tipo": "reforma",
+   "decretos": [
+    278
+   ],
+   "articulos": [
+    "076",
+    "078"
+   ],
+   "transitorios": [
+    "278"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2026-03-03",
+   "tipo": "reforma",
+   "decretos": [
+    279
+   ],
+   "articulos": [
+    "123"
+   ],
+   "transitorios": [
+    "279"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2026-04-10",
+   "tipo": "reforma",
+   "decretos": [
+    280
+   ],
+   "articulos": [
+    "127"
+   ],
+   "transitorios": [
+    "280"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2026-04-23",
+   "tipo": "reforma",
+   "decretos": [
+    281
+   ],
+   "articulos": [
+    "115",
+    "116",
+    "134"
+   ],
+   "transitorios": [
+    "281"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "reforma",
+   "decretos": [
+    282
+   ],
+   "articulos": [
+    "073"
+   ],
+   "transitorios": [
+    "282"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2026-06-02",
+   "tipo": "reforma",
+   "decretos": [
+    283
+   ],
+   "articulos": [
+    "035",
+    "094",
+    "096",
+    "098",
+    "100",
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "258",
+    "283"
+   ],
+   "extraido": false,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2026-06-02",
+   "tipo": "reforma",
+   "decretos": [
+    284
+   ],
+   "articulos": [
+    "041"
+   ],
+   "transitorios": [
+    "284"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "2026-10-07",
+   "tipo": "reforma",
+   "decretos": [
+    285
+   ],
+   "articulos": [
+    "082",
+    "116",
+    "122"
+   ],
+   "transitorios": [
+    "285"
+   ],
+   "extraido": true,
+   "sin_cotejar": 0,
+   "sin_causa": []
+  }
+ ],
+ "sin_ligar": [
+  "decreto 9 (1931-02-07) sin publicación en la transcripción"
+ ],
+ "reformas_omitidas": {
+  "027": [
+   "1934-03-03"
+  ],
+  "043": [
+   "1931-02-07"
+  ],
+  "045": [
+   "1931-02-07"
+  ],
+  "073": [
+   "1934-12-13",
+   "1951-03-14"
+  ],
+  "079": [
+   "1966-10-21"
+  ],
+  "088": [
+   "1966-10-21"
+  ],
+  "107": [
+   "1975-02-17"
+  ],
+  "108": [
+   "1995-01-03"
+  ],
+  "135": [
+   "1966-10-21"
+  ]
+ }
+}

@@ -12,6 +12,16 @@
       "^\\d{1,4}\\s*de\\s+\\d{2,4}$"
     ]
   },
+  "lineas": {
+    "cpeum": {
+      "rama": "cpeum-1917",
+      "anclas": "cpeum",
+      "transcripcion": {
+        "repo": "ceyusa/cpeum-decretos",
+        "commit": "a369bbf86a825120608aa1e04f496d01b6b0edf6"
+      }
+    }
+  },
   "versiones_fuera": {
     "lgs": {
       "2021-11-22": "el artículo 10 Bis pierde su tercer párrafo y su nota: el PDF los trae tras el corchete de la porción invalidada",

@@ -37,6 +37,7 @@ Publicacion).
 | `historico/declarar.py` | Declara en `documentos.json` las leyes federales del registro vigente (`leyes-federales/fuentes.json`), con el número que tuvo su PDF antes de nombrarse por sigla; lo saca de los índices de LeyesBiblio archivados. |
 | `historico/cadena.py` | Por cada versión, en orden: extrae, pasa las compuertas del extractor y hace el commit en la rama del documento, fechado el día del DOF. Continúa una rama a medias si es prefijo del plan con el mismo extractor. |
 | `historico/coherencia.py` | La compuerta de la cadena (ver abajo). |
+| `historico/reconstruccion.py` | La línea del tiempo de la CPEUM desde 1917, un commit por publicación del DOF (ver «Línea del tiempo desde 1917»). |
 | `historico/faltantes.py` | Las publicaciones que anotan los artículos y no tienen versión en la rama. |
 | `historico/reedicion.py` | Prueba, con el texto de los dos PDF, que un cambio sin reforma lo hizo la Cámara. |
 | `almacen/` | El Worker `historico-capturas` (Cloudflare, sobre R2): la copia propia de cada PDF archivado, por su sha256. Leer es público (`GET /{sha256}`, `GET /lista`); guardar pide `HISTORICO_ALMACEN_TOKEN` y el cuerpo tiene que ser un PDF con esa huella. Las tandas leen de ahí antes que de Wayback y guardan lo que bajan (`historico/almacen.py`); `copiar-capturas.yml`, a mano, lleva lo que falte. Se despliega a mano (`npx wrangler deploy` en `almacen/`): este repo no tiene los secrets de Cloudflare. |
@@ -201,6 +202,66 @@ la versión es la fecha más reciente que anotan los artículos, con
 `Publicacion-Origen: notas`) y solo rehace la suya.
 Si el defecto también está en el texto vigente, es del extractor: va como
 issue a su repo y la rama espera a que se corrija.
+
+## Línea del tiempo desde 1917
+
+Antes de 2006 no hay PDF consolidado de la CPEUM: existen el texto original y
+cada decreto. `python -m historico linea cpeum` arma la cadena completa, un
+commit por publicación del DOF (el original, cada decreto y cada fe de
+erratas), en la rama que declara `lineas` de `documentos.json`. Usa tres
+fuentes:
+
+- **Las anclas**: las versiones extraídas de la rama `cpeum`. El estado de un
+  artículo en la última publicación que cubre un ancla es el del ancla.
+- **Una transcripción pública** de los decretos aplicados uno por uno
+  (`lineas.cpeum.transcripcion`: repo y commit fijo). Da la estructura (qué
+  publicación tocó qué párrafo) y el texto de lo que ya no existía en 2006.
+  No converge sola con el texto oficial (omite reformas y normaliza incisos),
+  así que nunca manda sobre un ancla.
+- **La cronología** de `congreso-mexicano` (`cronologia/cpeum.json`): el
+  número, el título y los archivos de cada decreto.
+
+Un párrafo de la transcripción que llega sin cambios a un ancla lleva la
+redacción oficial desde la publicación en que nació. Si las notas de la Cámara
+anotan en ese tramo una reforma del artículo que la transcripción no aplicó,
+la redacción oficial vale solo desde esa fecha. Un párrafo que la
+transcripción reemplaza antes de llegar a un ancla queda transcrito: es lo
+único sin cotejar. Entre dos anclas, lo que la Cámara retocó sin reforma
+(puntuación, acentos, notas «sic») no es un cambio de la ley: vale la lectura
+más reciente hacia atrás. Las notas de reforma no van en el texto, y los
+transitorios de cada decreto salen de la transcripción (`transitorios/`).
+
+```
+Reforma CPEUM (DOF 1979-08-06): art. 107
+
+DECRETO por el que se modifican las fracciones V y VI del artículo 107 …
+
+Documento: cpeum
+Tipo: reforma            (alta: el original; erratas: fe de erratas o aclaración)
+Decreto: 90
+Publicacion: 1979-08-06
+Medio: DOF
+Articulos-Modificados: 107
+Transitorios: 090
+Decreto-Fuente: https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_090_06ago79_ima.pdf
+Verificacion: reconstruido
+Parrafos-Sin-Cotejar: 331
+Transcripcion: ceyusa/cpeum-decretos@<sha>
+```
+
+Un commit `Verificacion: extraido` lleva en su lugar `Fuente`, `Fuente-Sha256`
+y `Extractor` del ancla. `Parrafos-Sin-Cotejar` cuenta los párrafos del texto
+completo en ese commit que vienen solo de la transcripción.
+
+La compuerta: ningún artículo cambia en una publicación en la que ni la
+transcripción ni las notas de la Cámara dicen que le pasó algo (el comando
+sale con 1). El informe (`coherencia/cpeum-1917.json`) lleva, por
+publicación, sus artículos y cuántos párrafos quedan sin cotejar, las
+reformas que la transcripción omitió y los decretos de la cronología que no
+trae. Medido el 2026-12-07: 296 publicaciones, 75 extraídas y 221
+reconstruidas; la punta es idéntica al ancla vigente; sin cotejar, entre 320
+y 377 párrafos antes de 1990, 44 en los noventa y ninguno desde 2000; falta
+el decreto 9 (1931-02-07).
 
 ## Commits de datos
 
