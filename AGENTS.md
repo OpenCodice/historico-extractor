@@ -225,11 +225,19 @@ Un párrafo de la transcripción que llega sin cambios a un ancla lleva la
 redacción oficial desde la publicación en que nació. Si las notas de la Cámara
 anotan en ese tramo una reforma del artículo que la transcripción no aplicó,
 la redacción oficial vale solo desde esa fecha. Un párrafo que la
-transcripción reemplaza antes de llegar a un ancla queda transcrito: es lo
-único sin cotejar. Entre dos anclas, lo que la Cámara retocó sin reforma
-(puntuación, acentos, notas «sic») no es un cambio de la ley: vale la lectura
-más reciente hacia atrás. Las notas de reforma no van en el texto, y los
-transitorios de cada decreto salen de la transcripción (`transitorios/`).
+transcripción reemplaza antes de llegar a un ancla queda transcrito, y se
+coteja contra el PDF de la publicación que lo trajo (`historico/decretos.py`):
+el texto original de 1917 y los decretos de 1993 en adelante son PDF con
+texto, en columnas, y el párrafo cuenta como cotejado si está ahí letra por
+letra (sin la marca del inciso, que la transcripción normaliza, o partido en
+dos por el membrete de la página). Los decretos de 1921 a 1992 son imágenes:
+lo que nace en ellos y no llega a un ancla es lo único sin cotejar. Los PDF
+se guardan en `capturas/_decretos/`, fuera de git; el commit lleva su sha256.
+
+Entre dos anclas, lo que la Cámara retocó sin reforma (puntuación, acentos,
+notas «sic») no es un cambio de la ley: vale la lectura más reciente hacia
+atrás. Las notas de reforma no van en el texto. Los transitorios de cada
+decreto salen de la transcripción (`transitorios/`) y se cotejan igual.
 
 ```
 Reforma CPEUM (DOF 1979-08-06): art. 107
@@ -245,23 +253,26 @@ Articulos-Modificados: 107
 Transitorios: 090
 Decreto-Fuente: https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_090_06ago79_ima.pdf
 Verificacion: reconstruido
-Parrafos-Sin-Cotejar: 331
+Parrafos-Sin-Cotejar: 240
 Transcripcion: ceyusa/cpeum-decretos@<sha>
 ```
 
 Un commit `Verificacion: extraido` lleva en su lugar `Fuente`, `Fuente-Sha256`
-y `Extractor` del ancla. `Parrafos-Sin-Cotejar` cuenta los párrafos del texto
-completo en ese commit que vienen solo de la transcripción.
+y `Extractor` del ancla; uno cuyo decreto se leyó, `Decreto-Sha256`.
+`Parrafos-Sin-Cotejar` cuenta los párrafos del texto completo en ese commit
+que no vienen de un ancla ni están literales en su decreto.
 
 La compuerta: ningún artículo cambia en una publicación en la que ni la
 transcripción ni las notas de la Cámara dicen que le pasó algo (el comando
 sale con 1). El informe (`coherencia/cpeum-1917.json`) lleva, por
-publicación, sus artículos y cuántos párrafos quedan sin cotejar, las
-reformas que la transcripción omitió y los decretos de la cronología que no
-trae. Medido el 2026-12-07: 296 publicaciones, 75 extraídas y 221
-reconstruidas; la punta es idéntica al ancla vigente; sin cotejar, entre 320
-y 377 párrafos antes de 1990, 44 en los noventa y ninguno desde 2000; falta
-el decreto 9 (1931-02-07).
+publicación, sus artículos y cuántos párrafos quedan sin cotejar (del texto
+y de sus transitorios), las reformas que la transcripción omitió y los
+decretos de la cronología que no trae. Medido el 2026-12-18: 296
+publicaciones, 75 extraídas y 221 reconstruidas; la punta es idéntica al
+ancla vigente; sin cotejar, 6 párrafos en 1917, hasta 280 en los ochenta
+(todo lo que traen los decretos escaneados), 24 al cierre de los noventa y
+ninguno desde 2000; de los transitorios, 213 párrafos de decretos escaneados
+y 7 de los posteriores; falta el decreto 9 (1931-02-07).
 
 ## Commits de datos
 

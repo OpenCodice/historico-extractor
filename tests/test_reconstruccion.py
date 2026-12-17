@@ -1,4 +1,4 @@
-from historico import reconstruccion as r
+from historico import decretos, reconstruccion as r
 
 
 def test_los_parrafos_de_la_transcripcion_se_parten_por_renglon_en_blanco_o_inciso():
@@ -44,8 +44,8 @@ def test_la_redaccion_oficial_vale_desde_que_nacio_el_parrafo_y_lo_reemplazado_q
              _paso("2006-04-07", {})]
     oficial = ["Todo individuo gozará de garantías.", "Está prohibida la esclavitud."]
     en_1917, en_1950, en_2006 = _articulo(pasos, [("2006-04-07", oficial)])
-    assert en_1917 == [("Todo individuo gozará de garantías.", True), ("Queda prohibida la esclavitud vieja.", False)]
-    assert en_1950 == en_2006 == [(p, True) for p in oficial]
+    assert en_1917 == [("Todo individuo gozará de garantías.", None), ("Queda prohibida la esclavitud vieja.", 0)]
+    assert en_1950 == en_2006 == [(p, None) for p in oficial]
 
 
 def test_una_reforma_que_la_transcripcion_omitio_no_se_adelanta():
@@ -54,8 +54,8 @@ def test_una_reforma_que_la_transcripcion_omitio_no_se_adelanta():
     oficial = ["La nacionalidad mexicana se adquiere por nacimiento o naturalización.",
                "_Párrafo reformado DOF 20-03-1997_"]
     en_1917, en_1997, _ = _articulo(pasos, [("2006-04-07", oficial)])
-    assert en_1917 == [("La calidad de mexicanos se adquiere por nacimiento o naturalización.", False)]
-    assert en_1997 == [("La nacionalidad mexicana se adquiere por nacimiento o naturalización.", True)]
+    assert en_1917 == [("La calidad de mexicanos se adquiere por nacimiento o naturalización.", 0)]
+    assert en_1997 == [("La nacionalidad mexicana se adquiere por nacimiento o naturalización.", None)]
 
 
 def test_entre_dos_anclas_un_articulo_al_que_no_le_paso_nada_lleva_la_lectura_mas_reciente():
@@ -63,4 +63,15 @@ def test_entre_dos_anclas_un_articulo_al_que_no_le_paso_nada_lleva_la_lectura_ma
              _paso("2008-06-18", {})]
     estados = _articulo(pasos, [("2006-04-07", ["El periodo dura seis años."]),
                                 ("2008-06-18", ["El período dura seis años."])])
-    assert estados == [[("El período dura seis años.", True)]] * 3
+    assert estados == [[("El período dura seis años.", None)]] * 3
+
+
+def test_un_parrafo_esta_en_su_decreto_sin_la_marca_del_inciso_o_partido_por_el_membrete():
+    decreto = decretos.letras("Art. 1o.- En los Estados Unidos Mexicanos todo individuo gozará de las garantías "
+                              "150 DIARIO OFICIAL que otorga esta Constitución, las cuales no podrán restringirse. "
+                              "(a) Sobre comercio exterior.")
+    assert decretos.trae("a. Sobre comercio exterior.", decreto)
+    assert decretos.trae("En los Estados Unidos Mexicanos todo individuo gozará de las garantías que otorga esta "
+                         "Constitución, las cuales no podrán restringirse.", decreto)
+    assert not decretos.trae("En los Estados Unidos Mexicanos toda persona gozará de los derechos humanos.", decreto)
+    assert not decretos.trae("a. Sobre comercio.", "")

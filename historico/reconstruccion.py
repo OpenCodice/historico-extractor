@@ -30,6 +30,7 @@ import re
 import shutil
 import subprocess
 
+from . import decretos
 from .cadena import FIRMA, PRIMER_DIA_DE_GIT, _git, _trailers
 
 MESES = {m: n for n, m in enumerate(
@@ -296,27 +297,28 @@ class Articulo:
         return self.eventos[n] if n >= 0 and self.eventos[n] > desde else None
 
     def texto(self, paso: int, ancla: int | None) -> tuple[str, list[tuple[str, bool]]]:
-        """(encabezado, [(párrafo, es oficial)]) del artículo tras la
-        publicación `paso`; `ancla` es la primera que la cubre."""
+        """(encabezado, [(párrafo, origen)]) del artículo tras la publicación
+        `paso`; `ancla` es la primera que la cubre. El origen de un párrafo
+        oficial es None; el de uno transcrito, la publicación en que nació."""
         t = self.estado_en(paso)
         if ancla is None:
             previa = len(self.oficial) - 1
             if self._ultimo_evento(self.cubre[previa], paso) is None:
-                return self.oficial[previa][0], [(p, True) for p in self.oficial[previa][1]]
-            return self.oficial[previa][0], [(p, False) for p in self.estados[t]]
+                return self.oficial[previa][0], [(p, None) for p in self.oficial[previa][1]]
+            return self.oficial[previa][0], [(p, self._nace(t, n)) for n, p in enumerate(self.estados[t])]
         encabezado, oficiales = self.oficial[ancla]
         cierre = self.cubre[ancla]
         if paso == cierre:
-            return encabezado, [(p, True) for p in oficiales]
+            return encabezado, [(p, None) for p in oficiales]
         previa = ancla - 1 if ancla else None
         inicio = self.cubre[previa] if previa is not None else -1
         if previa is not None and self._ultimo_evento(inicio, paso) is None:
-            return encabezado, [(p, True) for p in self.oficial[previa][1]]
+            return encabezado, [(p, None) for p in self.oficial[previa][1]]
         # Después de lo último que le pasó al artículo en el tramo, su texto
         # ya es el del ancla.
         ultimo = self._ultimo_evento(inicio, cierre)
         if paso >= (ultimo if ultimo is not None else 0):
-            return encabezado, [(p, True) for p in oficiales]
+            return encabezado, [(p, None) for p in oficiales]
         t_cierre = self.estado_en(cierre)
         pares_f, solos_f, _ = alinear(tuple(self.estados[t_cierre]), tuple(oficiales))
         pares_b, solos_b, nuevos_b, desde_inicio, anteriores = {}, frozenset(), frozenset(), {}, []
@@ -333,10 +335,10 @@ class Articulo:
         def del_ancla_previa(indices):
             """Los párrafos del ancla anterior y, tras ellos, los que la
             transcripción no traía."""
-            salida.extend((anteriores[j], True) for j in indices)
+            salida.extend((anteriores[j], None) for j in indices)
             siguiente = max(indices, default=-1) + 1
             while siguiente in nuevos_b and (indices or not salida):
-                salida.append((anteriores[siguiente], True))
+                salida.append((anteriores[siguiente], None))
                 siguiente += 1
 
         del_ancla_previa(())
@@ -354,11 +356,11 @@ class Articulo:
                 nace = self._nace(t, indice)
                 omitida = max((p for p in self.paso_omitida.values() if nace < p <= cierre), default=None)
                 if omitida is not None and paso < omitida and letras(parrafo) != letras("".join(del_cierre)):
-                    salida.append((parrafo, False))
+                    salida.append((parrafo, nace))
                 else:
-                    salida.extend((x, True) for x in del_cierre)
+                    salida.extend((x, None) for x in del_cierre)
             else:
-                salida.append((parrafo, False))
+                salida.append((parrafo, self._nace(t, indice)))
         return encabezado, salida
 
 
@@ -404,6 +406,8 @@ def mensaje(paso: dict, cambios: dict, ancla: dict | None, sin_cotejar: int, tra
     if cambios["T"]:
         lineas.append(f"Transitorios: {', '.join(cambios['T'])}")
     lineas += [f"Decreto-Fuente: {a['url']}" for a in paso["archivos"] if a["formato"] != "word"]
+    if paso.get("sha256"):
+        lineas.append(f"Decreto-Sha256: {paso['sha256']}")
     if ancla:
         lineas += ["Verificacion: extraido", f"Fuente: {ancla['trailers']['Fuente']}",
                    f"Fuente-Sha256: {ancla['trailers']['Fuente-Sha256']}",
@@ -415,8 +419,11 @@ def mensaje(paso: dict, cambios: dict, ancla: dict | None, sin_cotejar: int, tra
 
 
 def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Path, ancla_ref: str,
-              cronologia: dict, repo: pathlib.Path, rama: str, avisar=print) -> dict:
-    """Deja en `repo` la rama con la cadena completa y devuelve el informe."""
+              cronologia: dict, repo: pathlib.Path, rama: str, pdf_decretos: pathlib.Path | None = None,
+              avisar=print) -> dict:
+    """Deja en `repo` la rama con la cadena completa y devuelve el informe.
+    Con `pdf_decretos` (donde se guardan los PDF de los decretos), lo
+    transcrito se coteja contra el decreto que lo publicó."""
     pasos = leer_transcripcion(origen, transcripcion["commit"])
     anclas = leer_anclas(anclas_repo, ancla_ref, "cpeum")
     sueltos = ligar_cronologia(pasos, cronologia)
@@ -435,21 +442,39 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
     (repo / "transitorios").mkdir()
     informe = {"pasos": [], "sin_ligar": sueltos,
                "reformas_omitidas": {c: a.omitidas for c, a in articulos.items() if a.omitidas}}
-    escrito = {}
+    escrito, publicado, cotejado, transitorio_de = {}, {}, {}, {}
+
+    def en_su_decreto(parrafo: str, nace: int) -> bool:
+        if nace not in publicado:
+            publicado[nace] = ""
+            url = next((a["url"] for a in pasos[nace]["archivos"] if a["formato"] == "pdf"), None)
+            if pdf_decretos and url:
+                archivo, pasos[nace]["sha256"] = decretos.bajar(url, pdf_decretos)
+                publicado[nace] = decretos.leer(archivo)
+        if (nace, parrafo) not in cotejado:
+            cotejado[nace, parrafo] = bool(publicado[nace]) and decretos.trae(parrafo, publicado[nace])
+        return cotejado[nace, parrafo]
+
     for i, paso in enumerate(pasos):
         sin_cotejar, sin_causa = 0, []
         for clave, articulo in articulos.items():
             encabezado, parrafos = articulo.texto(i, ancla_de[i])
-            sin_cotejar += sum(1 for _, oficial in parrafos if not oficial)
+            sin_cotejar += sum(1 for p, nace in parrafos if nace is not None and not en_su_decreto(p, nace))
             contenido = _archivo(encabezado, [p for p, _ in parrafos])
             if escrito.get(clave) != contenido:
                 (repo / "articulos" / f"{clave}.md").write_text(contenido, encoding="utf-8")
                 if i and i not in articulo.eventos:
                     sin_causa.append(clave)
                 escrito[clave] = contenido
+        transitorios_sin_cotejar = 0
         for clave in sorted(k for k in paso["toca"] if k.startswith("T")):
-            (repo / "transitorios" / f"{clave[1:]}.md").write_text(
-                "\n\n".join(transitorios_de_rst(paso["texto"][clave])) + "\n", encoding="utf-8")
+            parrafos = transitorios_de_rst(paso["texto"][clave])
+            # Un decreto puede reformar los transitorios de otro: cada párrafo
+            # se coteja contra la publicación que lo trajo.
+            transitorios_sin_cotejar += sum(
+                1 for p in parrafos
+                if not p.startswith("## ") and not en_su_decreto(p, transitorio_de.setdefault((clave, p), i)))
+            (repo / "transitorios" / f"{clave[1:]}.md").write_text("\n\n".join(parrafos) + "\n", encoding="utf-8")
         _git(repo, "add", "-A")
         cambios = {"A": [], "M": [], "D": [], "T": []}
         for linea in _git(repo, "diff", "--cached", "--name-status", "--no-renames").splitlines():
@@ -464,7 +489,8 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
         informe["pasos"].append({
             "fecha": paso["fecha"], "tipo": paso["tipo"], "decretos": [d["numero"] for d in paso["decretos"]],
             "articulos": sorted(cambios["A"] + cambios["M"] + cambios["D"]), "transitorios": cambios["T"],
-            "extraido": extraido, "sin_cotejar": sin_cotejar, "sin_causa": sin_causa})
+            "extraido": extraido, "sin_cotejar": sin_cotejar, "transitorios_sin_cotejar": transitorios_sin_cotejar,
+            "sin_causa": sin_causa})
         avisar(f"{paso['fecha']} {paso['tipo']}: {len(informe['pasos'][-1]['articulos'])} artículos,"
                f" {sin_cotejar} párrafos sin cotejar")
     return informe
@@ -480,6 +506,7 @@ def resumen(informe: dict) -> str:
         f" {extraidos} extraídas, {len(pasos) - extraidos} reconstruidas",
         f"párrafos sin cotejar: máximo {max(p['sin_cotejar'] for p in pasos)},"
         f" en la última reconstruida {next((p['sin_cotejar'] for p in reversed(pasos) if not p['extraido']), 0)}",
+        f"párrafos de transitorios sin cotejar: {sum(p['transitorios_sin_cotejar'] for p in pasos)}",
         f"publicaciones sin cambio: {len(vacios)}",
         f"cambios sin decreto que los cause: {sum(len(c) for _, c in sin_causa)} en {len(sin_causa)} publicaciones",
         f"artículos con reformas que la transcripción omitió: {len(informe['reformas_omitidas'])}",

@@ -64,6 +64,8 @@ def main(argv=None) -> int:
     sp.add_argument("--transcripcion", required=True, type=pathlib.Path, help="clon de la transcripción declarada")
     sp.add_argument("--cronologia", required=True, type=pathlib.Path,
                     help="cronologia/<clave>.json de congreso-mexicano")
+    sp.add_argument("--decretos", default=RAIZ / "capturas" / "_decretos", type=pathlib.Path,
+                    help="donde se guardan los PDF de los decretos")
     sp.add_argument("--json", type=pathlib.Path)
 
     args = p.parse_args(argv)
@@ -71,7 +73,7 @@ def main(argv=None) -> int:
         linea = configuracion()["lineas"][args.clave]
         informe = reconstruccion.construir(
             linea["transcripcion"], args.transcripcion, args.anclas, f"origin/{linea['anclas']}",
-            json.loads(args.cronologia.read_text(encoding="utf-8")), args.out, linea["rama"])
+            json.loads(args.cronologia.read_text(encoding="utf-8")), args.out, linea["rama"], args.decretos)
         if args.json:
             args.json.write_text(json.dumps(informe, ensure_ascii=False, indent=1) + "\n")
         print(reconstruccion.resumen(informe))
