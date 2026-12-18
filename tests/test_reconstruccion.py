@@ -98,3 +98,16 @@ def test_una_publicacion_que_la_transcripcion_no_trae_entra_en_su_fecha_con_el_t
     assert [p["fecha"] for p in pasos] == ["1929-09-06", "1931-02-07", "1931-12-19"]
     assert pasos[1]["toca"] == {"045"} and pasos[1]["propia"]
     assert r.cuerpo_de_rst(pasos[1]["texto"]["045"]) == ["Los Estados conservan sus límites."]
+
+
+def test_la_metadata_lleva_titulo_capitulo_y_fechas_de_cada_articulo():
+    estructura = [("001", "## Título Primero"), ("001", "### Capítulo I. De las Garantías Individuales"),
+                  ("039", "## Título Segundo"), ("039", "### Capítulo I. De la Soberanía Nacional"),
+                  ("108", "## Título Cuarto. De las Responsabilidades de los Funcionarios Públicos")]
+    m = r.metadata(estructura, {"001": "# Artículo 1o.", "039": "# Artículo 39.", "108": "# Artículo 108."},
+                   {"1921-07-08": ["039"], "1934-01-10": ["001", "039"]}, "1934-01-10")
+    por = {a["clave"]: a for a in m["articulos"]}
+    assert (por["001"]["titulo"], por["001"]["capitulo"]) == ("Título Primero", "Capítulo I")
+    assert (por["108"]["titulo"], por["108"]["capitulo"]) == ("Título Cuarto", "")
+    assert por["039"]["reformas"] == ["1921-07-08", "1934-01-10"] and por["039"]["num_reformas"] == 2
+    assert por["001"]["etiqueta"] == "Artículo 1o." and m["version"] == "1934-01-10"

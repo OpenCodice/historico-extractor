@@ -289,7 +289,10 @@ que no vienen de un ancla ni están cotejados contra su decreto;
 los de esos niveles.
 
 Cada commit deja además `indice.md` (títulos, capítulos y secciones con sus
-artículos, como estaban en esa fecha) y un tag: `original` el de 1917 y
+artículos, como estaban en esa fecha), `metadata/articulos.json` y
+`metadata/reformas.json` con la forma que publica `constitucion-extractor`
+(las fechas de reforma de cada artículo salen de lo que cambió en cada
+publicación, no de las notas), y un tag: `original` el de 1917 y
 `decreto-NNN` el de cada decreto, con el número que le da la Cámara. El tag
 es la dirección estable de una versión; el hash cambia si la cadena se
 regenera.
@@ -303,11 +306,12 @@ decretos de la cronología que no trae. Medido el 2026-12-17: 297
 publicaciones, 75 extraídas y 222 reconstruidas; la punta es idéntica al
 ancla vigente y su índice coincide con los títulos y capítulos de la metadata
 publicada. De los 129 escaneos, 529 párrafos no estaban letra por letra en su
-lectura óptica y pasaron por el agente: 388 iguales, 64 distintos y 77 que el
-recorte no deja ver. En el peor commit (los años treinta) quedan 21 párrafos
-sin cotejar, 14 con cotejo óptico y 19 distintos de su decreto, 49 entre los
-tres; al cierre de los noventa, 5, 2 y 0; desde 2006, ninguno. De los
-transitorios quedan 19 sin cotejar, 9 con cotejo óptico y 16 distintos. La
+lectura óptica y pasaron por el agente, dos veces los que el primer recorte
+no dejó ver: 399 iguales, 65 distintos y 65 que el escaneo no deja leer. En
+el peor commit (1960) quedan 18 párrafos sin cotejar, 12 con cotejo óptico y
+17 distintos de su decreto, 47 entre los tres; al cierre de los noventa, 5, 2
+y 0; desde 2006, ninguno. De los transitorios quedan 14 sin cotejar, 7 con
+cotejo óptico y 17 distintos. La
 transcripción omite reformas de 7 artículos (027, 073, 079, 088, 107, 108,
 135).
 

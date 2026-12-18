@@ -137,6 +137,30 @@ def indice(estructura: list[tuple[str, str]], encabezados: dict[str, str]) -> st
     return "\n\n".join(bloques) + "\n"
 
 
+def metadata(estructura: list[tuple[str, str]], encabezados: dict[str, str], reformas: dict[str, list[str]],
+             version: str) -> dict:
+    """`metadata/articulos.json`, con la forma que publica el extractor: de
+    cada artículo, su título y capítulo y las fechas en que cambió."""
+    abre, division, articulos = collections.defaultdict(list), {"##": "", "###": ""}, []
+    for clave, encabezado in estructura:
+        abre[clave].append(encabezado)
+    for clave in sorted(encabezados):
+        for encabezado in abre.pop(clave[:3], []):
+            nivel, nombre = encabezado.split(" ", 1)
+            if nivel in division:
+                division[nivel] = nombre.split(".")[0]
+                if nivel == "##":
+                    division["###"] = ""
+        fechas = sorted(f for f, claves in reformas.items() if clave in claves)
+        articulos.append({
+            "clave": clave, "articulo": int(clave[:3]), "sufijo": clave[4:],
+            "etiqueta": encabezados[clave].removeprefix("# "), "titulo": division["##"], "capitulo": division["###"],
+            "ultima_reforma": fechas[-1] if fechas else None, "num_reformas": len(fechas), "reformas": fechas,
+            "archivo": f"articulos/{clave}.md"})
+    return {"fuente": "Diario Oficial de la Federación — CPEUM, H. Cámara de Diputados", "version": version,
+            "articulos": articulos}
+
+
 def parrafos_de_md(texto: str) -> tuple[str, list[str]]:
     """(encabezado, párrafos) de un artículo extraído, sin las notas."""
     lineas = [l.strip() for l in texto.splitlines() if l.strip()]
@@ -506,7 +530,8 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
     (repo / "transitorios").mkdir()
     informe = {"pasos": [], "sin_ligar": sueltos,
                "reformas_omitidas": {c: a.omitidas for c, a in articulos.items() if a.omitidas}}
-    escrito, publicado, cotejado, transitorio_de = {}, {}, {}, {}
+    escrito, publicado, cotejado, transitorio_de, reformas = {}, {}, {}, {}, {}
+    (repo / "metadata").mkdir()
 
     def cotejo(parrafo: str, nace: int) -> str:
         """`decreto` si la publicación que lo trajo lo tiene letra por letra
@@ -539,7 +564,7 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
         return cotejado[nace, parrafo]
 
     for i, paso in enumerate(pasos):
-        niveles, sin_causa, encabezados = collections.Counter(), [], {}
+        niveles, sin_causa, encabezados, tocados = collections.Counter(), [], {}, []
         for clave, articulo in articulos.items():
             encabezado, parrafos = articulo.texto(i, ancla_de[i])
             niveles.update(cotejo(p, nace) for p, nace in parrafos if nace is not None)
@@ -550,7 +575,16 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
                 if i and i not in articulo.eventos:
                     sin_causa.append(clave)
                 escrito[clave] = contenido
+                tocados.append(clave)
         (repo / "indice.md").write_text(indice(paso["estructura"], encabezados), encoding="utf-8")
+        # Las fechas de reforma salen de lo que de verdad cambió en cada
+        # publicación, no de las notas del texto.
+        if i and tocados:
+            reformas[fechas[i]] = sorted(set(reformas.get(fechas[i], [])) | set(tocados))
+        for nombre, datos in (("reformas", reformas),
+                              ("articulos", metadata(paso["estructura"], encabezados, reformas, fechas[i]))):
+            (repo / "metadata" / f"{nombre}.json").write_text(
+                json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         de_transitorios = collections.Counter()
         for clave in sorted(k for k in paso["toca"] if k.startswith("T")):
             parrafos = transitorios_de_rst(paso["texto"][clave])
@@ -564,7 +598,10 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
         for linea in _git(repo, "diff", "--cached", "--name-status", "--no-renames").splitlines():
             estado, ruta = linea.split("\t")
             ruta = pathlib.PurePosixPath(ruta)
-            cambios[{"transitorios": "T", "articulos": estado}.get(ruta.parent.name, "I")].append(ruta.stem)
+            if ruta.parent.name in ("articulos", "transitorios"):
+                cambios["T" if ruta.parent.name == "transitorios" else estado].append(ruta.stem)
+            else:
+                cambios["I"].append(ruta.name)
         extraido = ancla_de[i] is not None and cubre[ancla_de[i]] == i
         fecha = f"{max(paso['fecha'], PRIMER_DIA_DE_GIT)}T12:00:00+00:00"
         _git(repo, "commit", "-q", "--allow-empty", "-m",
@@ -578,7 +615,7 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
         informe["pasos"].append({
             "fecha": paso["fecha"], "tipo": paso["tipo"], "decretos": [d["numero"] for d in paso["decretos"]],
             "articulos": sorted(cambios["A"] + cambios["M"] + cambios["D"]), "transitorios": cambios["T"],
-            "indice": bool(cambios["I"]),
+            "indice": "indice.md" in cambios["I"],
             "extraido": extraido, "sin_cotejar": niveles[""], "cotejo_optico": niveles["optico"],
             "difieren": niveles["difiere"],
             "transitorios_sin_cotejar": de_transitorios[""], "transitorios_cotejo_optico": de_transitorios["optico"],

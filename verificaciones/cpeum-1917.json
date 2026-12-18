@@ -4,14 +4,14 @@
   "sha256": "5b3fada7c44c1dbf8ea552c1a6424483ebabbbdfe3d0183eaea90912bfb20069",
   "parrafo": "17c1c1a74db8b441",
   "veredicto": "no_visible",
-  "detalle": "Los recortes muestran fragmentos de una fe de erratas (renglones sueltos, 'Debe decir:'), no el texto de la fraccion XIII sobre jurisprudencia."
+  "detalle": "Los recortes muestran una fe de erratas; el párrafo no aparece."
  },
  {
   "decreto": "CPEUM_fe_ref_049_14mar51_ima.pdf",
   "sha256": "5b3fada7c44c1dbf8ea552c1a6424483ebabbbdfe3d0183eaea90912bfb20069",
   "parrafo": "d9e907f8473a508d",
   "veredicto": "no_visible",
-  "detalle": "El recorte muestra renglones sueltos de una fe de erratas; no aparece el inciso 'c. Cuando se reclame, en materia penal...'."
+  "detalle": "Los recortes muestran una fe de erratas; el párrafo no aparece."
  },
  {
   "decreto": "CPEUM_fe_ref_081_17mar75_ima.pdf",
@@ -80,7 +80,7 @@
   "sha256": "8c3c0add88548570615acbc2b5bfb1103d320b5fdb8bd8b02c295e31cd92f69c",
   "parrafo": "17cfb1a0d73565c6",
   "veredicto": "no_visible",
-  "detalle": "El recorte termina en 'el ciudadano que fuere nombrado Presi-'; falta el resto ('dente Interino en las faltas temporales...')."
+  "detalle": "El párrafo se corta en el renglón «Presi-» al final del recorte; falta la continuación."
  },
  {
   "decreto": "CPEUM_ref_004_24ene28_ima.pdf",
@@ -105,7 +105,7 @@
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "11696746db42fb46",
   "veredicto": "no_visible",
-  "detalle": "En 'de la parte final d?l articulo 111' la 'e' de 'del' esta borrada por una mancha; el resto del parrafo (fraccion IX) coincide."
+  "detalle": "«Declarar» con la e borrada y «del» ilegible («c·l»)."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -130,15 +130,14 @@
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "2c41390bacb2562d",
-  "veredicto": "no_visible",
-  "detalle": "Falta el comienzo ('Los actuales Jueces del Orden Comun ... quedaran sujetos a la ratificacion de sus nombramientos por'); solo se ve desde 'el Tribunal Superior de Justicia del Distrito Federal'. Lo visible coincide."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "2ef12453abae2b6c",
   "veredicto": "no_visible",
-  "detalle": "En 'la aprobaci n definitiva' falta la letra 'o' acentuada (hueco en blanco en la impresion escaneada); el resto coincide."
+  "detalle": "Letras borrosas: «d.función», «dar.», «aprobaci.n» (la ó ilegible)."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -175,7 +174,7 @@
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "4b115bb64627fd3b",
   "veredicto": "no_visible",
-  "detalle": "Faltan renglones intermedios: de 'los Territorios seran hechos por el Presidente...' hasta '...la Repu-'; solo se ven el inicio y la parte desde 'blica. En el caso de que...'."
+  "detalle": "Letras ilegibles o cortadas: «desd[e]» cortado por la regla, «nombrami.nto», «señ.lados»."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -188,7 +187,7 @@
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "52f140fb29bbdfec",
   "veredicto": "no_visible",
-  "detalle": "Los recortes muestran fracciones VII-IX de los arts. 74 y 76; no aparece la protesta del Presidente al Ministro."
+  "detalle": "El párrafo no aparece en estos recortes (página con arts. 74-89)."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -219,15 +218,15 @@
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "81bd900adbe29cc8",
-  "veredicto": "no_visible",
-  "detalle": "El parrafo 'Cada Ministro de la Suprema Corte de Justicia, al entrar a ejercer su encargo, protestara...' no aparece en el recorte (muestra Los Magistrados de Circuito protestaran y el art. 98)."
+  "veredicto": "igual",
+  "detalle": "Primer renglón parcialmente cortado arriba, leído completo en otro recorte de la misma página."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "95f379ee9c4968ac",
   "veredicto": "no_visible",
-  "detalle": "El parrafo transcrito ('Los Magistrados y Jueces a que se refiere esta base...') no aparece; el recorte muestra el art. 94 ('Los Ministros de la Suprema Corte, los Magistrados de Circuito y los Jueces de Distrito...')."
+  "detalle": "El párrafo no aparece en estos recortes (en otro recorte de la misma serie se lee «Los Magistrados y los Jueces a que se refiere esta base», con «los» de más frente a la transcripción)."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -246,35 +245,35 @@
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "ac3845ada5aa251f",
   "veredicto": "no_visible",
-  "detalle": "Falta el comienzo ('Los actuales Magistrados de Circuito y Jueces de Distrito quedaran sujetos a la rati-'); solo se ve desde 'ficacion de sus nombramientos'. Lo visible coincide."
+  "detalle": "El inicio del párrafo (artículo 3o y primeras palabras) está cortado; el recorte empieza en «ficación de sus nombramientos»."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "b41acbc704d8f363",
   "veredicto": "no_visible",
-  "detalle": "El recorte muestra la fraccion VIII del art. 76; no aparece 'Ministro: Si protesto.'"
+  "detalle": "Los recortes muestran un índice y los arts. 74-89; el párrafo no aparece."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "b9926fd9786cbaab",
   "veredicto": "no_visible",
-  "detalle": "Letras faltantes en la imagen: 'substituc n' (i), 'Camar' (a) y 'defini va' (t); el resto coincide."
+  "detalle": "Varias letras ilegibles: «d: :altas», «substituc.ón», «Cámar.», «provision.l», «defini va»."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "c1b0b1c64719496f",
   "veredicto": "no_visible",
-  "detalle": "La palabra 'autoridades' se imprime/escanea como 'utoridades': falta la 'a' inicial (hueco); no puedo afirmar si es defecto de la impresion o del escaneo."
+  "detalle": "Falta la «a» inicial de «autoridades» y «pena» se lee «pona» por tinta borrosa."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "cab899df22d1d693",
   "veredicto": "no_visible",
-  "detalle": "El parrafo transcrito (art. 96, nombramientos de Ministros) no aparece; los recortes muestran el encabezado del decreto y el art. 73 base 4a sobre Magistrados del Tribunal Superior."
+  "detalle": "El párrafo (art. 96) no aparece en estos recortes, que muestran la página 1 con el art. 73."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -286,15 +285,14 @@
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "ccb23a0499ddacdb",
-  "veredicto": "no_visible",
-  "detalle": "Falta el final del parrafo (desde 'votos justificada la peticion...' hasta 'nueva designacion'); el segundo recorte es otra zona (ratificacion de Jueces del Orden Comun)."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "cd7b7af8da0c192d",
   "veredicto": "no_visible",
-  "detalle": "Falta el comienzo del parrafo ('Los Tribunales de Circuito y Juzgados de Distrito seran distribuidos entre los Ministros de la Suprema'); solo se ve desde 'Corte, para que estos los visiten'. Lo visible coincide."
+  "detalle": "El inicio del párrafo («Los Tribunales de Circuito... de la Suprema») no aparece; el recorte empieza en «Corte, para que éstos...»."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -332,7 +330,7 @@
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "e875b286f8f380fc",
   "veredicto": "no_visible",
-  "detalle": "Los recortes muestran la fraccion IX del art. 76, no la VII del art. 74 transcrita (que ademas dice 'hiciera')."
+  "detalle": "La última letra de «hiciera» es ambigua (a/e) por mancha."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -345,7 +343,7 @@
   "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
   "parrafo": "f59555fd20df711c",
   "veredicto": "no_visible",
-  "detalle": "Faltan letras en la imagen: 'Dis rito' (t), 'F eral' (e), '.or' (p); el resto coincide."
+  "detalle": "Letras ilegibles: «Di. rito», «F leral», «:or», «señ.le»."
  },
  {
   "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
@@ -364,21 +362,21 @@
   "sha256": "1bdb641aca5488a2ae806b499983efad7d6b936c3657634659d4271a39efa368",
   "parrafo": "236bd84a41d015fe",
   "veredicto": "no_visible",
-  "detalle": "La primera letra de 'de nueve' parece una 'l' (se lee 'le nueve') y a 'once' le falta la 'n' ('o ce'); no se afirma la lectura."
+  "detalle": "«de nueve» se lee «le nueve» y «once» se lee «o.ce» por tinta perdida."
  },
  {
   "decreto": "CPEUM_ref_006_20ago28_ima.pdf",
   "sha256": "1bdb641aca5488a2ae806b499983efad7d6b936c3657634659d4271a39efa368",
   "parrafo": "56e785a8dc0ccf73",
   "veredicto": "no_visible",
-  "detalle": "Letras borradas: ' erritorial' (t), 'd putados' (i) y 'hará' dudoso ('hari')."
+  "detalle": "Letras ilegibles: «:erritorial», «d'putados», «har:»."
  },
  {
   "decreto": "CPEUM_ref_006_20ago28_ima.pdf",
   "sha256": "1bdb641aca5488a2ae806b499983efad7d6b936c3657634659d4271a39efa368",
   "parrafo": "603be92691d25c3a",
   "veredicto": "no_visible",
-  "detalle": "Varias letras borradas: 'reform s', ' onstitucional', ' iputados', ' chas', ' oliticas'."
+  "detalle": "Letras ilegibles: «reform s», «d putados», «f chas», «l olíticas», «·onstitucional»."
  },
  {
   "decreto": "CPEUM_ref_006_20ago28_ima.pdf",
@@ -415,7 +413,7 @@
   "sha256": "7509eb8d10ef9b0a70c57b1e40e6f5545f1834ae78295cf8fe636601b071612b",
   "parrafo": "2d9f055cb4f46869",
   "veredicto": "no_visible",
-  "detalle": "La fraccion XXIX esta borrosa y tachada por el recuadro: 'expedicion' y sobre todo el renglon final 'con fines analogos' quedan cubiertos por la linea del recuadro y no se pueden leer con certeza."
+  "detalle": "Texto muy desvanecido y tachado; no se lee con certeza."
  },
  {
   "decreto": "CPEUM_ref_008_06sep29_ima.pdf",
@@ -464,7 +462,7 @@
   "sha256": "eef8a791be2545c68401ca1e024dda742596226dd5a519adc87db7d1dc5aa7cb",
   "parrafo": "cbd8c0ad5d83ee7f",
   "veredicto": "no_visible",
-  "detalle": "El primer recorte termina en '...y de alli, si-'; el segundo recorte es el sumario, no la continuacion, asi que falta el final 'guiendo hacia el Norte la misma linea hasta llegar al punto de partida'. Lo visible coincide."
+  "detalle": "El párrafo se corta en «y de allí, si-»; falta la continuación."
  },
  {
   "decreto": "CPEUM_ref_011_27abr33_ima.pdf",
@@ -568,7 +566,7 @@
   "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
   "parrafo": "e01c68976b4d8ebd",
   "veredicto": "no_visible",
-  "detalle": "El recorte muestra el art. 59 ('Los Senadores y Diputados al Congreso de la Union no podran ser reelectos para el periodo inmediato...'); el parrafo transcrito 'Nunca podran ser electos para el periodo inmediato:' no aparece en la zona."
+  "detalle": "El párrafo no aparece en los recortes."
  },
  {
   "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
@@ -586,15 +584,14 @@
   "decreto": "CPEUM_ref_013_04nov33_ima.pdf",
   "sha256": "b122477152026ee35bb780eb9bba599e1bb0561a4fd5c042b3b048f767e3ca5e",
   "parrafo": "386515aca48ddce9",
-  "veredicto": "no_visible",
-  "detalle": "El primer recorte termina en '...Junta Central de Conciliacion y' con el ultimo renglon cortado; el segundo recorte es otra columna (firmas), asi que falta ver 'Arbitraje respectiva'. Lo visible coincide."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
   "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
   "parrafo": "147a58838cf3b8d6",
   "veredicto": "no_visible",
-  "detalle": "El recorte muestra la fraccion VII solo hasta 'tierras, bosques y aguas que'; el renglon final 'les pertenezcan o que se les hayan restituido o restituyeren' esta cortado y el segundo recorte es otra zona (fraccion VIII)."
+  "detalle": "Letras borrosas: «c·pacidad», «b·sques», «restituído» dudoso."
  },
  {
   "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
@@ -685,7 +682,7 @@
   "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
   "parrafo": "57914a62a48631e9",
   "veredicto": "no_visible",
-  "detalle": "El borde derecho del recorte corta las palabras finales de cada renglon (publica o pri-vada, necesitados, ensenanza, objeto, etc.) y una mancha cubre 'o pri'; no se puede afirmar el parrafo completo."
+  "detalle": "El borde derecho de la columna está cortado y hay una mancha; palabras truncadas."
  },
  {
   "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
@@ -758,7 +755,7 @@
   "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
   "parrafo": "a284df2367da105c",
   "veredicto": "no_visible",
-  "detalle": "El borde derecho de la columna corta letras finales de varias líneas (persona, acción tapada por mancha de tinta, asociaciones, hubiere, erigieren); no se puede afirmar igual."
+  "detalle": "Borde derecho cortado y mancha en «acción»; palabras truncadas."
  },
  {
   "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
@@ -801,21 +798,21 @@
   "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
   "parrafo": "b4298ba42e2dcfa1",
   "veredicto": "no_visible",
-  "detalle": "El recorte muestra la columna derecha solo desde 'ra adquirir el dominio...'; falta el inicio del párrafo (I.— Sólo los mexicanos por nacimiento o por naturalización y las sociedades mexicanas, tienen derecho pa-)."
+  "detalle": "Final de renglones cortado por el borde y «adquirido» ilegible en su terminación."
  },
  {
   "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
   "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
   "parrafo": "bda8f74e3046673e",
   "veredicto": "no_visible",
-  "detalle": "El borde derecho del recorte corta el final de todos los renglones de la fraccion IV (no podran, Las sociedades, explotar, para, adquirir, extension, establecimientos, Ejecutivo) y una mancha cubre parte de 'extension'; no se puede comparar completo."
+  "detalle": "Borde derecho cortado y mancha; palabras truncadas («no p», «expl», «pa», «exte...»)."
  },
  {
   "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
   "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
   "parrafo": "c7e256058733927a",
   "veredicto": "no_visible",
-  "detalle": "El recorte empieza a media columna: no se ve el inicio del párrafo (La Nación tendrá en todo tiempo... hasta 'Con-'), solo desde 'este objeto'."
+  "detalle": "El inicio del párrafo («La Nación tendrá... el derecho de imponer...») queda arriba del recorte; empieza en «el interés público»."
  },
  {
   "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
@@ -828,7 +825,7 @@
   "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
   "parrafo": "d6c496b7ae843357",
   "veredicto": "no_visible",
-  "detalle": "Solo se ven las primeras cuatro líneas (hasta 'constituidas conforme a las leyes mexicanas,'); el resto del párrafo (con la condición de que... las leyes) está fuera de los recortes."
+  "detalle": "Se lee «prevegan» con mancha en lugar de «prevengan»; no puedo afirmar la letra."
  },
  {
   "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
@@ -848,7 +845,7 @@
   "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
   "parrafo": "fcaa30708973e42a",
   "veredicto": "no_visible",
-  "detalle": "Una mancha negra cubre el final de 'sujeto' (se lee 'suje' y la mancha); el resto coincide."
+  "detalle": "«sujeto» está tapado por una mancha («suje●»)."
  },
  {
   "decreto": "CPEUM_ref_016_18ene34_ima.pdf",
@@ -903,8 +900,7 @@
   "decreto": "CPEUM_ref_018_18ene34_ima.pdf",
   "sha256": "97e161ec368aa6fe5114f73d934024c9fa48a686bdea6c0f1902ec223c726cb0",
   "parrafo": "4ecb64c7d5dd69b6",
-  "veredicto": "no_visible",
-  "detalle": "Entre los dos recortes falta al menos una línea (la que sigue a 'aplica-': 'ción de leyes federales o con motivo de los Tratados celebrados con las'); no se ve completo."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_018_18ene34_ima.pdf",
@@ -959,8 +955,14 @@
   "decreto": "CPEUM_ref_019_22mar34_ima.pdf",
   "sha256": "de6bc9524747a2c570c3b9bc847a4860e89728f99f3784d2df15923d656a3b83",
   "parrafo": "e6707b167c7e4d41",
-  "veredicto": "no_visible",
-  "detalle": "La última línea ('pertenecerán a Yucatán y Campeche.') queda cortada por el borde inferior y hay letras manchadas (l bre, créd tos); no se puede confirmar todo."
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "cualquiera adeudo",
+    "impreso": "cualquier adeudo"
+   }
+  ],
+  "detalle": "Se lee «cualquier adeudo»; la transcripción dice «cualquiera adeudo»."
  },
  {
   "decreto": "CPEUM_ref_020_13dic34_ima.pdf",
@@ -1034,14 +1036,14 @@
   "sha256": "7d2f3a4c6a2e51cac4ee8185ab4adbb1aebb6ce8cb492e975a49029d777af4e6",
   "parrafo": "de2a0e798a0700cb",
   "veredicto": "no_visible",
-  "detalle": "La última línea del párrafo ('Aduanal en la República.') queda cortada por el borde inferior del recorte."
+  "detalle": "Letras ilegibles: «desemp:eñar», «quiere», «maquinistas», «p:rsonal», «nec:saria», «mercanto»."
  },
  {
   "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
   "sha256": "92884a22450b8ec956a4ac1c6cc84c5986029cbb14a527efcd339d1efa328013",
   "parrafo": "5ed2f3f7dcca4c6f",
   "veredicto": "no_visible",
-  "detalle": "Los nombres Sinaloa y Sonora están borrosos (se ve 'Shialoa', 'Sonora' con letras ilegibles) y Tamaulipas dudoso; no se puede afirmar igualdad letra por letra."
+  "detalle": "Nombres de estados desvanecidos («Sinaloa», «Sonora», «Zacatecas») ilegibles."
  },
  {
   "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
@@ -1111,7 +1113,7 @@
   "sha256": "02406591151d242636ab71685eb6496dd3c0003e60de81221627d2494f486c1a",
   "parrafo": "189fb59850022941",
   "veredicto": "no_visible",
-  "detalle": "En 'tram[...]rse' faltan letras (hueco en la imagen) donde debería estar 'ita'."
+  "detalle": "«tram[ita]rse» tiene letras en blanco."
  },
  {
   "decreto": "CPEUM_ref_025_06dic37_ima.pdf",
@@ -1124,7 +1126,7 @@
   "sha256": "ff679196b876862332e095ec6acf750d0fb8f583f8da18812cbebfb8e101d9d5",
   "parrafo": "8a1d559e1fd99667",
   "veredicto": "no_visible",
-  "detalle": "'conforme a lo dispuesto': las palabras 'a lo' están manchadas e ilegibles ('a°o')."
+  "detalle": "Letras manchadas en el impreso: 'a lo' (conforme a lo dispuesto), 'Poderes' y 'el Legislativo' ilegibles por mancha de tinta."
  },
  {
   "decreto": "CPEUM_ref_027_31dic38_ima.pdf",
@@ -1279,7 +1281,7 @@
   "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
   "parrafo": "bed8e12784f3e47a",
   "veredicto": "no_visible",
-  "detalle": "Los recortes llegan hasta «La remune-»; falta el final del párrafo («ración que perciban ... no podrá ser disminuida durante su encargo»), no aparece en las imágenes."
+  "detalle": "El recorte corta el párrafo en 'La remune-'; el final (remuneración... encargo) no aparece."
  },
  {
   "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
@@ -1310,7 +1312,7 @@
   "sha256": "345958ab54a34384d656c16a62233e8c79a23ed5c07845e46766ad0428efdc47",
   "parrafo": "b52027696941523d",
   "veredicto": "no_visible",
-  "detalle": "No aparece el inicio del párrafo («Son también propiedad de la Nación las aguas de los mares territoriales en la extensión y términos que fija el»); el recorte empieza en «Derecho Internacional». Además se lee «la de los lagos»."
+  "detalle": "El inicio del párrafo (Son también propiedad de la Nación... términos que fija el) queda en la página anterior y no aparece en los recortes."
  },
  {
   "decreto": "CPEUM_ref_040_30dic46_ima.pdf",
@@ -1506,7 +1508,7 @@
   "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
   "parrafo": "8b3484fb88ffb73b",
   "veredicto": "no_visible",
-  "detalle": "La palabra «los» en «en los siguientes casos» está tapada por una mancha; el resto coincide."
+  "detalle": "Una mancha tapa la palabra 'los' en 'en los siguientes casos'."
  },
  {
   "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
@@ -1760,7 +1762,7 @@
   "sha256": "fa25d0dddd05ac69305d4a62770b2ca8a90711486ea92e169f2d2c9d7cbd0e4c",
   "parrafo": "aaa926107be242df",
   "veredicto": "no_visible",
-  "detalle": "El número del artículo (131) y el final de «de la Constitución»/«entrará en vigor» quedan cortados por el borde del recorte; no se ve el número."
+  "detalle": "Mancha negra tapa 'vigor' (entrará en vigor) en el borde derecho del impreso."
  },
  {
   "decreto": "CPEUM_ref_051_11jun51_ima.pdf",
@@ -1785,7 +1787,7 @@
   "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
   "parrafo": "148e69fe1a29ad6a",
   "veredicto": "no_visible",
-  "detalle": "El párrafo «Las mujeres durante los tres meses anteriores al parto...» no aparece; los recortes muestran las fracciones IV, V (A trabajo igual...) y VI."
+  "detalle": "El párrafo (fracción V, mujeres durante los tres meses anteriores al parto) no aparece en los recortes, que muestran el Apartado B."
  },
  {
   "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
@@ -1804,7 +1806,7 @@
   "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
   "parrafo": "2e134b7d913c1041",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "acento o letras dañadas que no se distinguen en el escaneo"
  },
  {
   "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
@@ -1823,7 +1825,7 @@
   "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
   "parrafo": "cb42d88c732c0bc7",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "'mínimo' queda cortado en el borde ('mi-/nimo'); el acento de la i no se distingue."
  },
  {
   "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
@@ -1885,7 +1887,7 @@
   "sha256": "578a1a6cbd19039c63c43c494b358bcf019e48186def635aa95b8271d0ae08b6",
   "parrafo": "16169394a73cac62",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "La 'a' de 'al' en 'regir al día' está desvanecida y se lee como 'nl'."
  },
  {
   "decreto": "CPEUM_ref_060_21nov62_ima.pdf",
@@ -1934,7 +1936,7 @@
   "sha256": "9d379665b593f1ebe8ae9e08a76631fd7260c297a842346ecb15d79f31b2d88f",
   "parrafo": "638c69ca7a29cff5",
   "veredicto": "no_visible",
-  "detalle": "El párrafo «Las presentes adiciones y reformas entrarán en vigor cinco días...» no aparece en el recorte; solo hay un texto sobre oposiciones y publicación."
+  "detalle": "Los recortes solo muestran edictos; el párrafo transitorio no aparece."
  },
  {
   "decreto": "CPEUM_ref_061_22jun63_ima.pdf",
@@ -1976,8 +1978,7 @@
   "decreto": "CPEUM_ref_064_21oct66_ima.pdf",
   "sha256": "f0ecdfee962b2ad3a123622c3a6d59c0eae27a0473e088e88e59865cb9679a95",
   "parrafo": "495cf55873245652",
-  "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_064_21oct66_ima.pdf",
@@ -2302,7 +2303,7 @@
   "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
   "parrafo": "f6a1e9d0c4ee6174",
   "veredicto": "no_visible",
-  "detalle": "Los recortes muestran el articulo 98 (licencias temporales de ministros), no el parrafo 'Las licencias de los ministros...' del articulo 100; el parrafo no aparece."
+  "detalle": "Las primeras letras de varias líneas del artículo 100 (do, Corte, tiempo, aprobación, Comisión, término) están desvanecidas o cortadas."
  },
  {
   "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
@@ -2345,8 +2346,7 @@
   "decreto": "CPEUM_ref_071_06jul71_ima.pdf",
   "sha256": "b6b887b819687df82b0c866cbf199da42dd9a4dda8ded92c4e993df07b9b5a7d",
   "parrafo": "1dcd11e62190ce54",
-  "veredicto": "no_visible",
-  "detalle": "Solo se ve 'co días' de 'cinco'; el centro de las líneas y 'en vigor' quedan fuera de los recortes."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_072_22oct71_ima.pdf",
@@ -2365,21 +2365,21 @@
   "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
   "parrafo": "65de3ae674ab1fbc",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "El texto del artículo 58 está desvanecido, con palabras ilegibles (Para, senador, requisitos, treinta, elección)."
  },
  {
   "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
   "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
   "parrafo": "9278d677004960bb",
   "veredicto": "no_visible",
-  "detalle": "Los recortes muestran el índice y encabezado del DOF, no el párrafo transitorio."
+  "detalle": "El párrafo transitorio no aparece en los recortes (solo sumario y encabezado del decreto)."
  },
  {
   "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
   "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
   "parrafo": "b28ced75aa046c83",
   "veredicto": "no_visible",
-  "detalle": "El texto del artículo 54 está muy desvanecido; varias palabras ilegibles."
+  "detalle": "El inicio del párrafo ('La elección de diputados será directa...') está cortado arriba; solo se ve débilmente el final."
  },
  {
   "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
@@ -2392,28 +2392,28 @@
   "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
   "parrafo": "fac5db00ffa59a25",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "El texto de la fracción I está muy desvanecido y con letras faltantes (votación t tal, diputados, tendrá, candidatos)."
  },
  {
   "decreto": "CPEUM_ref_074_14feb72_ima.pdf",
   "sha256": "b01b321a18ccda14cdba379f9c6c19df9f43c04c42fe1cf2d110bb975607a743",
   "parrafo": "1c4c290c57e7afea",
   "veredicto": "no_visible",
-  "detalle": "El transitorio está muy desvanecido; 'quince' y otras palabras no se leen con claridad."
+  "detalle": "El texto del transitorio está muy desvanecido e ilegible."
  },
  {
   "decreto": "CPEUM_ref_075_10nov72_ima.pdf",
   "sha256": "d4057f9171617d12f71152e31728b0915cb292799f3049326aea7b8e0431582e",
   "parrafo": "2e34bbd0c4881724",
   "veredicto": "no_visible",
-  "detalle": "El borde derecho está cortado: faltan 'ará', 'en el' y parte de 'Diario Oficial'."
+  "detalle": "El borde derecho oscuro tapa 'entrará' y 'en' del párrafo."
  },
  {
   "decreto": "CPEUM_ref_075_10nov72_ima.pdf",
   "sha256": "d4057f9171617d12f71152e31728b0915cb292799f3049326aea7b8e0431582e",
   "parrafo": "9a3204a35334a0b3",
   "veredicto": "no_visible",
-  "detalle": "El borde derecho está cortado: faltan 'el' tras 'en', parte de 'prestaciones', 'fracción', 'a través' y 'social'."
+  "detalle": "El borde derecho oscuro tapa palabras (en, prestaciones, fracción, a través, de los)."
  },
  {
   "decreto": "CPEUM_ref_076_31ene74_ima.pdf",
@@ -2474,7 +2474,7 @@
   "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
   "parrafo": "28e3ea46f7851958",
   "veredicto": "no_visible",
-  "detalle": "El recorte muestra el artículo séptimo; el párrafo de los comités distritales queda cortado abajo."
+  "detalle": "La mitad inferior de las letras de varias líneas está desvanecida; no se puede afirmar cada letra."
  },
  {
   "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
@@ -2695,7 +2695,7 @@
   "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
   "parrafo": "e6e421198493c209",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "El inicio de varias líneas está desvanecido (por ejemplo 'que' en 'con las atribuciones que las mismas', 'Estado', 'Ley')."
  },
  {
   "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
@@ -2726,21 +2726,21 @@
   "sha256": "30aaf9f023dbba306ba71091787e219777b36e0eacda8e11f3bf48ddd4d7336f",
   "parrafo": "1cb122eb2d533f6e",
   "veredicto": "no_visible",
-  "detalle": "Escaneo degradado: las lineas finales ('retribuidos en los terminos de la ley y con las excepciones que esta senale'), 'concejiles' y 'Las funciones' son ilegibles en parte."
+  "detalle": "El inicio del párrafo no aparece (el recorte empieza en 'cial serán obligatorios') y el texto visible está desvanecido."
  },
  {
   "decreto": "CPEUM_ref_079_31dic74_ima.pdf",
   "sha256": "30aaf9f023dbba306ba71091787e219777b36e0eacda8e11f3bf48ddd4d7336f",
   "parrafo": "287b62ef2d2897b4",
   "veredicto": "no_visible",
-  "detalle": "En la imagen 'entrara' se ve sin tilde y 'publicacion' dudoso; no se puede afirmar el acento de 'entrará'/'publicación'."
+  "detalle": "acento o letras dañadas que no se distinguen en el escaneo"
  },
  {
   "decreto": "CPEUM_ref_079_31dic74_ima.pdf",
   "sha256": "30aaf9f023dbba306ba71091787e219777b36e0eacda8e11f3bf48ddd4d7336f",
   "parrafo": "b36f25c80b1c03e2",
   "veredicto": "no_visible",
-  "detalle": "Escaneo muy degradado: varias palabras de las primeras lineas (ningun contrato, pacto, menoscabo, perdida, irrevocable, causa) no se distinguen; acentos ilegibles."
+  "detalle": "El texto del párrafo está muy desvanecido y varias palabras son ilegibles."
  },
  {
   "decreto": "CPEUM_ref_080_06feb75_ima.pdf",
@@ -2818,8 +2818,7 @@
   "decreto": "CPEUM_ref_084_06feb76_ima.pdf",
   "sha256": "89f51375cf19b64859074c01a8d3d3765bc864f8ca6dc264c111906c9ddf3de9",
   "parrafo": "32f0b1524b14556e",
-  "veredicto": "no_visible",
-  "detalle": "Los recortes muestran el artículo tercero y el 115 fracciones IV y V; no aparece el párrafo sobre expedir en el plazo de un año las leyes reglamentarias."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_084_06feb76_ima.pdf",
@@ -2838,7 +2837,7 @@
   "sha256": "89f51375cf19b64859074c01a8d3d3765bc864f8ca6dc264c111906c9ddf3de9",
   "parrafo": "c51752a115198c70",
   "veredicto": "no_visible",
-  "detalle": "Texto coincide, pero en 'país' (brado del país) no se distingue la tilde en la imagen: se ve 'pais'."
+  "detalle": "acento o letras dañadas que no se distinguen en el escaneo"
  },
  {
   "decreto": "CPEUM_ref_084_06feb76_ima.pdf",
@@ -2850,8 +2849,7 @@
   "decreto": "CPEUM_ref_085_04feb77_ima.pdf",
   "sha256": "aca71239c1582207aa7ceb6d94b1e32dd4ca89aa8b126f4f49793033e6fce6b3",
   "parrafo": "287b62ef2d2897b4",
-  "veredicto": "no_visible",
-  "detalle": "Los recortes muestran el encabezado del decreto y el artículo único; el párrafo transitorio sobre la entrada en vigor no aparece."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
@@ -2906,7 +2904,7 @@
   "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
   "parrafo": "7512704b9be11d3e",
   "veredicto": "no_visible",
-  "detalle": "Solo se ve el final del párrafo ('tiva, con un mínimo de elementos ... sufragio popular'); el inicio no aparece en los recortes."
+  "detalle": "El inicio del párrafo queda cortado arriba (el recorte empieza en 'tiva, con un mínimo...')."
  },
  {
   "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
@@ -2949,7 +2947,7 @@
   "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
   "parrafo": "9d0d003a209a2bcb",
   "veredicto": "no_visible",
-  "detalle": "La palabra 'primero' aparece cortada/borrosa ('prime-'); las letras finales no se distinguen."
+  "detalle": "'primero' en 'discutiendo primero' está desvanecido y cortado; solo se lee 'prime'."
  },
  {
   "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
@@ -3084,7 +3082,7 @@
   "sha256": "9144e2cecf7ae385aa302ce1eff6f8a406ab40cc0d23fc57d3d56f6256944d65",
   "parrafo": "90a4f7339f5fe78a",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "Las letras iniciales de las líneas ('no', 'nario') están tapadas por la curvatura/sombra del borde izquierdo."
  },
  {
   "decreto": "CPEUM_ref_090_06ago79_ima.pdf",
@@ -3155,8 +3153,7 @@
   "decreto": "CPEUM_ref_094_21abr81_ima.pdf",
   "sha256": "e9ef66aee7f9c8440d15c1b338eba7a5db66e8a18ed5bd2ef2a9879f356efab9",
   "parrafo": "8f9e58a5c17c2cc5",
-  "veredicto": "no_visible",
-  "detalle": "Los recortes solo muestran el borde izquierdo de unos renglones («UNIC», «al día s», «cial» de»); no se ve el párrafo completo."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_095_21abr81_ima.pdf",
@@ -3254,7 +3251,7 @@
   "sha256": "c67db498c6eb7d881ec551d45e7ba66b94d84906cd6d4598d6802be81c2267f5",
   "parrafo": "a165aa433de68030",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "Las letras iniciales de varias líneas (ex, de, la, dad, au) están cortadas en el borde izquierdo del impreso."
  },
  {
   "decreto": "CPEUM_ref_102_03feb83_ima.pdf",
@@ -3267,7 +3264,7 @@
   "sha256": "46eb7eb95947b88c12a28c4903791f689cf1de166e7c767b50ce521d73b5e068",
   "parrafo": "87c65a06c254d9d1",
   "veredicto": "no_visible",
-  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+  "detalle": "Una mancha tapa la 'a' de 'establezca' y la 'n' de 'consulta'."
  },
  {
   "decreto": "CPEUM_ref_102_03feb83_ima.pdf",
@@ -3344,7 +3341,7 @@
   "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
   "parrafo": "67906bd2ed6987b7",
   "veredicto": "no_visible",
-  "detalle": "Final de renglón cortado/tapado por una mancha: tras «incisos a» no se ve «) al» y de «Municipios» solo se ve «Mur…pios». Además impreso «1o.» frente a «1º» transcrito."
+  "detalle": "Una mancha blanca borra ') al' tras 'incisos a' y letras de 'Municipios'; además el impreso dice '1o.'."
  },
  {
   "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
@@ -3389,7 +3386,7 @@
   "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
   "parrafo": "c7c43e43f04c1de8",
   "veredicto": "no_visible",
-  "detalle": "El recorte muestra otro texto («electas para el período inmediato. Todos los funcionarios...»); la frase «Nunca podrán ser electos para el periodo inmediato.» no aparece."
+  "detalle": "La oración 'Nunca podrán ser electos para el periodo inmediato' no aparece en los recortes."
  },
  {
   "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
@@ -3599,8 +3596,7 @@
   "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
   "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
   "parrafo": "512a9cf6048c8026",
-  "veredicto": "no_visible",
-  "detalle": "Los recortes cortan la línea tras 'intervención d'; 'e ningún' no aparece (solo tiras angostas ilegibles); se ve 'otro órgano, el Reglamento para su Gobierno Interior; y'."
+  "veredicto": "igual"
  },
  {
   "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
@@ -3784,6 +3780,6 @@
   "sha256": "34d70caaaa4d136d424e9d32c08a83a2c0236f81841924b808e515ebd442db6f",
   "parrafo": "a73ee88d49819276",
   "veredicto": "no_visible",
-  "detalle": "Un sello cubre las primeras letras de 'jurisdicción' (se ve 'risdicción'); el resto coincide."
+  "detalle": "Un sello circular tapa la primera letra(s) de 'jurisdicción'."
  }
 ]
