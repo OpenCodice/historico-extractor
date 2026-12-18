@@ -407,3 +407,15 @@ notas.
 cadenas necesitan los clones de ambos extractores junto a este repo, cada uno
 con su `.venv`. Git: directo en `main`, commits en español, sin coautoría de
 asistentes.
+
+## Línea del tiempo de las leyes federales (candidata)
+
+`python -m historico federales --historico <clon de historico> --extraccion
+<clon de leyes-federales> --out <repo>` arma, sin extraer nada, una sola cadena
+con las versiones de todas las leyes federales por fecha del DOF
+(`historico/federal.py`): de cada ley, las versiones archivadas anteriores a la
+versión con que se dio de alta (`Verificacion: archivado`) y después su alta y
+sus reformas de la extracción vigente, cada una con el texto de su última
+corrección (`Verificacion: extraido`). Un tag `{ley}/{fecha}` por versión. La
+punta tiene que ser, archivo por archivo, la de `leyes-federales`: si no, el
+comando falla. Es una candidata: no se publica ni la usa ningún flujo.
