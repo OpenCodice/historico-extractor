@@ -39,6 +39,7 @@ Publicacion).
 | `historico/coherencia.py` | La compuerta de la cadena (ver abajo). |
 | `historico/reconstruccion.py` | La línea del tiempo de la CPEUM desde 1917, un commit por publicación del DOF (ver «Línea del tiempo desde 1917»). |
 | `historico/decretos.py`, `historico/ocr.py`, `lecturas/<clave>/` | El texto de cada decreto para cotejar contra él: los PDF con texto se leen por columnas; los escaneados, por reconocimiento óptico (`python -m historico lecturas cpeum`, solo en macOS), y esa lectura se guarda en `lecturas/` con el sha256 del PDF. |
+| `historico/siguiente.py`, `historico/transitorios.py` | La publicación siguiente de la línea ya publicada: proyecta cada reforma que la vigilancia semanal deja en la rama de extracción (ver «La publicación siguiente»), con los transitorios leídos del PDF de su decreto. |
 | `historico/faltantes.py` | Las publicaciones que anotan los artículos y no tienen versión en la rama. |
 | `historico/reedicion.py` | Prueba, con el texto de los dos PDF, que un cambio sin reforma lo hizo la Cámara. |
 | `almacen/` | El Worker `historico-capturas` (Cloudflare, sobre R2): la copia propia de cada PDF archivado, por su sha256. Leer es público (`GET /{sha256}`, `GET /lista`); guardar pide `HISTORICO_ALMACEN_TOKEN` y el cuerpo tiene que ser un PDF con esa huella. Las tandas leen de ahí antes que de Wayback y guardan lo que bajan (`historico/almacen.py`); `copiar-capturas.yml`, a mano, lleva lo que falte. Se despliega a mano (`npx wrangler deploy` en `almacen/`): este repo no tiene los secrets de Cloudflare. |
@@ -314,6 +315,47 @@ y 0; desde 2006, ninguno. De los transitorios quedan 14 sin cotejar, 7 con
 cotejo óptico y 17 distintos. La
 transcripción omite reformas de 7 artículos (027, 073, 079, 088, 107, 108,
 135).
+
+### La publicación siguiente
+
+La cadena desde 1917 se arma de una vez. Después, cada reforma llega por la
+vigilancia semanal de `constitucion-extractor`, que la verifica contra el PDF
+oficial y la deja en la rama `extraccion` del repo de datos: el texto con sus
+notas, su PDF y su metadata, con el historial y los trailers de siempre
+(`Tipo: reforma`, `correccion`, `metadatos`). `python -m historico siguiente
+--repo <clon> --cronologia <cpeum.json>` convierte cada `Tipo: reforma` de esa
+rama posterior a la última fuente de la línea en el commit siguiente de
+`main`:
+
+- entran, sin notas, solo los artículos que cambian entre el commit de la
+  reforma y su padre en la extracción. Una corrección de lectura no es una
+  publicación del DOF: se queda en la extracción hasta que la línea se rehaga;
+- el decreto sale de la cronología (el de esa fecha con número mayor que el
+  último de la línea). Si todavía no está, la reforma espera a la corrida
+  siguiente;
+- los transitorios se leen del PDF del decreto (`historico/transitorios.py`):
+  un párrafo termina en el renglón que no llega al margen o donde el espacio
+  es mayor que el interlineado. Si el PDF no deja ubicarlos sin duda (más de
+  un título «Transitorios», ningún cierre), el commit sale sin ellos y lo
+  dice: `Transitorios-Sin-Leer: 286`;
+- `metadata/` gana la fecha en cada artículo tocado; `indice.md` no cambia.
+  Una reforma que agrega o quita artículos, o cambia un título o capítulo, no
+  se proyecta: la línea se rehace entera con `linea`.
+
+El commit lleva `Verificacion: extraido` y la `Fuente`, `Fuente-Sha256` y
+`Extractor` del commit de la extracción; no lleva `Transcripcion`.
+`--comprobar <base> <cabeza>` rehace esos commits desde la extracción y exige
+los mismos mensajes y el mismo árbol: es la validación del PR, que así no
+puede traer nada que no salga de la extracción. `--etiquetar` pone el tag
+`decreto-NNN` a cada reforma que no lo tenga.
+
+Medido el 2026-12-18: proyectar la reforma del 2026-10-07 sobre la cadena en
+el decreto 284 da el mismo árbol que el commit del decreto 285 de la cadena,
+transitorios incluidos. El lector de transitorios da los mismos párrafos que
+la cadena en 138 de los 162 decretos con texto (de 1993 a 2026); 8 no los
+ubica (traen dos títulos «Transitorios») y en los demás difiere una tabla, un
+párrafo partido de más o de menos en las páginas a tres columnas de los
+noventa, o una palabra en que la transcripción se aparta del decreto.
 
 ## Commits de datos
 

@@ -4,7 +4,8 @@ import pathlib
 import sys
 
 from . import RAIZ, configuracion, documento
-from . import almacen, cadena, capturas, coherencia, commoncrawl, declarar, decretos, ocr, reconstruccion, reedicion, tanda
+from . import (almacen, cadena, capturas, coherencia, commoncrawl, declarar, decretos, ocr, reconstruccion, reedicion,
+               siguiente, tanda)
 
 EXTRACTOR = {"constitucion": "constitucion-extractor", "federal": "fiscal-extractor"}
 
@@ -73,7 +74,34 @@ def main(argv=None) -> int:
     sp.add_argument("--cronologia", required=True, type=pathlib.Path)
     sp.add_argument("--decretos", default=RAIZ / "capturas" / "_decretos", type=pathlib.Path)
 
+    sp = sub.add_parser("siguiente", help="agrega a la línea del tiempo las reformas nuevas de la extracción")
+    sp.add_argument("--repo", required=True, type=pathlib.Path,
+                    help="clon del repo de datos, con la línea a la vista")
+    sp.add_argument("--linea", default="origin/main")
+    sp.add_argument("--extraccion", default="origin/extraccion")
+    sp.add_argument("--cronologia", type=pathlib.Path, help="cronologia/cpeum.json de congreso-mexicano")
+    sp.add_argument("--decretos", default=RAIZ / "capturas" / "_decretos", type=pathlib.Path)
+    sp.add_argument("--comprobar", nargs=2, metavar=("BASE", "CABEZA"),
+                    help="en vez de agregar, comprueba que esos commits son los que da la extracción")
+    sp.add_argument("--etiquetar", action="store_true",
+                    help="en vez de agregar, pone el tag de su decreto a cada reforma de la línea")
+
     args = p.parse_args(argv)
+    if args.orden == "siguiente":
+        if args.etiquetar:
+            print(" ".join(siguiente.etiquetar(args.repo, args.linea)))
+            return 0
+        cronologia = json.loads(args.cronologia.read_text(encoding="utf-8"))
+        if args.comprobar:
+            errores = siguiente.comprobar(args.repo, *args.comprobar, args.extraccion, cronologia, args.decretos,
+                                          RAIZ / "_trabajo" / "comprobar")
+            print("\n".join(errores) or "los commits son los que da la extracción")
+            return 1 if errores else 0
+        hechos, motivo = siguiente.publicar(args.repo, args.linea, args.extraccion, cronologia, args.decretos)
+        print(f"commits={hechos}")
+        if motivo:
+            print(f"aplazada={motivo}")
+        return 0
     if args.orden == "lecturas":
         cronologia = json.loads(args.cronologia.read_text(encoding="utf-8"))
         for decreto in cronologia["decretos"]:
