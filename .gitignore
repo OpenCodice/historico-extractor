@@ -5,3 +5,4 @@ __pycache__/
 _trabajo/
 node_modules/
 .wrangler/
+historico/vision/ocr

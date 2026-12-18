@@ -4,7 +4,7 @@ import pathlib
 import sys
 
 from . import RAIZ, configuracion, documento
-from . import almacen, cadena, capturas, coherencia, commoncrawl, declarar, reconstruccion, reedicion, tanda
+from . import almacen, cadena, capturas, coherencia, commoncrawl, declarar, decretos, ocr, reconstruccion, reedicion, tanda
 
 EXTRACTOR = {"constitucion": "constitucion-extractor", "federal": "fiscal-extractor"}
 
@@ -68,12 +68,29 @@ def main(argv=None) -> int:
                     help="donde se guardan los PDF de los decretos")
     sp.add_argument("--json", type=pathlib.Path)
 
+    sp = sub.add_parser("lecturas", help="lee por reconocimiento óptico los decretos escaneados (solo en macOS)")
+    sp.add_argument("clave")
+    sp.add_argument("--cronologia", required=True, type=pathlib.Path)
+    sp.add_argument("--decretos", default=RAIZ / "capturas" / "_decretos", type=pathlib.Path)
+
     args = p.parse_args(argv)
+    if args.orden == "lecturas":
+        cronologia = json.loads(args.cronologia.read_text(encoding="utf-8"))
+        for decreto in cronologia["decretos"]:
+            for publicacion in decreto["publicaciones"]:
+                formatos = {a["formato"]: a["url"] for a in publicacion["archivos"]}
+                if "pdf" not in formatos and "imagen" in formatos:
+                    archivo, _ = decretos.bajar(formatos["imagen"], args.decretos)
+                    texto = ocr.leer(archivo, RAIZ / "lecturas" / args.clave)
+                    print(f"{archivo.name}: {len(texto)} caracteres")
+        return 0
     if args.orden == "linea":
         linea = configuracion()["lineas"][args.clave]
+        juicios = RAIZ / "verificaciones" / f"{linea['rama']}.json"
         informe = reconstruccion.construir(
             linea["transcripcion"], args.transcripcion, args.anclas, f"origin/{linea['anclas']}",
-            json.loads(args.cronologia.read_text(encoding="utf-8")), args.out, linea["rama"], args.decretos)
+            json.loads(args.cronologia.read_text(encoding="utf-8")), args.out, linea["rama"], args.decretos,
+            RAIZ / "lecturas" / args.clave, json.loads(juicios.read_text(encoding="utf-8")) if juicios.exists() else [])
         if args.json:
             args.json.write_text(json.dumps(informe, ensure_ascii=False, indent=1) + "\n")
         print(reconstruccion.resumen(informe))

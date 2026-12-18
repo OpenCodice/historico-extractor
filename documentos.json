@@ -18,7 +18,21 @@
       "anclas": "cpeum",
       "transcripcion": {
         "repo": "ceyusa/cpeum-decretos",
-        "commit": "a369bbf86a825120608aa1e04f496d01b6b0edf6"
+        "commit": "a369bbf86a825120608aa1e04f496d01b6b0edf6",
+        "complementos": [
+          {
+            "fecha": "1931-02-07",
+            "titulo": "Artículos 43 y 45",
+            "articulos": {
+              "043": [
+                "Las partes integrantes de la Federación son los Estados de Aguascalientes, Campeche, Coahuila, Colima, Chiapas, Chihuahua, Durango, Guanajuato, Guerrero, Hidalgo, Jalisco, México, Michoacán, Morelos, Nayarit, Nuevo León, Oaxaca, Puebla, Querétaro, San Luis Potosí, Sinaloa, Sonora, Tabasco, Tamaulipas, Tlaxcala, Veracruz, Yucatán, Zacatecas, Distrito Federal, Territorio Norte de Baja California, Territorio Sur de Baja California y Territorio de Quintana Roo."
+              ],
+              "045": [
+                "Los Estados y Territorios de la Federación conservan la extensión y límites que hasta hoy han tenido, siempre que no haya dificultad en cuanto a éstos; sirviendo de línea divisoria entre los Territorios Norte y Sur de la Baja California, el paralelo 28°, de latitud Norte."
+              ]
+            }
+          }
+        ]
       }
     }
   },

@@ -1,0 +1,3789 @@
+[
+ {
+  "decreto": "CPEUM_fe_ref_049_14mar51_ima.pdf",
+  "sha256": "5b3fada7c44c1dbf8ea552c1a6424483ebabbbdfe3d0183eaea90912bfb20069",
+  "parrafo": "17c1c1a74db8b441",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes muestran fragmentos de una fe de erratas (renglones sueltos, 'Debe decir:'), no el texto de la fraccion XIII sobre jurisprudencia."
+ },
+ {
+  "decreto": "CPEUM_fe_ref_049_14mar51_ima.pdf",
+  "sha256": "5b3fada7c44c1dbf8ea552c1a6424483ebabbbdfe3d0183eaea90912bfb20069",
+  "parrafo": "d9e907f8473a508d",
+  "veredicto": "no_visible",
+  "detalle": "El recorte muestra renglones sueltos de una fe de erratas; no aparece el inciso 'c. Cuando se reclame, en materia penal...'."
+ },
+ {
+  "decreto": "CPEUM_fe_ref_081_17mar75_ima.pdf",
+  "sha256": "ba1da31194f5925735aac4ac847be41bf092b2dbcdf8e083b393b97e9ac88f1e",
+  "parrafo": "bb703fdc7b092cf1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_001_08jul21_ima.pdf",
+  "sha256": "1e67898735db544946629a8241738f44e0969d625f8d9738300ac4af253b3cba",
+  "parrafo": "ea8d8192efc386ce",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_002_24nov23_ima.pdf",
+  "sha256": "8a700eb5bd6d9e2d0d5ed2445b90ba1ecb3465635203c0dc65ee25027cc8e0d8",
+  "parrafo": "7370a97f4dee066d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_002_24nov23_ima.pdf",
+  "sha256": "8a700eb5bd6d9e2d0d5ed2445b90ba1ecb3465635203c0dc65ee25027cc8e0d8",
+  "parrafo": "9050549b013695c3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_002_24nov23_ima.pdf",
+  "sha256": "8a700eb5bd6d9e2d0d5ed2445b90ba1ecb3465635203c0dc65ee25027cc8e0d8",
+  "parrafo": "f998c1a434ec9889",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_003_22ene27_ima.pdf",
+  "sha256": "0f505ad7486a111bc181058b958236a0120b429040606247b5cccfbf799ad352",
+  "parrafo": "80881d9229a138a7",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "periodo (x3: inmediato, mas, segundo)",
+    "impreso": "período"
+   }
+  ],
+  "detalle": "Las tres veces se imprime 'período' con acento."
+ },
+ {
+  "decreto": "CPEUM_ref_003_22ene27_ima.pdf",
+  "sha256": "0f505ad7486a111bc181058b958236a0120b429040606247b5cccfbf799ad352",
+  "parrafo": "9315fab0042a45fa",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "periodo",
+    "impreso": "período"
+   }
+  ],
+  "detalle": "Impreso 'durante este período'; ademas el inicio del parrafo ('El Presidente entrará a ejercer') queda cortado arriba del recorte."
+ },
+ {
+  "decreto": "CPEUM_ref_004_24ene28_ima.pdf",
+  "sha256": "8c3c0add88548570615acbc2b5bfb1103d320b5fdb8bd8b02c295e31cd92f69c",
+  "parrafo": "113a583fb926b53d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_004_24ene28_ima.pdf",
+  "sha256": "8c3c0add88548570615acbc2b5bfb1103d320b5fdb8bd8b02c295e31cd92f69c",
+  "parrafo": "17cfb1a0d73565c6",
+  "veredicto": "no_visible",
+  "detalle": "El recorte termina en 'el ciudadano que fuere nombrado Presi-'; falta el resto ('dente Interino en las faltas temporales...')."
+ },
+ {
+  "decreto": "CPEUM_ref_004_24ene28_ima.pdf",
+  "sha256": "8c3c0add88548570615acbc2b5bfb1103d320b5fdb8bd8b02c295e31cd92f69c",
+  "parrafo": "c71b3a60681499dc",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "046308b2ac8f1892",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "0f34e4018966bc21",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "11696746db42fb46",
+  "veredicto": "no_visible",
+  "detalle": "En 'de la parte final d?l articulo 111' la 'e' de 'del' esta borrada por una mancha; el resto del parrafo (fraccion IX) coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "1770f90603c0f265",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "1dbf07ede2021f90",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "averigue (sic)",
+    "impreso": "averigue"
+   }
+  ],
+  "detalle": "'(sic)' no esta impreso; ademas el recorte termina en 'o algun otro delito cas-', falta 'tigado por la ley federal'."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "2c41390bacb2562d",
+  "veredicto": "no_visible",
+  "detalle": "Falta el comienzo ('Los actuales Jueces del Orden Comun ... quedaran sujetos a la ratificacion de sus nombramientos por'); solo se ve desde 'el Tribunal Superior de Justicia del Distrito Federal'. Lo visible coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "2ef12453abae2b6c",
+  "veredicto": "no_visible",
+  "detalle": "En 'la aprobaci n definitiva' falta la letra 'o' acentuada (hueco en blanco en la impresion escaneada); el resto coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "359cde980dff4496",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "36d1288b9ce20ef6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "3efe6c661bfeda2c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "4643e3ed72f26519",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "4af01770c8811e78",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "4b115bb64627fd3b",
+  "veredicto": "no_visible",
+  "detalle": "Faltan renglones intermedios: de 'los Territorios seran hechos por el Presidente...' hasta '...la Repu-'; solo se ven el inicio y la parte desde 'blica. En el caso de que...'."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "4bf562d2c94a7a78",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "52f140fb29bbdfec",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes muestran fracciones VII-IX de los arts. 74 y 76; no aparece la protesta del Presidente al Ministro."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "691c0571b0640319",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "6a04eef9dd774585",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "6b946de011452ccc",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "o previo juicio de responsabilidad",
+    "impreso": "o previo el juicio de responsabilidad"
+   }
+  ],
+  "detalle": "Falta 'el' antes de 'juicio' en la ultima oracion."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "81bd900adbe29cc8",
+  "veredicto": "no_visible",
+  "detalle": "El parrafo 'Cada Ministro de la Suprema Corte de Justicia, al entrar a ejercer su encargo, protestara...' no aparece en el recorte (muestra Los Magistrados de Circuito protestaran y el art. 98)."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "95f379ee9c4968ac",
+  "veredicto": "no_visible",
+  "detalle": "El parrafo transcrito ('Los Magistrados y Jueces a que se refiere esta base...') no aparece; el recorte muestra el art. 94 ('Los Ministros de la Suprema Corte, los Magistrados de Circuito y los Jueces de Distrito...')."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "a072dec380689c12",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "a7bde70bbf22dc8a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "ac3845ada5aa251f",
+  "veredicto": "no_visible",
+  "detalle": "Falta el comienzo ('Los actuales Magistrados de Circuito y Jueces de Distrito quedaran sujetos a la rati-'); solo se ve desde 'ficacion de sus nombramientos'. Lo visible coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "b41acbc704d8f363",
+  "veredicto": "no_visible",
+  "detalle": "El recorte muestra la fraccion VIII del art. 76; no aparece 'Ministro: Si protesto.'"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "b9926fd9786cbaab",
+  "veredicto": "no_visible",
+  "detalle": "Letras faltantes en la imagen: 'substituc n' (i), 'Camar' (a) y 'defini va' (t); el resto coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "c1b0b1c64719496f",
+  "veredicto": "no_visible",
+  "detalle": "La palabra 'autoridades' se imprime/escanea como 'utoridades': falta la 'a' inicial (hueco); no puedo afirmar si es defecto de la impresion o del escaneo."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "cab899df22d1d693",
+  "veredicto": "no_visible",
+  "detalle": "El parrafo transcrito (art. 96, nombramientos de Ministros) no aparece; los recortes muestran el encabezado del decreto y el art. 73 base 4a sobre Magistrados del Tribunal Superior."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "cc249832636d0c59",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "ccb23a0499ddacdb",
+  "veredicto": "no_visible",
+  "detalle": "Falta el final del parrafo (desde 'votos justificada la peticion...' hasta 'nueva designacion'); el segundo recorte es otra zona (ratificacion de Jueces del Orden Comun)."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "cd7b7af8da0c192d",
+  "veredicto": "no_visible",
+  "detalle": "Falta el comienzo del parrafo ('Los Tribunales de Circuito y Juzgados de Distrito seran distribuidos entre los Ministros de la Suprema'); solo se ve desde 'Corte, para que estos los visiten'. Lo visible coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "cf101835949f5be5",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "d3b6b0d0adfdb2a7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "d4c91cbc620a2e6a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "e32435aafa2b2402",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "terceras parte (sic)",
+    "impreso": "terceras parte"
+   }
+  ],
+  "detalle": "'(sic)' no esta impreso; ademas los renglones 'diligencias' y 'declaracion' estan parcialmente danados."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "e875b286f8f380fc",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes muestran la fraccion IX del art. 76, no la VII del art. 74 transcrita (que ademas dice 'hiciera')."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "ee055ec60d6a025b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "f59555fd20df711c",
+  "veredicto": "no_visible",
+  "detalle": "Faltan letras en la imagen: 'Dis rito' (t), 'F eral' (e), '.or' (p); el resto coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_005_20ago28_ima.pdf",
+  "sha256": "19f2223ecf6b1f1bb61cd0cc9781b506691831461826f7224eabf85640d26c2e",
+  "parrafo": "f8a9e3f51acfb0ae",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_006_20ago28_ima.pdf",
+  "sha256": "1bdb641aca5488a2ae806b499983efad7d6b936c3657634659d4271a39efa368",
+  "parrafo": "0253feb11e9ec9be",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_006_20ago28_ima.pdf",
+  "sha256": "1bdb641aca5488a2ae806b499983efad7d6b936c3657634659d4271a39efa368",
+  "parrafo": "236bd84a41d015fe",
+  "veredicto": "no_visible",
+  "detalle": "La primera letra de 'de nueve' parece una 'l' (se lee 'le nueve') y a 'once' le falta la 'n' ('o ce'); no se afirma la lectura."
+ },
+ {
+  "decreto": "CPEUM_ref_006_20ago28_ima.pdf",
+  "sha256": "1bdb641aca5488a2ae806b499983efad7d6b936c3657634659d4271a39efa368",
+  "parrafo": "56e785a8dc0ccf73",
+  "veredicto": "no_visible",
+  "detalle": "Letras borradas: ' erritorial' (t), 'd putados' (i) y 'hará' dudoso ('hari')."
+ },
+ {
+  "decreto": "CPEUM_ref_006_20ago28_ima.pdf",
+  "sha256": "1bdb641aca5488a2ae806b499983efad7d6b936c3657634659d4271a39efa368",
+  "parrafo": "603be92691d25c3a",
+  "veredicto": "no_visible",
+  "detalle": "Varias letras borradas: 'reform s', ' onstitucional', ' iputados', ' chas', ' oliticas'."
+ },
+ {
+  "decreto": "CPEUM_ref_006_20ago28_ima.pdf",
+  "sha256": "1bdb641aca5488a2ae806b499983efad7d6b936c3657634659d4271a39efa368",
+  "parrafo": "bb362640b8694506",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_007_20ago28_ima.pdf",
+  "sha256": "973562caec991cc9e03b136eeed0ac00d9f3c6875fdcd2ed432c0cb11072a723",
+  "parrafo": "4f411dc073591c98",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_007_20ago28_ima.pdf",
+  "sha256": "973562caec991cc9e03b136eeed0ac00d9f3c6875fdcd2ed432c0cb11072a723",
+  "parrafo": "89f00ac23f998ade",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_007_20ago28_ima.pdf",
+  "sha256": "973562caec991cc9e03b136eeed0ac00d9f3c6875fdcd2ed432c0cb11072a723",
+  "parrafo": "9690bda00142dc8a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_007_20ago28_ima.pdf",
+  "sha256": "973562caec991cc9e03b136eeed0ac00d9f3c6875fdcd2ed432c0cb11072a723",
+  "parrafo": "e7665ceda17e8a77",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_008_06sep29_ima.pdf",
+  "sha256": "7509eb8d10ef9b0a70c57b1e40e6f5545f1834ae78295cf8fe636601b071612b",
+  "parrafo": "2d9f055cb4f46869",
+  "veredicto": "no_visible",
+  "detalle": "La fraccion XXIX esta borrosa y tachada por el recuadro: 'expedicion' y sobre todo el renglon final 'con fines analogos' quedan cubiertos por la linea del recuadro y no se pueden leer con certeza."
+ },
+ {
+  "decreto": "CPEUM_ref_008_06sep29_ima.pdf",
+  "sha256": "7509eb8d10ef9b0a70c57b1e40e6f5545f1834ae78295cf8fe636601b071612b",
+  "parrafo": "6c69d37cb972bf39",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_008_06sep29_ima.pdf",
+  "sha256": "7509eb8d10ef9b0a70c57b1e40e6f5545f1834ae78295cf8fe636601b071612b",
+  "parrafo": "e14a2de8d6ae8605",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_009_07feb31_ima.pdf",
+  "sha256": "3b21aa6593a9a1cfb241df206d8d1e9fc1f8cace84f7985bc3138f97d9f67572",
+  "parrafo": "19fea8f6cd04b13d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_009_07feb31_ima.pdf",
+  "sha256": "3b21aa6593a9a1cfb241df206d8d1e9fc1f8cace84f7985bc3138f97d9f67572",
+  "parrafo": "a5ce21f1a9154a21",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_010_19dic31_ima.pdf",
+  "sha256": "eef8a791be2545c68401ca1e024dda742596226dd5a519adc87db7d1dc5aa7cb",
+  "parrafo": "0916164a9340b615",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_010_19dic31_ima.pdf",
+  "sha256": "eef8a791be2545c68401ca1e024dda742596226dd5a519adc87db7d1dc5aa7cb",
+  "parrafo": "0f1076f162c9786b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_010_19dic31_ima.pdf",
+  "sha256": "eef8a791be2545c68401ca1e024dda742596226dd5a519adc87db7d1dc5aa7cb",
+  "parrafo": "4be822330cf7eba6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_010_19dic31_ima.pdf",
+  "sha256": "eef8a791be2545c68401ca1e024dda742596226dd5a519adc87db7d1dc5aa7cb",
+  "parrafo": "cbd8c0ad5d83ee7f",
+  "veredicto": "no_visible",
+  "detalle": "El primer recorte termina en '...y de alli, si-'; el segundo recorte es el sumario, no la continuacion, asi que falta el final 'guiendo hacia el Norte la misma linea hasta llegar al punto de partida'. Lo visible coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_011_27abr33_ima.pdf",
+  "sha256": "4386678a7e1da3f5f35c51ef59d35ab28f48b4d8a6091cc235badf75cf7a705e",
+  "parrafo": "e6087647f9f6f6c8",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "transportes",
+    "impreso": "transporte"
+   }
+  ],
+  "detalle": "El impreso dice 'empresas de transporte amparadas'."
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "09e40c8b960031ab",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "0f879caeccb55343",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "111a0a63e13b8038",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "21e3869e97761373",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "23f530e43b96deb7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "2bdefcbb1048f873",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "485a2b851593a66d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "5256ed9528cfa788",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "5a3d16593e4456f2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "5c0d39fe487e6aba",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "65549b35a73e3a39",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "6576da1613d1213a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "6b0637b505c75efd",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "a3274d3cf6db2205",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "e01c68976b4d8ebd",
+  "veredicto": "no_visible",
+  "detalle": "El recorte muestra el art. 59 ('Los Senadores y Diputados al Congreso de la Union no podran ser reelectos para el periodo inmediato...'); el parrafo transcrito 'Nunca podran ser electos para el periodo inmediato:' no aparece en la zona."
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "f1cf14df292950a0",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_012_29abr33_ima.pdf",
+  "sha256": "f02b16f578ba40e80b496c01eb68a63d9da514369518a2496548560e4f8195bb",
+  "parrafo": "fd1ef0ff8e72003a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_013_04nov33_ima.pdf",
+  "sha256": "b122477152026ee35bb780eb9bba599e1bb0561a4fd5c042b3b048f767e3ca5e",
+  "parrafo": "386515aca48ddce9",
+  "veredicto": "no_visible",
+  "detalle": "El primer recorte termina en '...Junta Central de Conciliacion y' con el ultimo renglon cortado; el segundo recorte es otra columna (firmas), asi que falta ver 'Arbitraje respectiva'. Lo visible coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "147a58838cf3b8d6",
+  "veredicto": "no_visible",
+  "detalle": "El recorte muestra la fraccion VII solo hasta 'tierras, bosques y aguas que'; el renglon final 'les pertenezcan o que se les hayan restituido o restituyeren' esta cortado y el segundo recorte es otra zona (fraccion VIII)."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "1c105ba430a5fafa",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "246652a12f19efa9",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "antes de que se dicte",
+    "impreso": "antes que se dicte"
+   },
+   {
+    "transcrito": "sentencia ejecutoria",
+    "impreso": "sentencia ejecutoriada"
+   }
+  ],
+  "detalle": "Sobra 'de' y la última palabra es 'ejecutoriada'."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "24defd2b5bca5416",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "2b5f4fafb1ffd521",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "2bdd53e016f6fa1f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "3cd482f45844da35",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "40373eb20c65d509",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "41d24242158797f4",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "la facultad",
+    "impreso": "facultad"
+   }
+  ],
+  "detalle": "El impreso dice 'tendran facultad para conceder', sin 'la'."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "4ae378bbadf7cf4d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "538c59d728682b36",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "561bda9443588158",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "57914a62a48631e9",
+  "veredicto": "no_visible",
+  "detalle": "El borde derecho del recorte corta las palabras finales de cada renglon (publica o pri-vada, necesitados, ensenanza, objeto, etc.) y una mancha cubre 'o pri'; no se puede afirmar el parrafo completo."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "59061603bb286cfe",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "65e9d2af30c2a9cf",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "69a6169174941f4d",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "materiales susceptibles",
+    "impreso": "materias susceptibles"
+   },
+   {
+    "transcrito": "utilizados como fertilizantes",
+    "impreso": "utilizadas como fertilizantes"
+   }
+  ],
+  "detalle": "Impreso 'materias susceptibles de ser utilizadas como fertilizantes'."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "72e2b0c9c235930a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "747d6a38c331e50b",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "inmediatamente y directamente",
+    "impreso": "inmediata y directamente"
+   }
+  ],
+  "detalle": "El impreso dice 'destinados inmediata y directamente al objeto'."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "7d209229750587c3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "88a1534dce88b49a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "8a62f7268ccbc71d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "a284df2367da105c",
+  "veredicto": "no_visible",
+  "detalle": "El borde derecho de la columna corta letras finales de varias líneas (persona, acción tapada por mancha de tinta, asociaciones, hubiere, erigieren); no se puede afirmar igual."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "a400887adcb936bc",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "a428822bd7b7bb85",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "a4e71ab2dd8711df",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "a8c2eae673417809",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "aa2c9e90d1843e90",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "ac2546b65d3914d4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "b4298ba42e2dcfa1",
+  "veredicto": "no_visible",
+  "detalle": "El recorte muestra la columna derecha solo desde 'ra adquirir el dominio...'; falta el inicio del párrafo (I.— Sólo los mexicanos por nacimiento o por naturalización y las sociedades mexicanas, tienen derecho pa-)."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "bda8f74e3046673e",
+  "veredicto": "no_visible",
+  "detalle": "El borde derecho del recorte corta el final de todos los renglones de la fraccion IV (no podran, Las sociedades, explotar, para, adquirir, extension, establecimientos, Ejecutivo) y una mancha cubre parte de 'extension'; no se puede comparar completo."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "c7e256058733927a",
+  "veredicto": "no_visible",
+  "detalle": "El recorte empieza a media columna: no se ve el inicio del párrafo (La Nación tendrá en todo tiempo... hasta 'Con-'), solo desde 'este objeto'."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "cda90309971612b6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "d6c496b7ae843357",
+  "veredicto": "no_visible",
+  "detalle": "Solo se ven las primeras cuatro líneas (hasta 'constituidas conforme a las leyes mexicanas,'); el resto del párrafo (con la condición de que... las leyes) está fuera de los recortes."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "e141f0de746eb9da",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "bosques",
+    "impreso": "terrenos"
+   }
+  ],
+  "detalle": "El impreso dice 'dotados con terrenos, tierras y aguas suficientes'."
+ },
+ {
+  "decreto": "CPEUM_ref_014_10ene34_ima.pdf",
+  "sha256": "420732f86bebd65b6b81889062be696f9a5a0b640ef655cda3993d32d1adf36d",
+  "parrafo": "fcaa30708973e42a",
+  "veredicto": "no_visible",
+  "detalle": "Una mancha negra cubre el final de 'sujeto' (se lee 'suje' y la mancha); el resto coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_016_18ene34_ima.pdf",
+  "sha256": "f01d3d266cff573e44eaa5a167b09b524ca1d6a62b4391e1a4b3fe2dd3252a56",
+  "parrafo": "06f2536da5ee7b36",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_016_18ene34_ima.pdf",
+  "sha256": "f01d3d266cff573e44eaa5a167b09b524ca1d6a62b4391e1a4b3fe2dd3252a56",
+  "parrafo": "2da1649995f542c4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_016_18ene34_ima.pdf",
+  "sha256": "f01d3d266cff573e44eaa5a167b09b524ca1d6a62b4391e1a4b3fe2dd3252a56",
+  "parrafo": "36a740d664b412e2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_016_18ene34_ima.pdf",
+  "sha256": "f01d3d266cff573e44eaa5a167b09b524ca1d6a62b4391e1a4b3fe2dd3252a56",
+  "parrafo": "6901bfa7e67a2d63",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_016_18ene34_ima.pdf",
+  "sha256": "f01d3d266cff573e44eaa5a167b09b524ca1d6a62b4391e1a4b3fe2dd3252a56",
+  "parrafo": "de2d425b4fdfff41",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_016_18ene34_ima.pdf",
+  "sha256": "f01d3d266cff573e44eaa5a167b09b524ca1d6a62b4391e1a4b3fe2dd3252a56",
+  "parrafo": "e9c8825d31282817",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_017_18ene34_ima.pdf",
+  "sha256": "2041825cd691ab6c9dd0981971f1ab702fecda6daa1757b9c7989d6a037051a1",
+  "parrafo": "cb6f0ba47282ca49",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "empresas de transportes",
+    "impreso": "empresas de transporte"
+   }
+  ],
+  "detalle": "El impreso dice 'transporte' en singular."
+ },
+ {
+  "decreto": "CPEUM_ref_018_18ene34_ima.pdf",
+  "sha256": "97e161ec368aa6fe5114f73d934024c9fa48a686bdea6c0f1902ec223c726cb0",
+  "parrafo": "4ecb64c7d5dd69b6",
+  "veredicto": "no_visible",
+  "detalle": "Entre los dos recortes falta al menos una línea (la que sigue a 'aplica-': 'ción de leyes federales o con motivo de los Tratados celebrados con las'); no se ve completo."
+ },
+ {
+  "decreto": "CPEUM_ref_018_18ene34_ima.pdf",
+  "sha256": "97e161ec368aa6fe5114f73d934024c9fa48a686bdea6c0f1902ec223c726cb0",
+  "parrafo": "b1a3ae87c933bac2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_019_22mar34_ima.pdf",
+  "sha256": "de6bc9524747a2c570c3b9bc847a4860e89728f99f3784d2df15923d656a3b83",
+  "parrafo": "74f5515bbda2f98f",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "que estuvieron al servicio tanto en la parte continental",
+    "impreso": "que estuvieron al servicio de las autoridades civiles, tanto en la parte continental"
+   }
+  ],
+  "detalle": "Falta 'de las autoridades civiles,' en lo transcrito."
+ },
+ {
+  "decreto": "CPEUM_ref_019_22mar34_ima.pdf",
+  "sha256": "de6bc9524747a2c570c3b9bc847a4860e89728f99f3784d2df15923d656a3b83",
+  "parrafo": "c41a2f90e95edda2",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Bahía",
+    "impreso": "Bahia (sin acento)"
+   }
+  ],
+  "detalle": "El impreso no lleva acento en 'Bahia'."
+ },
+ {
+  "decreto": "CPEUM_ref_019_22mar34_ima.pdf",
+  "sha256": "de6bc9524747a2c570c3b9bc847a4860e89728f99f3784d2df15923d656a3b83",
+  "parrafo": "df0c006c436af1ae",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Contoy",
+    "impreso": "Cantoy"
+   },
+   {
+    "transcrito": "Bahía",
+    "impreso": "Bahia (sin acento)"
+   }
+  ],
+  "detalle": "Impreso 'Cantoy' y 'Bahia' sin acento."
+ },
+ {
+  "decreto": "CPEUM_ref_019_22mar34_ima.pdf",
+  "sha256": "de6bc9524747a2c570c3b9bc847a4860e89728f99f3784d2df15923d656a3b83",
+  "parrafo": "e6707b167c7e4d41",
+  "veredicto": "no_visible",
+  "detalle": "La última línea ('pertenecerán a Yucatán y Campeche.') queda cortada por el borde inferior y hay letras manchadas (l bre, créd tos); no se puede confirmar todo."
+ },
+ {
+  "decreto": "CPEUM_ref_020_13dic34_ima.pdf",
+  "sha256": "014b17e75cf520acf92af968e09df60b6053c2f157e42a1899dca9aece224442",
+  "parrafo": "41662ca40d093551",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_020_13dic34_ima.pdf",
+  "sha256": "014b17e75cf520acf92af968e09df60b6053c2f157e42a1899dca9aece224442",
+  "parrafo": "475eb3fd283c8d9c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_020_13dic34_ima.pdf",
+  "sha256": "014b17e75cf520acf92af968e09df60b6053c2f157e42a1899dca9aece224442",
+  "parrafo": "adf72d65ea323ec1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_021_15dic34_ima.pdf",
+  "sha256": "305055ee2e28858daeb88dcd672f5197ef9b46343f307514861fe6a787040d41",
+  "parrafo": "1e74a52bd96cbf69",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_021_15dic34_ima.pdf",
+  "sha256": "305055ee2e28858daeb88dcd672f5197ef9b46343f307514861fe6a787040d41",
+  "parrafo": "2cb935992f743265",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_021_15dic34_ima.pdf",
+  "sha256": "305055ee2e28858daeb88dcd672f5197ef9b46343f307514861fe6a787040d41",
+  "parrafo": "44058ea8589dfbf8",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "y funcionará en Tribunal Pleno",
+    "impreso": "y funcionarios en Tribunal Pleno"
+   }
+  ],
+  "detalle": "El impreso dice 'funcionarios'."
+ },
+ {
+  "decreto": "CPEUM_ref_021_15dic34_ima.pdf",
+  "sha256": "305055ee2e28858daeb88dcd672f5197ef9b46343f307514861fe6a787040d41",
+  "parrafo": "f42fa8d7b862db11",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_022_15dic34_ima.pdf",
+  "sha256": "7d2f3a4c6a2e51cac4ee8185ab4adbb1aebb6ce8cb492e975a49029d777af4e6",
+  "parrafo": "32c646b19b4e91e3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_022_15dic34_ima.pdf",
+  "sha256": "7d2f3a4c6a2e51cac4ee8185ab4adbb1aebb6ce8cb492e975a49029d777af4e6",
+  "parrafo": "762311796ff08fb2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_022_15dic34_ima.pdf",
+  "sha256": "7d2f3a4c6a2e51cac4ee8185ab4adbb1aebb6ce8cb492e975a49029d777af4e6",
+  "parrafo": "d9d2f6bf20b209f1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_022_15dic34_ima.pdf",
+  "sha256": "7d2f3a4c6a2e51cac4ee8185ab4adbb1aebb6ce8cb492e975a49029d777af4e6",
+  "parrafo": "de2a0e798a0700cb",
+  "veredicto": "no_visible",
+  "detalle": "La última línea del párrafo ('Aduanal en la República.') queda cortada por el borde inferior del recorte."
+ },
+ {
+  "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
+  "sha256": "92884a22450b8ec956a4ac1c6cc84c5986029cbb14a527efcd339d1efa328013",
+  "parrafo": "5ed2f3f7dcca4c6f",
+  "veredicto": "no_visible",
+  "detalle": "Los nombres Sinaloa y Sonora están borrosos (se ve 'Shialoa', 'Sonora' con letras ilegibles) y Tamaulipas dudoso; no se puede afirmar igualdad letra por letra."
+ },
+ {
+  "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
+  "sha256": "92884a22450b8ec956a4ac1c6cc84c5986029cbb14a527efcd339d1efa328013",
+  "parrafo": "66cc8daedac886d2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
+  "sha256": "92884a22450b8ec956a4ac1c6cc84c5986029cbb14a527efcd339d1efa328013",
+  "parrafo": "73fc53e0dcd81e6b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
+  "sha256": "92884a22450b8ec956a4ac1c6cc84c5986029cbb14a527efcd339d1efa328013",
+  "parrafo": "8651bf46d213ee6e",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "constituidos",
+    "impreso": "constituídos"
+   }
+  ],
+  "detalle": "El impreso acentúa 'constituídos'."
+ },
+ {
+  "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
+  "sha256": "92884a22450b8ec956a4ac1c6cc84c5986029cbb14a527efcd339d1efa328013",
+  "parrafo": "a8c50f8af275beb7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
+  "sha256": "92884a22450b8ec956a4ac1c6cc84c5986029cbb14a527efcd339d1efa328013",
+  "parrafo": "ee9644a8fd3e87dd",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Quintana Roo",
+    "impreso": "Quitana Roo"
+   }
+  ],
+  "detalle": "El impreso dice 'Territorio de Quitana Roo'."
+ },
+ {
+  "decreto": "CPEUM_ref_023_16ene35_ima.pdf",
+  "sha256": "92884a22450b8ec956a4ac1c6cc84c5986029cbb14a527efcd339d1efa328013",
+  "parrafo": "ff922e3d4ae608bd",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_024_18ene35_ima.pdf",
+  "sha256": "2c83a23127705a84961e89e73cabdc4558e637bab9999f5dc950f3af2d1d1f2d",
+  "parrafo": "c343f5a9750d15a4",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "empresas de transportes",
+    "impreso": "empresas de transporte"
+   }
+  ],
+  "detalle": "El impreso dice 'transporte' en singular."
+ },
+ {
+  "decreto": "CPEUM_ref_025_06dic37_ima.pdf",
+  "sha256": "02406591151d242636ab71685eb6496dd3c0003e60de81221627d2494f486c1a",
+  "parrafo": "189fb59850022941",
+  "veredicto": "no_visible",
+  "detalle": "En 'tram[...]rse' faltan letras (hueco en la imagen) donde debería estar 'ita'."
+ },
+ {
+  "decreto": "CPEUM_ref_025_06dic37_ima.pdf",
+  "sha256": "02406591151d242636ab71685eb6496dd3c0003e60de81221627d2494f486c1a",
+  "parrafo": "812b25b34b090fa9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_026_12ago38_ima.pdf",
+  "sha256": "ff679196b876862332e095ec6acf750d0fb8f583f8da18812cbebfb8e101d9d5",
+  "parrafo": "8a1d559e1fd99667",
+  "veredicto": "no_visible",
+  "detalle": "'conforme a lo dispuesto': las palabras 'a lo' están manchadas e ilegibles ('a°o')."
+ },
+ {
+  "decreto": "CPEUM_ref_027_31dic38_ima.pdf",
+  "sha256": "bc40bbf1ee1460598d7c585d08206ca50ea2960bb964e398b58b863eda9cf779",
+  "parrafo": "4a82a3ebfc12bacd",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Conciliación y y Arbitraje",
+    "impreso": "Conciliación y Arbitraje"
+   }
+  ],
+  "detalle": "Sobra una 'y' en lo transcrito."
+ },
+ {
+  "decreto": "CPEUM_ref_028_11sep40_ima.pdf",
+  "sha256": "b8304eefe99153d8b91edafa36feaeb79b83f92331e8a59e19cc2dcb1a62f51a",
+  "parrafo": "2fd1f3d7dee72d40",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_028_11sep40_ima.pdf",
+  "sha256": "b8304eefe99153d8b91edafa36feaeb79b83f92331e8a59e19cc2dcb1a62f51a",
+  "parrafo": "f598c568304b2f9a",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "distribuidos",
+    "impreso": "distribuídos"
+   }
+  ],
+  "detalle": "El impreso acentúa 'distribuídos'."
+ },
+ {
+  "decreto": "CPEUM_ref_029_09nov40_ima.pdf",
+  "sha256": "078257562bfb6b70275c1da58d67b7ae448a3b3b68300a4cf2cc373c4f4763d9",
+  "parrafo": "bc1f4d475b2ea31d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_030_14dic40_ima.pdf",
+  "sha256": "2b0606f5c75aa51f3e0fb30e253ac56a91e445bb8c17f573678d03792bdf8889",
+  "parrafo": "0369e189bf30e14c",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "X. Para legislar en toda la República sobre Minería ... Constitución. (primer párrafo de la fracción)",
+    "impreso": "no impreso: solo «Fracción X.—. . . .» (puntos suspensivos)"
+   }
+  ],
+  "detalle": "El decreto omite el texto de la fracción X con puntos y solo imprime desde «La aplicación de las leyes del trabajo»; lo transcrito incluye de más el inicio."
+ },
+ {
+  "decreto": "CPEUM_ref_032_24oct42_ima.pdf",
+  "sha256": "c561651ba108c6d21e41fdb88a97a63cbfad16a8746eac82d62ee05ac0529ab4",
+  "parrafo": "3c309c71e6b8512b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_032_24oct42_ima.pdf",
+  "sha256": "c561651ba108c6d21e41fdb88a97a63cbfad16a8746eac82d62ee05ac0529ab4",
+  "parrafo": "3f48417fa572ffd2",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Sobre comercio exterior",
+    "impreso": "Sobre el comercio exterior"
+   }
+  ],
+  "detalle": "Falta el artículo «el»."
+ },
+ {
+  "decreto": "CPEUM_ref_032_24oct42_ima.pdf",
+  "sha256": "c561651ba108c6d21e41fdb88a97a63cbfad16a8746eac82d62ee05ac0529ab4",
+  "parrafo": "c4c38b1971b1f03b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_033_17nov42_ima.pdf",
+  "sha256": "1328a569cec11ffe9b544e1e6979a4c2876e1be802442fcc08a983c2767977f6",
+  "parrafo": "ec322258f1c762c5",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_034_18nov42_ima.pdf",
+  "sha256": "675baa9229e977c5a61c60e4ddf24cc1d508f3fa61bbb142552937b9060ed6d4",
+  "parrafo": "70a0c0242170e3a2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_034_18nov42_ima.pdf",
+  "sha256": "675baa9229e977c5a61c60e4ddf24cc1d508f3fa61bbb142552937b9060ed6d4",
+  "parrafo": "7cad5bfdd530acb5",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_035_30dic42_ima.pdf",
+  "sha256": "c2f03d00c8ce4b75830fc745af633783e25871f1d01d5cf7fa96f2c9a52a8bbb",
+  "parrafo": "0cb1f7bf65dd7aea",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_035_30dic42_ima.pdf",
+  "sha256": "c2f03d00c8ce4b75830fc745af633783e25871f1d01d5cf7fa96f2c9a52a8bbb",
+  "parrafo": "87bda4535beeecec",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_036_08ene43_ima.pdf",
+  "sha256": "0a634fac871e64aeb3500a5d020c379f2a03a86bdc33c17c3077725a40528ed2",
+  "parrafo": "543b4e5fd14b9f02",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_037_10feb44_ima.pdf",
+  "sha256": "3915bbfabdd62dbc9e3807a88fecbb39e32e6b299ded7571279b827de52fef49",
+  "parrafo": "0b098230811a1d6f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "103912fb897418c3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "509743195e8efe58",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "5dfaf822f93934c5",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "9f544fd1addba0c3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "a871732a4f1abc7e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "bed8e12784f3e47a",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes llegan hasta «La remune-»; falta el final del párrafo («ración que perciban ... no podrá ser disminuida durante su encargo»), no aparece en las imágenes."
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "d32fce78972d5155",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "d35f077842ea88be",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "dfddf909692dddb7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_038_21sep44_ima.pdf",
+  "sha256": "e06e6880f262025a8d5fdbfcdf4a992da807f5435a8ff0713d5e8a3ce245e6a7",
+  "parrafo": "e32a9b1a1e038ee4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_039_21abr45_ima.pdf",
+  "sha256": "345958ab54a34384d656c16a62233e8c79a23ed5c07845e46766ad0428efdc47",
+  "parrafo": "b52027696941523d",
+  "veredicto": "no_visible",
+  "detalle": "No aparece el inicio del párrafo («Son también propiedad de la Nación las aguas de los mares territoriales en la extensión y términos que fija el»); el recorte empieza en «Derecho Internacional». Además se lee «la de los lagos»."
+ },
+ {
+  "decreto": "CPEUM_ref_040_30dic46_ima.pdf",
+  "sha256": "985665de73f47c9b87e93b4ca8d89caebd6794bcd7bfe23825ea5347f4b7cfa4",
+  "parrafo": "84b0b6135db74499",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_040_30dic46_ima.pdf",
+  "sha256": "985665de73f47c9b87e93b4ca8d89caebd6794bcd7bfe23825ea5347f4b7cfa4",
+  "parrafo": "a9d4a56fa5b00f6c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_041_30dic46_ima.pdf",
+  "sha256": "4e797cf6a354db3b12d16e42333c21376769b3f406b8b9f978317d64743c61f2",
+  "parrafo": "4bda0038dce63890",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_041_30dic46_ima.pdf",
+  "sha256": "4e797cf6a354db3b12d16e42333c21376769b3f406b8b9f978317d64743c61f2",
+  "parrafo": "5364b7e14302bea3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_041_30dic46_ima.pdf",
+  "sha256": "4e797cf6a354db3b12d16e42333c21376769b3f406b8b9f978317d64743c61f2",
+  "parrafo": "d3d8b5208de26b6a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_041_30dic46_ima.pdf",
+  "sha256": "4e797cf6a354db3b12d16e42333c21376769b3f406b8b9f978317d64743c61f2",
+  "parrafo": "ec4926aef1d4eab7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_043_12feb47_ima.pdf",
+  "sha256": "1a3d48fd0044fd79b49c38a34b5b68ccb80e6445c1268698a3cdb6cf211f4d0b",
+  "parrafo": "06465676efd4c809",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_043_12feb47_ima.pdf",
+  "sha256": "1a3d48fd0044fd79b49c38a34b5b68ccb80e6445c1268698a3cdb6cf211f4d0b",
+  "parrafo": "5bbf6725c97e02b3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_043_12feb47_ima.pdf",
+  "sha256": "1a3d48fd0044fd79b49c38a34b5b68ccb80e6445c1268698a3cdb6cf211f4d0b",
+  "parrafo": "63a3373283726201",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_044_12feb47_ima.pdf",
+  "sha256": "f3263cd7eaffc4336cbe1d6f5bc0f39b4b2499c35fd92a76c5831663c69e21d0",
+  "parrafo": "864d65e3022f70a7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_045_29dic47_ima.pdf",
+  "sha256": "9872cd062cefd1f61f80a0bae9006d70d5c6676ef587746c362d175d47252401",
+  "parrafo": "9a75724481c68dbd",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_046_02dic48_ima.pdf",
+  "sha256": "0ce4aa38f979f0b51bfa6fd279daddc70ceef0a77a3ba20eb14657912f38fe81",
+  "parrafo": "f569a6c25c8ec32b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_047_02dic48_ima.pdf",
+  "sha256": "9fb285061d30333b06ed36dd51a943d76f1283ca796423b987374d380fc9f798",
+  "parrafo": "3f516f148a40198f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_047_02dic48_ima.pdf",
+  "sha256": "9fb285061d30333b06ed36dd51a943d76f1283ca796423b987374d380fc9f798",
+  "parrafo": "8eeeebd320a0dfbd",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "0ba2160b4e560296",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "sentencia definitivas",
+    "impreso": "sentencias definitivas"
+   },
+   {
+    "transcrito": "Tribunal Colegiado del Circuito",
+    "impreso": "Tribunal Colegiado de Circuito"
+   }
+  ],
+  "detalle": "Dos palabras distintas."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "16e4b205d56a856d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "249d38f641b4d6c2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "2ede21b7af2460e2",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Tanto en este como en el previsto",
+    "impreso": "Tanto en este caso como en el previsto"
+   }
+  ],
+  "detalle": "Falta la palabra «caso» (además el impreso parece decir «fuerons» al final, defecto de impresión)."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "311330981a12601e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "3b66a4b6f3db5301",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "51dec7e53b709a6a",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "podrá abstenerse",
+    "impreso": "podrán abstenerse"
+   }
+  ],
+  "detalle": "Singular en vez de plural."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "6347d6cfdb646a03",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "se reclamarán",
+    "impreso": "se reclamará"
+   }
+  ],
+  "detalle": "Número verbal distinto."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "78c7fa891e525e05",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "78ceedfa841620f4",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "estas",
+    "impreso": "éstos"
+   }
+  ],
+  "detalle": "Impreso «No será necesario agotar éstos cuando...»."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "7edf9bc9dd49e55f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "8b3484fb88ffb73b",
+  "veredicto": "no_visible",
+  "detalle": "La palabra «los» en «en los siguientes casos» está tapada por una mancha; el resto coincide."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "92b2fabb5db7d833",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "tercer nombramiento y que surtirá",
+    "impreso": "tercer nombramiento que surtirá"
+   },
+   {
+    "transcrito": "definitivo",
+    "impreso": "defintivo"
+   }
+  ],
+  "detalle": "Sobra «y» y el impreso dice «defintivo» (errata de imprenta)."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "934a714b189f3561",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "a09fb4ee2cf9dd35",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "afa5a7ac6977288c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "b906b1f16b3abdd7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "bcc8a0ef120cad12",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "c6bfe197b962bb3b",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Los Magistrados de Circuito y los Jueces de Distrito, actualmente en ejercicio",
+    "impreso": "Los Magistrados del Tribunal Superior de Justicia del Distrito y Territorios Federales y los jueces del fuero común del mismo Distrito y Territorios Federales, actualmente en el ejercicio"
+   }
+  ],
+  "detalle": "El sujeto del párrafo impreso es distinto, y dice «en el ejercicio»."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "c702c17cb9112024",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "deberá llamar",
+    "impreso": "deberán llamar"
+   },
+   {
+    "transcrito": "tres horas siguiente",
+    "impreso": "tres horas siguientes"
+   }
+  ],
+  "detalle": "Singular/plural distintos en dos palabras."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "ccde591bed2164b7",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Tribunales Unitarios a las disposiciones",
+    "impreso": "Tribunales Unitarios de Circuito y de los Jueces de Distrito, con arreglo a las disposiciones"
+   }
+  ],
+  "detalle": "Falta en lo transcrito «de Circuito y de los Jueces de Distrito, con arreglo»."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "cfa4c7708b22607f",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "en el mismo lugar en que reside",
+    "impreso": "en el mismo lugar que reside"
+   }
+  ],
+  "detalle": "Sobra «en» antes de «que reside»."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "d83e619bd974c151",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "decir la verdad",
+    "impreso": "decir verdad"
+   },
+   {
+    "transcrito": "copias de las demandas",
+    "impreso": "copias de la demanda"
+   }
+  ],
+  "detalle": "Sobra «la» antes de verdad y el plural de demanda."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "dc650d1dfdc01dff",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "ddb91fa87e4f510f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "e1167927b05dfdcb",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "lo que se adicionará",
+    "impreso": "la que se adicionará"
+   }
+  ],
+  "detalle": "«lo» en vez de «la»."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "e7b500cd5ea3ebff",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "e90ba79c1eeeb5c0",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Si faltare un Ministro",
+    "impreso": "Si faltare un Magistrado"
+   },
+   {
+    "transcrito": "aprobación del Senado",
+    "impreso": "aprobación de la Cámara de Diputados"
+   },
+   {
+    "transcrito": "Si el Senado no estuviere en funciones",
+    "impreso": "Si la Cámara no estuviere en sesiones"
+   },
+   {
+    "transcrito": "su aprobación, mientras",
+    "impreso": "su aprobación provisional, mientras"
+   },
+   {
+    "transcrito": "aquél",
+    "impreso": "aquélla"
+   },
+   {
+    "transcrito": "(ausente)",
+    "impreso": "el Presidente de la República ... incapacidad, y «Ministro/Senado» no existen en lo impreso"
+   }
+  ],
+  "detalle": "Lo transcrito es otro texto (Ministro/Senado); lo impreso habla de Magistrado/Cámara de Diputados."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "eb66d2507f15b71f",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "reelija o que",
+    "impreso": "reelija ó que"
+   },
+   {
+    "transcrito": "o previo",
+    "impreso": "ó previo"
+   },
+   {
+    "transcrito": "les",
+    "impreso": "lés"
+   }
+  ],
+  "detalle": "El impreso acentúa «ó» minúscula (dos veces) y parece «lés»."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "ed5e4b1fa1ef40ca",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "sentencia definitivas",
+    "impreso": "sentencias definitivas"
+   },
+   {
+    "transcrito": "se hubiera reclamado",
+    "impreso": "se hubiere reclamado"
+   },
+   {
+    "transcrito": "por vía del agravio",
+    "impreso": "por vía de agravio"
+   }
+  ],
+  "detalle": "Tres palabras distintas respecto de lo impreso."
+ },
+ {
+  "decreto": "CPEUM_ref_049_19feb51_ima.pdf",
+  "sha256": "54d4b4f303b6871489aab0add7c8824149f0bf7cd241db8f529ca660df304c9a",
+  "parrafo": "f62ee1bc7d6711fe",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "actualmente en ejercicio",
+    "impreso": "actualmente en el ejercicio"
+   },
+   {
+    "transcrito": "cesarán en su cargo",
+    "impreso": "cesarán en su encargo"
+   },
+   {
+    "transcrito": "el mismo día que tomen",
+    "impreso": "el mismo día en que tomen"
+   }
+  ],
+  "detalle": "Tres diferencias de palabras."
+ },
+ {
+  "decreto": "CPEUM_ref_050_28mar51_ima.pdf",
+  "sha256": "fa25d0dddd05ac69305d4a62770b2ca8a90711486ea92e169f2d2c9d7cbd0e4c",
+  "parrafo": "aaa926107be242df",
+  "veredicto": "no_visible",
+  "detalle": "El número del artículo (131) y el final de «de la Constitución»/«entrará en vigor» quedan cortados por el borde del recorte; no se ve el número."
+ },
+ {
+  "decreto": "CPEUM_ref_051_11jun51_ima.pdf",
+  "sha256": "ba331b0dc6ef245ca26cb07170679588921c762fa6b0a6a08873f6ac0d02f235",
+  "parrafo": "87bda4535beeecec",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_053_17oct53_ima.pdf",
+  "sha256": "a0fc52d3cf5fea70189dd46dbb9dba2fb831c80c40c6c7ae3e210562261c76a5",
+  "parrafo": "975e63116e43d513",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_054_20ene60_ima.pdf",
+  "sha256": "bd69c553a5b7d449b5588ae2d4d3eb220fe988ed63442473fac3f596b85e7ce4",
+  "parrafo": "fe6777a523390559",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "148e69fe1a29ad6a",
+  "veredicto": "no_visible",
+  "detalle": "El párrafo «Las mujeres durante los tres meses anteriores al parto...» no aparece; los recortes muestran las fracciones IV, V (A trabajo igual...) y VI."
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "153ff62ad8a22e2d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "1d58c60f71ba07ce",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "2e134b7d913c1041",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "598132a7215d783c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "a2889ca0b6fa76b4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "cb42d88c732c0bc7",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "da5b14be555fb9d8",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "dc60f14c91079f2e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_055_05dic60_ima.pdf",
+  "sha256": "738716b9b243c48da5be39532a733d97008b8a822ca72c917d4b1f3411516b75",
+  "parrafo": "ffe480472cbb2a02",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "por día, media hora",
+    "impreso": "por día, de media hora"
+   }
+  ],
+  "detalle": "Falta «de» al final del renglón (visible en el borde derecho)."
+ },
+ {
+  "decreto": "CPEUM_ref_056_20dic60_ima.pdf",
+  "sha256": "3a4b34ffe04e7aef13ba959a14a96cc16d95b016d9dd7c0ee6f9cdcf48babb91",
+  "parrafo": "5a9a9861725546c6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_056_20dic60_ima.pdf",
+  "sha256": "3a4b34ffe04e7aef13ba959a14a96cc16d95b016d9dd7c0ee6f9cdcf48babb91",
+  "parrafo": "65b5540d5aa333ca",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_057_29dic60_ima.pdf",
+  "sha256": "e32f77ce3354c8b68dfc85a59c10951b7fa995f5a2782de704c14a1e611e4857",
+  "parrafo": "1ad8b63e9d620b1b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_059_02nov62_ima.pdf",
+  "sha256": "e4e10edb35dfe6fa2bae2463c04d3b695a7bbf6cdc449294bfe1e03e74708ac6",
+  "parrafo": "1f89c19362dd0b5a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_059_02nov62_ima.pdf",
+  "sha256": "e4e10edb35dfe6fa2bae2463c04d3b695a7bbf6cdc449294bfe1e03e74708ac6",
+  "parrafo": "ff72624ca9cf55cf",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_060_21nov62_ima.pdf",
+  "sha256": "578a1a6cbd19039c63c43c494b358bcf019e48186def635aa95b8271d0ae08b6",
+  "parrafo": "16169394a73cac62",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_060_21nov62_ima.pdf",
+  "sha256": "578a1a6cbd19039c63c43c494b358bcf019e48186def635aa95b8271d0ae08b6",
+  "parrafo": "2ee23269adcf55a4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_060_21nov62_ima.pdf",
+  "sha256": "578a1a6cbd19039c63c43c494b358bcf019e48186def635aa95b8271d0ae08b6",
+  "parrafo": "457cc175d8125ddc",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_060_21nov62_ima.pdf",
+  "sha256": "578a1a6cbd19039c63c43c494b358bcf019e48186def635aa95b8271d0ae08b6",
+  "parrafo": "8fd350efe165da1f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_060_21nov62_ima.pdf",
+  "sha256": "578a1a6cbd19039c63c43c494b358bcf019e48186def635aa95b8271d0ae08b6",
+  "parrafo": "fa1e8724025bb3b1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_061_22jun63_ima.pdf",
+  "sha256": "9d379665b593f1ebe8ae9e08a76631fd7260c297a842346ecb15d79f31b2d88f",
+  "parrafo": "04162cf8451e2c16",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_061_22jun63_ima.pdf",
+  "sha256": "9d379665b593f1ebe8ae9e08a76631fd7260c297a842346ecb15d79f31b2d88f",
+  "parrafo": "2457633b5812157d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_061_22jun63_ima.pdf",
+  "sha256": "9d379665b593f1ebe8ae9e08a76631fd7260c297a842346ecb15d79f31b2d88f",
+  "parrafo": "3adf100334bd3705",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_061_22jun63_ima.pdf",
+  "sha256": "9d379665b593f1ebe8ae9e08a76631fd7260c297a842346ecb15d79f31b2d88f",
+  "parrafo": "638c69ca7a29cff5",
+  "veredicto": "no_visible",
+  "detalle": "El párrafo «Las presentes adiciones y reformas entrarán en vigor cinco días...» no aparece en el recorte; solo hay un texto sobre oposiciones y publicación."
+ },
+ {
+  "decreto": "CPEUM_ref_061_22jun63_ima.pdf",
+  "sha256": "9d379665b593f1ebe8ae9e08a76631fd7260c297a842346ecb15d79f31b2d88f",
+  "parrafo": "8d270f11ecd80b0f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_061_22jun63_ima.pdf",
+  "sha256": "9d379665b593f1ebe8ae9e08a76631fd7260c297a842346ecb15d79f31b2d88f",
+  "parrafo": "a5346bab17b4204e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_061_22jun63_ima.pdf",
+  "sha256": "9d379665b593f1ebe8ae9e08a76631fd7260c297a842346ecb15d79f31b2d88f",
+  "parrafo": "fa2b2e09ce3e0662",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_062_23feb65_ima.pdf",
+  "sha256": "3f58b0e258d8fe4fe22002d7954d0c9f210d2657479899fd81a335f80727af35",
+  "parrafo": "9278d677004960bb",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_063_13ene66_ima.pdf",
+  "sha256": "296fc5ee89adcf62c176474e28db60b041f6d23ccd468246e5bbfb84abb9073e",
+  "parrafo": "4bf357257a0ceba4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_063_13ene66_ima.pdf",
+  "sha256": "296fc5ee89adcf62c176474e28db60b041f6d23ccd468246e5bbfb84abb9073e",
+  "parrafo": "b2bfe3a910e0364f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_064_21oct66_ima.pdf",
+  "sha256": "f0ecdfee962b2ad3a123622c3a6d59c0eae27a0473e088e88e59865cb9679a95",
+  "parrafo": "495cf55873245652",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_064_21oct66_ima.pdf",
+  "sha256": "f0ecdfee962b2ad3a123622c3a6d59c0eae27a0473e088e88e59865cb9679a95",
+  "parrafo": "910817daffb0ee85",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_065_21oct66_ima.pdf",
+  "sha256": "933bdd0bfc53b203834896a7ec2680a28724a3dc73570c883dd28a2a6fe738fb",
+  "parrafo": "495cf55873245652",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_065_21oct66_ima.pdf",
+  "sha256": "933bdd0bfc53b203834896a7ec2680a28724a3dc73570c883dd28a2a6fe738fb",
+  "parrafo": "6ecadca7b00cd311",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_065_21oct66_ima.pdf",
+  "sha256": "933bdd0bfc53b203834896a7ec2680a28724a3dc73570c883dd28a2a6fe738fb",
+  "parrafo": "bc053a1813be4b3a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_065_21oct66_ima.pdf",
+  "sha256": "933bdd0bfc53b203834896a7ec2680a28724a3dc73570c883dd28a2a6fe738fb",
+  "parrafo": "f82fc044f9b66710",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_066_24oct67_ima.pdf",
+  "sha256": "56461365eb9367d8330228a730657144a06ab9f2b707d33959aff4e8d8820168",
+  "parrafo": "287b62ef2d2897b4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "027394220b64061d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "0469fd78816aebf6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "0bf38ac6145961c9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "0d5f72196d1f0bc1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "147380ebfe7871e9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "1a6447ee45f942ce",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "1e8612f1bb6a91f4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "20d42204aa5026d9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "212a9f6d4ced36c4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "2621cfb43f612a9c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "2ef730edc98a6527",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "38a3132a410e24f4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "3d7d199e4855a316",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "4055f14f3d797102",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "50de1241f63319c8",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "50eb3ffaafc871b9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "56e616eac18acc29",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "58060262318c548f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "61ba6e0f53b540e1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "697aee0f1a97f4a9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "6d76c40936e15eaf",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "71c6b0298ea4675d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "749244b287cbd29e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "75cfcf50cc4d6540",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "7df33fefc70b3c9c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "7f193ab58089e0b2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "830546c9eaac1e5b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "903b51eef3b7ca0d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "932adbf30923b0aa",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "b0c8a2b1d775c584",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "o en un Estado y la Federación",
+    "impreso": "o un Estado y la Federación"
+   },
+   {
+    "transcrito": "de los que surgieren",
+    "impreso": "de las que surgieren"
+   }
+  ],
+  "detalle": "Sobra 'en' y 'los que' en lugar de 'las que'."
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "b197a32cad07b551",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "b71b0b4efa9c69d7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "b73c3c11abfa0a86",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "bd98b14dfb0dc521",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "bf6b4b1e683a37f1",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "contencioso-administrativo",
+    "impreso": "contecioso-administrativo"
+   }
+  ],
+  "detalle": "El impreso dice 'contecioso-administrativo' en el primer renglon del parrafo (errata del original)."
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "bfeeda3079e796fc",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "cdd1f1606f7d4d6e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "d4485e218ef2f3d6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "d7d29793a8c6b22d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "d97693977913090a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "e25428977c19175b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "e2bf70a2196e80ab",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "e7c561ce2921c49e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "f4bde96972d37f4b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "f6a1e9d0c4ee6174",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes muestran el articulo 98 (licencias temporales de ministros), no el parrafo 'Las licencias de los ministros...' del articulo 100; el parrafo no aparece."
+ },
+ {
+  "decreto": "CPEUM_ref_067_25oct67_ima.pdf",
+  "sha256": "743e91b80182bb5c72b3820a3d45cf9a92bc9857409bdd880d0d593acfe17584",
+  "parrafo": "fec5361edcc138f5",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_068_22dic69_ima.pdf",
+  "sha256": "55a6e81269c59ada6a67c64ebf5c858f9d47b6aaa08db00d0b5de658e5dc21aa",
+  "parrafo": "b4a44020e67a8c5f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_070_06jul71_ima.pdf",
+  "sha256": "b75b0a98d59ee6ad9789ba363ff59e6f0c22ed878579017cf4adcbf5bfcc0ae1",
+  "parrafo": "3bacd4027b3e71fb",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "elección del Presidente",
+    "impreso": "elección de Presidente"
+   }
+  ],
+  "detalle": "Impreso 'de Presidente de la República', sin artículo."
+ },
+ {
+  "decreto": "CPEUM_ref_070_06jul71_ima.pdf",
+  "sha256": "b75b0a98d59ee6ad9789ba363ff59e6f0c22ed878579017cf4adcbf5bfcc0ae1",
+  "parrafo": "6a30d65a68a0fa48",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_070_06jul71_ima.pdf",
+  "sha256": "b75b0a98d59ee6ad9789ba363ff59e6f0c22ed878579017cf4adcbf5bfcc0ae1",
+  "parrafo": "a8006bddc1c6fd93",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_071_06jul71_ima.pdf",
+  "sha256": "b6b887b819687df82b0c866cbf199da42dd9a4dda8ded92c4e993df07b9b5a7d",
+  "parrafo": "1dcd11e62190ce54",
+  "veredicto": "no_visible",
+  "detalle": "Solo se ve 'co días' de 'cinco'; el centro de las líneas y 'en vigor' quedan fuera de los recortes."
+ },
+ {
+  "decreto": "CPEUM_ref_072_22oct71_ima.pdf",
+  "sha256": "17e1670dafc09a9a43bca5b8aa39dd58b21507ef2fb80a639b54495d0919f51c",
+  "parrafo": "a6113a9575034b83",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
+  "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
+  "parrafo": "32a3b738b5eff9a9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
+  "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
+  "parrafo": "65de3ae674ab1fbc",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
+  "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
+  "parrafo": "9278d677004960bb",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes muestran el índice y encabezado del DOF, no el párrafo transitorio."
+ },
+ {
+  "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
+  "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
+  "parrafo": "b28ced75aa046c83",
+  "veredicto": "no_visible",
+  "detalle": "El texto del artículo 54 está muy desvanecido; varias palabras ilegibles."
+ },
+ {
+  "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
+  "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
+  "parrafo": "b582db0475c6c162",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_073_14feb72_ima.pdf",
+  "sha256": "fd024955d0fee2d19a7171c378c4ed649e7bc15a2c8d26f11af89f6c579f6394",
+  "parrafo": "fac5db00ffa59a25",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_074_14feb72_ima.pdf",
+  "sha256": "b01b321a18ccda14cdba379f9c6c19df9f43c04c42fe1cf2d110bb975607a743",
+  "parrafo": "1c4c290c57e7afea",
+  "veredicto": "no_visible",
+  "detalle": "El transitorio está muy desvanecido; 'quince' y otras palabras no se leen con claridad."
+ },
+ {
+  "decreto": "CPEUM_ref_075_10nov72_ima.pdf",
+  "sha256": "d4057f9171617d12f71152e31728b0915cb292799f3049326aea7b8e0431582e",
+  "parrafo": "2e34bbd0c4881724",
+  "veredicto": "no_visible",
+  "detalle": "El borde derecho está cortado: faltan 'ará', 'en el' y parte de 'Diario Oficial'."
+ },
+ {
+  "decreto": "CPEUM_ref_075_10nov72_ima.pdf",
+  "sha256": "d4057f9171617d12f71152e31728b0915cb292799f3049326aea7b8e0431582e",
+  "parrafo": "9a3204a35334a0b3",
+  "veredicto": "no_visible",
+  "detalle": "El borde derecho está cortado: faltan 'el' tras 'en', parte de 'prestaciones', 'fracción', 'a través' y 'social'."
+ },
+ {
+  "decreto": "CPEUM_ref_076_31ene74_ima.pdf",
+  "sha256": "6cccfd85bb579dd90f5cd847fcbb78db7eaa608ce30794cb3d6185e7cf4490d4",
+  "parrafo": "287b62ef2d2897b4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_076_31ene74_ima.pdf",
+  "sha256": "6cccfd85bb579dd90f5cd847fcbb78db7eaa608ce30794cb3d6185e7cf4490d4",
+  "parrafo": "c59ad6ee4cf82ef1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_077_20mar74_ima.pdf",
+  "sha256": "ff5877f07f16b7f5b62585f28d835af28c03c414985f26b6b8460e931654d236",
+  "parrafo": "3fd04b1fb0c296f7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_077_20mar74_ima.pdf",
+  "sha256": "ff5877f07f16b7f5b62585f28d835af28c03c414985f26b6b8460e931654d236",
+  "parrafo": "89110394a2eee332",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "0236fc7d3403bb08",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "08c2d152a2a50a18",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "0df966bed498daa1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "17feb7707ca18003",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "19d254416ab2e670",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "28e3ea46f7851958",
+  "veredicto": "no_visible",
+  "detalle": "El recorte muestra el artículo séptimo; el párrafo de los comités distritales queda cortado abajo."
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "2d6b2d611aa24c0c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "2f0f7c36cc852da7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "31b6751564cd6cc6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "3bb9686b13a4e2b0",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "3d209cf198293b79",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "3dec833932210d27",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "498054cdaee2e317",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "5b627f66c7a914c7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "6759f541ff536e61",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "80191942c7056fbd",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "80cc2c76b9a103c7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "8143d54822d03ddf",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Gobiernos Provisionales",
+    "impreso": "Gobernadores Provisionales"
+   }
+  ],
+  "detalle": "Impreso 'Gobernadores Provisionales'."
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "83d4d0aa69194052",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "8c2d2ac94d335563",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "8cfb97971d1ccba7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "8f746a405667f1e6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "94efb4798e2eda31",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "99ee5e4a5a02b6cc",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "a32706700bbac7b1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "a3daf74f1ac865fe",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "constitucionalmente electos",
+    "impreso": "constitucionales electos"
+   }
+  ],
+  "detalle": "Impreso 'constitucionales electos'."
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "a9e4bd3a4cbd6e9d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "aa3e565fc745d9da",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "substituídos",
+    "impreso": "substituidos"
+   }
+  ],
+  "detalle": "Impreso sin acento en 'substituidos'."
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "b0ad581a0fc446c7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "b2bbf38953bbcf79",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "magistrados del Distrito Federal",
+    "impreso": "magistrados de Distrito Federal"
+   }
+  ],
+  "detalle": "Impreso 'de Distrito Federal'."
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "b3319b3e2e552d21",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "b93fc29fe36fc58b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "bb73c4b2ae17927c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "c5723084bf749f31",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "cdaea0b1539104ff",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "e08ce275a4ee2a11",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "e686e22b37aad846",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "e6e421198493c209",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "ec6d64d8275c8aaa",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "efadfff9478f5885",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "f4982723f7fa9a70",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_078_08oct74_ima.pdf",
+  "sha256": "486f2b539cde17567a85f108244e55f49bdc1e460c1870fb413348d99aa9d8e6",
+  "parrafo": "f7f067925647476a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_079_31dic74_ima.pdf",
+  "sha256": "30aaf9f023dbba306ba71091787e219777b36e0eacda8e11f3bf48ddd4d7336f",
+  "parrafo": "1cb122eb2d533f6e",
+  "veredicto": "no_visible",
+  "detalle": "Escaneo degradado: las lineas finales ('retribuidos en los terminos de la ley y con las excepciones que esta senale'), 'concejiles' y 'Las funciones' son ilegibles en parte."
+ },
+ {
+  "decreto": "CPEUM_ref_079_31dic74_ima.pdf",
+  "sha256": "30aaf9f023dbba306ba71091787e219777b36e0eacda8e11f3bf48ddd4d7336f",
+  "parrafo": "287b62ef2d2897b4",
+  "veredicto": "no_visible",
+  "detalle": "En la imagen 'entrara' se ve sin tilde y 'publicacion' dudoso; no se puede afirmar el acento de 'entrará'/'publicación'."
+ },
+ {
+  "decreto": "CPEUM_ref_079_31dic74_ima.pdf",
+  "sha256": "30aaf9f023dbba306ba71091787e219777b36e0eacda8e11f3bf48ddd4d7336f",
+  "parrafo": "b36f25c80b1c03e2",
+  "veredicto": "no_visible",
+  "detalle": "Escaneo muy degradado: varias palabras de las primeras lineas (ningun contrato, pacto, menoscabo, perdida, irrevocable, causa) no se distinguen; acentos ilegibles."
+ },
+ {
+  "decreto": "CPEUM_ref_080_06feb75_ima.pdf",
+  "sha256": "5cb56c6b5b9c162951d1df72ee16e003e935b8c53d9dc363387a49cdeb3c5972",
+  "parrafo": "45b2e0ce04fd6385",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "El presente Decreto",
+    "impreso": "Esta reforma"
+   },
+   {
+    "transcrito": "el día de su publicación",
+    "impreso": "al día siguiente de su publicación"
+   }
+  ],
+  "detalle": "El párrafo impreso es el artículo primero transitorio con texto distinto."
+ },
+ {
+  "decreto": "CPEUM_ref_080_06feb75_ima.pdf",
+  "sha256": "5cb56c6b5b9c162951d1df72ee16e003e935b8c53d9dc363387a49cdeb3c5972",
+  "parrafo": "f021aeb1857c41ad",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_081_06feb75_ima.pdf",
+  "sha256": "91256a7131445c343c720702efcba53ad0b8f59e8a37c83be361b232beb066ce",
+  "parrafo": "3ac0461ea120991b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_081_06feb75_ima.pdf",
+  "sha256": "91256a7131445c343c720702efcba53ad0b8f59e8a37c83be361b232beb066ce",
+  "parrafo": "70681e4ccf53aa24",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "términos que fija",
+    "impreso": "término que fija"
+   }
+  ],
+  "detalle": "Impreso 'en la forma y término que fija la ley respectiva'."
+ },
+ {
+  "decreto": "CPEUM_ref_081_06feb75_ima.pdf",
+  "sha256": "91256a7131445c343c720702efcba53ad0b8f59e8a37c83be361b232beb066ce",
+  "parrafo": "a4c0f5a6c718b238",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_081_06feb75_ima.pdf",
+  "sha256": "91256a7131445c343c720702efcba53ad0b8f59e8a37c83be361b232beb066ce",
+  "parrafo": "dfaf20777e0cc1a1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_082_17feb75_ima.pdf",
+  "sha256": "209da386e37f162da5cacdbae40da1e32f419329c58e0bde4614bdc71db07a14",
+  "parrafo": "0d55257e1e7df3a8",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_082_17feb75_ima.pdf",
+  "sha256": "209da386e37f162da5cacdbae40da1e32f419329c58e0bde4614bdc71db07a14",
+  "parrafo": "abfc3cec3296aac3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_082_17feb75_ima.pdf",
+  "sha256": "209da386e37f162da5cacdbae40da1e32f419329c58e0bde4614bdc71db07a14",
+  "parrafo": "c6257a49db00d6fe",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_084_06feb76_ima.pdf",
+  "sha256": "89f51375cf19b64859074c01a8d3d3765bc864f8ca6dc264c111906c9ddf3de9",
+  "parrafo": "32f0b1524b14556e",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes muestran el artículo tercero y el 115 fracciones IV y V; no aparece el párrafo sobre expedir en el plazo de un año las leyes reglamentarias."
+ },
+ {
+  "decreto": "CPEUM_ref_084_06feb76_ima.pdf",
+  "sha256": "89f51375cf19b64859074c01a8d3d3765bc864f8ca6dc264c111906c9ddf3de9",
+  "parrafo": "6bae0e62c171e52f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_084_06feb76_ima.pdf",
+  "sha256": "89f51375cf19b64859074c01a8d3d3765bc864f8ca6dc264c111906c9ddf3de9",
+  "parrafo": "9ddff06677fef26e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_084_06feb76_ima.pdf",
+  "sha256": "89f51375cf19b64859074c01a8d3d3765bc864f8ca6dc264c111906c9ddf3de9",
+  "parrafo": "c51752a115198c70",
+  "veredicto": "no_visible",
+  "detalle": "Texto coincide, pero en 'país' (brado del país) no se distingue la tilde en la imagen: se ve 'pais'."
+ },
+ {
+  "decreto": "CPEUM_ref_084_06feb76_ima.pdf",
+  "sha256": "89f51375cf19b64859074c01a8d3d3765bc864f8ca6dc264c111906c9ddf3de9",
+  "parrafo": "e6e50c81e948f22c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_085_04feb77_ima.pdf",
+  "sha256": "aca71239c1582207aa7ceb6d94b1e32dd4ca89aa8b126f4f49793033e6fce6b3",
+  "parrafo": "287b62ef2d2897b4",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes muestran el encabezado del decreto y el artículo único; el párrafo transitorio sobre la entrada en vigor no aparece."
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "08bb4725e8a95db0",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "196e09153e0bbf94",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "19ffdb966da4b3cd",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "34537c158fc42dbb",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "3cde3f7827c7c03f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "493d79d8aa4bd4da",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "4a1dfb0c36f76e00",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "522fe884c5457ab1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "7512704b9be11d3e",
+  "veredicto": "no_visible",
+  "detalle": "Solo se ve el final del párrafo ('tiva, con un mínimo de elementos ... sufragio popular'); el inicio no aparece en los recortes."
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "868fba391a222a12",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "901d3df980cfb022",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "9149eedc5028cd31",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "91582751efb5d5dc",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "969d4b7934c2f068",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "992ea9781b39cae5",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "9d0d003a209a2bcb",
+  "veredicto": "no_visible",
+  "detalle": "La palabra 'primero' aparece cortada/borrosa ('prime-'); las letras finales no se distinguen."
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "9e08f26c33db7377",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "a96878d2388fd917",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "c5d64d73c9413ec7",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "obtuviesen",
+    "impreso": "obtuvieren"
+   }
+  ],
+  "detalle": "Impreso 'senadores que obtuvie-ren declaratoria'."
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "d283ea08cda834bd",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "d46f8ca6fb953296",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "daae77e1d5ed6a51",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "df81b094a7baf068",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "e9ba23782596bf78",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "f9ef6abcb71e81a9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "fcc3e9a71e04e81e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "fcd67266bce624dd",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_086_06dic77_ima.pdf",
+  "sha256": "46bc151a61177597fd9567ce341ea3d9c36b4abc6b7464c4d7e9fafe26a1cad4",
+  "parrafo": "ffa853a145778dee",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_087_09ene78_ima.pdf",
+  "sha256": "824849f24533816ebdb6aed96a20ee26f05fe8387e1aaead213bf6eaff49a4f6",
+  "parrafo": "6f94961b8777a08a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_088_09ene78_ima.pdf",
+  "sha256": "8ec62c7f6d7d2ce4b5e794257b0d8ddb6256642942b98dabb454afb5b9caf0ff",
+  "parrafo": "5920619c877c64e2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_088_09ene78_ima.pdf",
+  "sha256": "8ec62c7f6d7d2ce4b5e794257b0d8ddb6256642942b98dabb454afb5b9caf0ff",
+  "parrafo": "6506a256cdfcecfb",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "triplay y aglutinados",
+    "impreso": "triplay o aglutinados"
+   }
+  ],
+  "detalle": "Impreso 'o' en lugar de 'y'."
+ },
+ {
+  "decreto": "CPEUM_ref_088_09ene78_ima.pdf",
+  "sha256": "8ec62c7f6d7d2ce4b5e794257b0d8ddb6256642942b98dabb454afb5b9caf0ff",
+  "parrafo": "ec8ec444adec7277",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_089_19dic78_ima.pdf",
+  "sha256": "09e3e237e314f09858facfc1d8349d2a89d6bfc13a71db7b6b5a9aaff6679a38",
+  "parrafo": "6f94961b8777a08a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_090_06ago79_ima.pdf",
+  "sha256": "9144e2cecf7ae385aa302ce1eff6f8a406ab40cc0d23fc57d3d56f6256944d65",
+  "parrafo": "5560c2e751c1230b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_090_06ago79_ima.pdf",
+  "sha256": "9144e2cecf7ae385aa302ce1eff6f8a406ab40cc0d23fc57d3d56f6256944d65",
+  "parrafo": "7fb3d63304c017e8",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_090_06ago79_ima.pdf",
+  "sha256": "9144e2cecf7ae385aa302ce1eff6f8a406ab40cc0d23fc57d3d56f6256944d65",
+  "parrafo": "90a4f7339f5fe78a",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_090_06ago79_ima.pdf",
+  "sha256": "9144e2cecf7ae385aa302ce1eff6f8a406ab40cc0d23fc57d3d56f6256944d65",
+  "parrafo": "9e400106d41376d8",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_090_06ago79_ima.pdf",
+  "sha256": "9144e2cecf7ae385aa302ce1eff6f8a406ab40cc0d23fc57d3d56f6256944d65",
+  "parrafo": "9f9c94eb760a6bc3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_090_06ago79_ima.pdf",
+  "sha256": "9144e2cecf7ae385aa302ce1eff6f8a406ab40cc0d23fc57d3d56f6256944d65",
+  "parrafo": "f333fadf1250b2b5",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "y la Ley Reglamentaria",
+    "impreso": "o la Ley Reglamentaria"
+   },
+   {
+    "transcrito": "establezca",
+    "impreso": "establezcan"
+   }
+  ],
+  "detalle": "Impreso: «...Poder Judicial de la Federación o la Ley Reglamentaria»; «establez-can». Además el inicio de renglón (¿«el» antes de «Tribunal»?) queda tapado por una mancha."
+ },
+ {
+  "decreto": "CPEUM_ref_091_18mar80_ima.pdf",
+  "sha256": "74750f61a4e83e1f099a54687df9f4c1019d52b18d0546f91962080dbaf424dd",
+  "parrafo": "22658a708c7bdb29",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_091_18mar80_ima.pdf",
+  "sha256": "74750f61a4e83e1f099a54687df9f4c1019d52b18d0546f91962080dbaf424dd",
+  "parrafo": "287b62ef2d2897b4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_092_09jun80_ima.pdf",
+  "sha256": "f3f590ab37637db0fd7630f4e386e6bc626cabfd996774505093794e6d818ab7",
+  "parrafo": "287b62ef2d2897b4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_092_09jun80_ima.pdf",
+  "sha256": "f3f590ab37637db0fd7630f4e386e6bc626cabfd996774505093794e6d818ab7",
+  "parrafo": "bba606af3d361911",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_092_09jun80_ima.pdf",
+  "sha256": "f3f590ab37637db0fd7630f4e386e6bc626cabfd996774505093794e6d818ab7",
+  "parrafo": "fd0123b218168646",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_093_29dic80_ima.pdf",
+  "sha256": "a8897bd10a9f5464828fbc2b7562f2330964b38f27e319d0b302e8922592979a",
+  "parrafo": "4ceaae585328f5bc",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_094_21abr81_ima.pdf",
+  "sha256": "e9ef66aee7f9c8440d15c1b338eba7a5db66e8a18ed5bd2ef2a9879f356efab9",
+  "parrafo": "8f9e58a5c17c2cc5",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes solo muestran el borde izquierdo de unos renglones («UNIC», «al día s», «cial» de»); no se ve el párrafo completo."
+ },
+ {
+  "decreto": "CPEUM_ref_095_21abr81_ima.pdf",
+  "sha256": "d62aa7d8aa6ddc7be6de267421c2ec21849329a9f70f4f45c2098fb0c46d6865",
+  "parrafo": "ddab310861e6e6b2",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "promulgación, y entrará",
+    "impreso": "promulgación y publicación, y entrará"
+   }
+  ],
+  "detalle": "Falta «y publicación» en lo transcrito."
+ },
+ {
+  "decreto": "CPEUM_ref_096_22abr81_ima.pdf",
+  "sha256": "8aa88bf3425ba74181a4877bfb4b00d15cf5704943a020f652d821ff13b70759",
+  "parrafo": "3edb6b6ee0263f5a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_096_22abr81_ima.pdf",
+  "sha256": "8aa88bf3425ba74181a4877bfb4b00d15cf5704943a020f652d821ff13b70759",
+  "parrafo": "a4c0f5a6c718b238",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_097_17nov82_ima.pdf",
+  "sha256": "7ecb9a57704f8e589b09a44304884b0b0a15f4a3a92c0d39d30bc34b0e1f6db3",
+  "parrafo": "68bb138a28a1c151",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_097_17nov82_ima.pdf",
+  "sha256": "7ecb9a57704f8e589b09a44304884b0b0a15f4a3a92c0d39d30bc34b0e1f6db3",
+  "parrafo": "6e5afb34e9a23645",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_097_17nov82_ima.pdf",
+  "sha256": "7ecb9a57704f8e589b09a44304884b0b0a15f4a3a92c0d39d30bc34b0e1f6db3",
+  "parrafo": "abdb25da6d09e775",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_097_17nov82_ima.pdf",
+  "sha256": "7ecb9a57704f8e589b09a44304884b0b0a15f4a3a92c0d39d30bc34b0e1f6db3",
+  "parrafo": "e5ad17ae9a7146c9",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_099_28dic82_ima.pdf",
+  "sha256": "c38bc534545a08626319fa5d773ddd56795639511c769bcf9b5ac5547b786a35",
+  "parrafo": "110b876470cb91ac",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_099_28dic82_ima.pdf",
+  "sha256": "c38bc534545a08626319fa5d773ddd56795639511c769bcf9b5ac5547b786a35",
+  "parrafo": "16d5dbf278939582",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_099_28dic82_ima.pdf",
+  "sha256": "c38bc534545a08626319fa5d773ddd56795639511c769bcf9b5ac5547b786a35",
+  "parrafo": "20be00c91d295272",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_099_28dic82_ima.pdf",
+  "sha256": "c38bc534545a08626319fa5d773ddd56795639511c769bcf9b5ac5547b786a35",
+  "parrafo": "24d6fa6b3ea9d97c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_099_28dic82_ima.pdf",
+  "sha256": "c38bc534545a08626319fa5d773ddd56795639511c769bcf9b5ac5547b786a35",
+  "parrafo": "3b509aaab7ca3e6e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_099_28dic82_ima.pdf",
+  "sha256": "c38bc534545a08626319fa5d773ddd56795639511c769bcf9b5ac5547b786a35",
+  "parrafo": "be49d107205881ff",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_099_28dic82_ima.pdf",
+  "sha256": "c38bc534545a08626319fa5d773ddd56795639511c769bcf9b5ac5547b786a35",
+  "parrafo": "ee3a80b519deaa9b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_101_03feb83_ima.pdf",
+  "sha256": "c67db498c6eb7d881ec551d45e7ba66b94d84906cd6d4598d6802be81c2267f5",
+  "parrafo": "a165aa433de68030",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_102_03feb83_ima.pdf",
+  "sha256": "46eb7eb95947b88c12a28c4903791f689cf1de166e7c767b50ce521d73b5e068",
+  "parrafo": "5e70ab31cce7f9ec",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_102_03feb83_ima.pdf",
+  "sha256": "46eb7eb95947b88c12a28c4903791f689cf1de166e7c767b50ce521d73b5e068",
+  "parrafo": "87c65a06c254d9d1",
+  "veredicto": "no_visible",
+  "detalle": "el juez lo leyó igual, pero infirió por contexto letras tapadas o cortadas"
+ },
+ {
+  "decreto": "CPEUM_ref_102_03feb83_ima.pdf",
+  "sha256": "46eb7eb95947b88c12a28c4903791f689cf1de166e7c767b50ce521d73b5e068",
+  "parrafo": "b54b8b007dc04450",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_102_03feb83_ima.pdf",
+  "sha256": "46eb7eb95947b88c12a28c4903791f689cf1de166e7c767b50ce521d73b5e068",
+  "parrafo": "ba8d663d61018fe1",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "banca y crédito (última frase)",
+    "impreso": "banda y crédito"
+   }
+  ],
+  "detalle": "En «El servicio público de banda y crédito no será objeto...» el impreso dice «banda» (ampliado, se lee con claridad)."
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "0efd7a750991c137",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "disposiciones reglamentarias",
+    "impreso": "diposiciones reglamentarias"
+   }
+  ],
+  "detalle": "El impreso trae «diposiciones» (falta una s)."
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "20ea4a4c4e4f432e",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Para el efecto",
+    "impreso": "Para tal efecto"
+   }
+  ],
+  "detalle": "Impreso «Para tal efecto»."
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "29a5b0ca2b937657",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "2cfe8c68f00b1009",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "periodo (x3)",
+    "impreso": "período"
+   }
+  ],
+  "detalle": "Impreso con acento «período» las tres veces."
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "5cbec417af8042ee",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "67906bd2ed6987b7",
+  "veredicto": "no_visible",
+  "detalle": "Final de renglón cortado/tapado por una mancha: tras «incisos a» no se ve «) al» y de «Municipios» solo se ve «Mur…pios». Además impreso «1o.» frente a «1º» transcrito."
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "6996d46f8f579191",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "9dfaa545660eadfd",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "periodo",
+    "impreso": "período"
+   }
+  ],
+  "detalle": "Impreso «concluir el período»."
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "a930f0e25cbc571d",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "periodo",
+    "impreso": "período"
+   }
+  ],
+  "detalle": "Impreso «del período»."
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "c29336e0af7d4cca",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "c7c43e43f04c1de8",
+  "veredicto": "no_visible",
+  "detalle": "El recorte muestra otro texto («electas para el período inmediato. Todos los funcionarios...»); la frase «Nunca podrán ser electos para el periodo inmediato.» no aparece."
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "cf6cecf412aac20b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "d8c82291148ca87f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "dca435f5bd0ea332",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_103_03feb83_ima.pdf",
+  "sha256": "2d0a8cd343f562ebd396093cd9d538d5c2a08ded071db23b79ea7cada755be61",
+  "parrafo": "f383b2acbbe263c8",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_104_07feb83_ima.pdf",
+  "sha256": "9b498d21caf2f992b5b4541aea7ec8ac6f0f0e7b999856f914c88ae6b41728a3",
+  "parrafo": "db5c06559b05d3f6",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_105_14ene85_ima.pdf",
+  "sha256": "8d28a66105dcb57c817223af67835060184b69c82a516790cc865b18f4ab3db9",
+  "parrafo": "261e6d1ea579945f",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_105_14ene85_ima.pdf",
+  "sha256": "8d28a66105dcb57c817223af67835060184b69c82a516790cc865b18f4ab3db9",
+  "parrafo": "8b06c128779c2d7c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_106_08feb85_ima.pdf",
+  "sha256": "dc1560253333919f758f3570949384011da5f16f4407736e389192ca57635d7d",
+  "parrafo": "bb3605b0cfb5c831",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_107_07abr86_ima.pdf",
+  "sha256": "706b50979048d45eb86f25fc5d3630bf499b2ebd1e547ad9a11ee1f0631e2b22",
+  "parrafo": "277f96aefda5c4ef",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_107_07abr86_ima.pdf",
+  "sha256": "706b50979048d45eb86f25fc5d3630bf499b2ebd1e547ad9a11ee1f0631e2b22",
+  "parrafo": "2b7e73eb9cbb8dc1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_107_07abr86_ima.pdf",
+  "sha256": "706b50979048d45eb86f25fc5d3630bf499b2ebd1e547ad9a11ee1f0631e2b22",
+  "parrafo": "a907e51c93d52078",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_107_07abr86_ima.pdf",
+  "sha256": "706b50979048d45eb86f25fc5d3630bf499b2ebd1e547ad9a11ee1f0631e2b22",
+  "parrafo": "e702621148260367",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_109_15dic86_ima.pdf",
+  "sha256": "1cdaba4c90c2ec8e24944697034aff6fd64c1ab0782a3e81c57d3ec631977efd",
+  "parrafo": "1f10d5dbe6ea6c0c",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_109_15dic86_ima.pdf",
+  "sha256": "1cdaba4c90c2ec8e24944697034aff6fd64c1ab0782a3e81c57d3ec631977efd",
+  "parrafo": "2f2082ba93bb84b0",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_109_15dic86_ima.pdf",
+  "sha256": "1cdaba4c90c2ec8e24944697034aff6fd64c1ab0782a3e81c57d3ec631977efd",
+  "parrafo": "7f0b78bc3935c14d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_109_15dic86_ima.pdf",
+  "sha256": "1cdaba4c90c2ec8e24944697034aff6fd64c1ab0782a3e81c57d3ec631977efd",
+  "parrafo": "985f6bf09aa624e2",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_109_15dic86_ima.pdf",
+  "sha256": "1cdaba4c90c2ec8e24944697034aff6fd64c1ab0782a3e81c57d3ec631977efd",
+  "parrafo": "b59034561588a77b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_109_15dic86_ima.pdf",
+  "sha256": "1cdaba4c90c2ec8e24944697034aff6fd64c1ab0782a3e81c57d3ec631977efd",
+  "parrafo": "d3436938900f4bf8",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_109_15dic86_ima.pdf",
+  "sha256": "1cdaba4c90c2ec8e24944697034aff6fd64c1ab0782a3e81c57d3ec631977efd",
+  "parrafo": "e40007819784124e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_109_15dic86_ima.pdf",
+  "sha256": "1cdaba4c90c2ec8e24944697034aff6fd64c1ab0782a3e81c57d3ec631977efd",
+  "parrafo": "fd2fd8e503e1825a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_110_23dic86_ima.pdf",
+  "sha256": "2d8a5ad5c6996b6677b86502219666fbf94dca8587333d9cf1458e9fef3b0012",
+  "parrafo": "8895983c62dbb07b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_111_17mar87_ima.pdf",
+  "sha256": "ef02b0e69e451edd56c74ffe4cf1e5446a9c2ae8ea154ce645e420fc2d99d977",
+  "parrafo": "6131dbce86dbf790",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_111_17mar87_ima.pdf",
+  "sha256": "ef02b0e69e451edd56c74ffe4cf1e5446a9c2ae8ea154ce645e420fc2d99d977",
+  "parrafo": "948c5a82586044f4",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_111_17mar87_ima.pdf",
+  "sha256": "ef02b0e69e451edd56c74ffe4cf1e5446a9c2ae8ea154ce645e420fc2d99d977",
+  "parrafo": "f2780960dd7dc518",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "Artículo",
+    "impreso": "Articulo"
+   },
+   {
+    "transcrito": "Política",
+    "impreso": "Politica"
+   }
+  ],
+  "detalle": "Impreso sin acento en Articulo y Politica."
+ },
+ {
+  "decreto": "CPEUM_ref_111_17mar87_ima.pdf",
+  "sha256": "ef02b0e69e451edd56c74ffe4cf1e5446a9c2ae8ea154ce645e420fc2d99d977",
+  "parrafo": "f8c38cd5d3dd472d",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_112_17mar87_ima.pdf",
+  "sha256": "476db18eae927d6474c1fe5e6d292de2835113b88fd6966ec3ceaa244d9fdd46",
+  "parrafo": "661fd7d116113683",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_113_10ago87_ima.pdf",
+  "sha256": "f6b8e4b95ba3a163bc61a9ae82acb26b4986bc11cbc5986baeac99ef69879a67",
+  "parrafo": "50bcdd7e8e3e6c64",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "literarias",
+    "impreso": "literiarias"
+   }
+  ],
+  "detalle": "Errata impresa."
+ },
+ {
+  "decreto": "CPEUM_ref_113_10ago87_ima.pdf",
+  "sha256": "f6b8e4b95ba3a163bc61a9ae82acb26b4986bc11cbc5986baeac99ef69879a67",
+  "parrafo": "63b97fb5aeed3d94",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "1a842e97a7848eab",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "24879f36a002e2e1",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "43e2141da9c05e88",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "512a9cf6048c8026",
+  "veredicto": "no_visible",
+  "detalle": "Los recortes cortan la línea tras 'intervención d'; 'e ningún' no aparece (solo tiras angostas ilegibles); se ve 'otro órgano, el Reglamento para su Gobierno Interior; y'."
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "5a37c74de01fad0e",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "645e2a2a1b292ecf",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "7d4bbbe53316d312",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "9c6ccd7659b0597a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "a3cd1111519e590b",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "d3176eb6032647b0",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "efab740f4eb83317",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "contenido",
+    "impreso": "contenio"
+   }
+  ],
+  "detalle": "Errata impresa."
+ },
+ {
+  "decreto": "CPEUM_ref_114_10ago87_ima.pdf",
+  "sha256": "b6f8d65841af2b66abdd0ec9901beeb7e299316650ed046227058c8b23443007",
+  "parrafo": "fb52cf36bcfc4347",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_115_10ago87_ima.pdf",
+  "sha256": "6fdf8249c49dbb8377442e73da62eb7d49aec0366fba26923237f873c63f02b1",
+  "parrafo": "bb3605b0cfb5c831",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "11f0f7d27a49e832",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "11f2d89d3bf4f732",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "4120394aa7f54bd3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "420bb3ccd8cf56ce",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "5cd02b919fdfc906",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "6abb970c8119d82a",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "8f5bb0030cc37244",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "cómputos",
+    "impreso": "computos"
+   }
+  ],
+  "detalle": "Impreso sin acento."
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "c24303f64c773238",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "c691db299551b091",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "d5a89c03ef33d196",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "dbca282b2803ad36",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "dc6dccd8ecaa29eb",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "e346de84da5449a3",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_118_06abr90_ima.pdf",
+  "sha256": "12cfe25ffecd66d2be496dac81056d3eeb8a0b58f46bb6ffdb008590da9dec09",
+  "parrafo": "f74cc2c09d0e5ef7",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_120_06ene92_ima.pdf",
+  "sha256": "115afadf20571ccd0524cd36adabd6854a682bf32e5fccb01a6ef068ee9af763",
+  "parrafo": "05afdbbe5a10a485",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_121_28ene92_ima.pdf",
+  "sha256": "31efe2c14a69678a1dad7702b973396f5d5d420319a57e2c7d5c136ae13732ec",
+  "parrafo": "8ec81b37dab98818",
+  "veredicto": "igual"
+ },
+ {
+  "decreto": "CPEUM_ref_121_28ene92_ima.pdf",
+  "sha256": "31efe2c14a69678a1dad7702b973396f5d5d420319a57e2c7d5c136ae13732ec",
+  "parrafo": "c3d4726fdc4b59d9",
+  "veredicto": "difiere",
+  "diferencias": [
+   {
+    "transcrito": "jurídica",
+    "impreso": "juridica"
+   }
+  ],
+  "detalle": "La i no lleva acento visible en la impresión."
+ },
+ {
+  "decreto": "CPEUM_ref_122_28ene92_ima.pdf",
+  "sha256": "34d70caaaa4d136d424e9d32c08a83a2c0236f81841924b808e515ebd442db6f",
+  "parrafo": "a73ee88d49819276",
+  "veredicto": "no_visible",
+  "detalle": "Un sello cubre las primeras letras de 'jurisdicción' (se ve 'risdicción'); el resto coincide."
+ }
+]

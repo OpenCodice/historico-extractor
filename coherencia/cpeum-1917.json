@@ -145,9 +145,14 @@
    "transitorios": [
     "000"
    ],
+   "indice": true,
    "extraido": false,
    "sin_cotejar": 2,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -161,9 +166,14 @@
     "085"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 6,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -178,9 +188,14 @@
    "transitorios": [
     "000"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 8,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 6,
+   "cotejo_optico": 0,
+   "difieren": 0,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -198,9 +213,14 @@
     "089"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 11,
+   "sin_cotejar": 6,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -214,9 +234,14 @@
     "083"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 13,
+   "sin_cotejar": 6,
+   "cotejo_optico": 0,
+   "difieren": 2,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -229,9 +254,14 @@
     "083"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 14,
+   "sin_cotejar": 7,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -257,9 +287,14 @@
    "transitorios": [
     "005"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 53,
-   "transitorios_sin_cotejar": 5,
+   "sin_cotejar": 17,
+   "cotejo_optico": 7,
+   "difieren": 3,
+   "transitorios_sin_cotejar": 2,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -275,9 +310,14 @@
    "transitorios": [
     "006"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 55,
-   "transitorios_sin_cotejar": 3,
+   "sin_cotejar": 17,
+   "cotejo_optico": 8,
+   "difieren": 3,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 2,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -292,9 +332,14 @@
    "transitorios": [
     "007"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 59,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 17,
+   "cotejo_optico": 8,
+   "difieren": 3,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -308,9 +353,35 @@
     "123"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 62,
+   "sin_cotejar": 18,
+   "cotejo_optico": 8,
+   "difieren": 3,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
+   "sin_causa": []
+  },
+  {
+   "fecha": "1931-02-07",
+   "tipo": "reforma",
+   "decretos": [
+    9
+   ],
+   "articulos": [
+    "043",
+    "045"
+   ],
+   "transitorios": [],
+   "indice": false,
+   "extraido": false,
+   "sin_cotejar": 18,
+   "cotejo_optico": 8,
+   "difieren": 3,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -324,9 +395,14 @@
     "045"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 68,
+   "sin_cotejar": 18,
+   "cotejo_optico": 9,
+   "difieren": 3,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -341,9 +417,14 @@
    "transitorios": [
     "008"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 68,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 9,
+   "difieren": 4,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -368,9 +449,14 @@
    "transitorios": [
     "012"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 80,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 15,
+   "cotejo_optico": 9,
+   "difieren": 4,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -383,9 +469,14 @@
     "123"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 81,
+   "sin_cotejar": 16,
+   "cotejo_optico": 9,
+   "difieren": 4,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -400,9 +491,14 @@
    "transitorios": [
     "014"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 117,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 12,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -415,9 +511,14 @@
     "042"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 118,
+   "sin_cotejar": 21,
+   "cotejo_optico": 12,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -433,9 +534,14 @@
     "133"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 130,
+   "sin_cotejar": 19,
+   "cotejo_optico": 12,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -448,9 +554,14 @@
     "073"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 130,
+   "sin_cotejar": 19,
+   "cotejo_optico": 12,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -465,9 +576,14 @@
    "transitorios": [
     "018"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 131,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 12,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -483,9 +599,14 @@
    "transitorios": [
     "019"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 132,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 20,
+   "cotejo_optico": 12,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 1,
    "sin_causa": []
   },
   {
@@ -500,9 +621,14 @@
    "transitorios": [
     "020"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 142,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 12,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -519,9 +645,14 @@
    "transitorios": [
     "021"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 144,
-   "transitorios_sin_cotejar": 4,
+   "sin_cotejar": 20,
+   "cotejo_optico": 11,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -536,9 +667,14 @@
    "transitorios": [
     "022"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 146,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 21,
+   "cotejo_optico": 11,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -554,9 +690,14 @@
    "transitorios": [
     "023"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 141,
-   "transitorios_sin_cotejar": 5,
+   "sin_cotejar": 21,
+   "cotejo_optico": 11,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 2,
    "sin_causa": []
   },
   {
@@ -569,9 +710,14 @@
     "073"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 141,
+   "sin_cotejar": 21,
+   "cotejo_optico": 11,
+   "difieren": 8,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -584,9 +730,14 @@
     "027"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 143,
+   "sin_cotejar": 21,
+   "cotejo_optico": 12,
+   "difieren": 8,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -599,9 +750,14 @@
     "049"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 144,
+   "sin_cotejar": 21,
+   "cotejo_optico": 13,
+   "difieren": 8,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -614,9 +770,14 @@
     "123"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 145,
+   "sin_cotejar": 21,
+   "cotejo_optico": 13,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -630,9 +791,14 @@
     "102"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 146,
+   "sin_cotejar": 20,
+   "cotejo_optico": 13,
+   "difieren": 10,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -645,9 +811,14 @@
     "027"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 146,
+   "sin_cotejar": 19,
+   "cotejo_optico": 13,
+   "difieren": 10,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -660,9 +831,14 @@
     "073"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 146,
+   "sin_cotejar": 19,
+   "cotejo_optico": 13,
+   "difieren": 10,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -675,9 +851,14 @@
     "073"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 148,
+   "sin_cotejar": 19,
+   "cotejo_optico": 13,
+   "difieren": 10,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -693,9 +874,14 @@
    "transitorios": [
     "032"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 153,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 13,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -708,9 +894,14 @@
     "005"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 154,
+   "sin_cotejar": 18,
+   "cotejo_optico": 13,
+   "difieren": 10,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -724,9 +915,14 @@
     "123"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 155,
+   "sin_cotejar": 18,
+   "cotejo_optico": 13,
+   "difieren": 10,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -741,9 +937,14 @@
    "transitorios": [
     "035"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 155,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 13,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -757,9 +958,14 @@
     "115"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 156,
+   "sin_cotejar": 18,
+   "cotejo_optico": 13,
+   "difieren": 10,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -775,9 +981,14 @@
     "089"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 158,
+   "sin_cotejar": 17,
+   "cotejo_optico": 13,
+   "difieren": 10,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -794,9 +1005,14 @@
    "transitorios": [
     "038"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 160,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 14,
+   "cotejo_optico": 13,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -809,9 +1025,14 @@
     "027"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 160,
+   "sin_cotejar": 14,
+   "cotejo_optico": 14,
+   "difieren": 8,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -826,9 +1047,14 @@
    "transitorios": [
     "040"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 161,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -841,9 +1067,14 @@
     "003"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 161,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 8,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -859,9 +1090,14 @@
    "transitorios": [
     "042"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 163,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -874,9 +1110,14 @@
     "027"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 170,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 7,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -889,9 +1130,14 @@
     "115"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 171,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 7,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -904,9 +1150,14 @@
     "073"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 171,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 7,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -919,9 +1170,14 @@
     "020"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 174,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 7,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -936,9 +1192,14 @@
    "transitorios": [
     "047"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 175,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 7,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -951,9 +1212,14 @@
     "073"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 175,
+   "sin_cotejar": 13,
+   "cotejo_optico": 14,
+   "difieren": 7,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -972,9 +1238,14 @@
    "transitorios": [
     "049"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 210,
-   "transitorios_sin_cotejar": 10,
+   "sin_cotejar": 13,
+   "cotejo_optico": 13,
+   "difieren": 19,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 4,
    "sin_causa": []
   },
   {
@@ -992,9 +1263,14 @@
    "transitorios": [
     "049"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 206,
-   "transitorios_sin_cotejar": 10,
+   "sin_cotejar": 18,
+   "cotejo_optico": 13,
+   "difieren": 18,
+   "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 4,
    "sin_causa": []
   },
   {
@@ -1010,9 +1286,14 @@
    "transitorios": [
     "050"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 205,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 12,
+   "difieren": 18,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 1,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1027,9 +1308,14 @@
    "transitorios": [
     "051"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 205,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 12,
+   "difieren": 18,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1045,9 +1331,14 @@
    "transitorios": [
     "052"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 204,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 18,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1061,9 +1352,14 @@
     "115"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 205,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 18,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1080,9 +1376,14 @@
    "transitorios": [
     "054"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 199,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 17,
+   "cotejo_optico": 10,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1097,9 +1398,14 @@
    "transitorios": [
     "055"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 206,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 19,
+   "cotejo_optico": 12,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1114,9 +1420,14 @@
    "transitorios": [
     "056"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 206,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 12,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1131,9 +1442,14 @@
    "transitorios": [
     "057"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 206,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 20,
+   "cotejo_optico": 12,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1146,9 +1462,14 @@
     "027"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 205,
+   "sin_cotejar": 19,
+   "cotejo_optico": 12,
+   "difieren": 17,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1163,9 +1484,14 @@
    "transitorios": [
     "058"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 204,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 11,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1180,9 +1506,14 @@
    "transitorios": [
     "059"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 205,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 11,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1197,9 +1528,14 @@
    "transitorios": [
     "060"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 209,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 1,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1215,9 +1551,14 @@
    "transitorios": [
     "061"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 216,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 17,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1232,9 +1573,14 @@
    "transitorios": [
     "062"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 217,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1249,9 +1595,14 @@
    "transitorios": [
     "063"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 217,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 17,
+   "cotejo_optico": 11,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1269,9 +1620,14 @@
    "transitorios": [
     "064"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 219,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 1,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1285,9 +1641,14 @@
     "073"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 218,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 17,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1305,9 +1666,14 @@
    "transitorios": [
     "065"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 221,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1322,9 +1688,14 @@
    "transitorios": [
     "066"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 222,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 18,
+   "cotejo_optico": 11,
+   "difieren": 17,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1345,9 +1716,14 @@
    "transitorios": [
     "067"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 233,
-   "transitorios_sin_cotejar": 8,
+   "sin_cotejar": 14,
+   "cotejo_optico": 10,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1362,9 +1738,14 @@
    "transitorios": [
     "068"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 231,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 14,
+   "cotejo_optico": 10,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1379,9 +1760,14 @@
    "transitorios": [
     "069"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 231,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 14,
+   "cotejo_optico": 10,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1395,9 +1781,14 @@
     "079"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 234,
+   "sin_cotejar": 14,
+   "cotejo_optico": 10,
+   "difieren": 11,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1412,9 +1803,14 @@
    "transitorios": [
     "071"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 234,
+   "sin_cotejar": 14,
+   "cotejo_optico": 10,
+   "difieren": 11,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1429,9 +1825,14 @@
    "transitorios": [
     "072"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 234,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 14,
+   "cotejo_optico": 10,
+   "difieren": 11,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1449,9 +1850,14 @@
    "transitorios": [
     "073"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 234,
+   "sin_cotejar": 18,
+   "cotejo_optico": 10,
+   "difieren": 11,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1466,9 +1872,14 @@
    "transitorios": [
     "074"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 234,
+   "sin_cotejar": 18,
+   "cotejo_optico": 10,
+   "difieren": 11,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1483,9 +1894,14 @@
    "transitorios": [
     "075"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 234,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 11,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1500,9 +1916,14 @@
    "transitorios": [
     "076"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 235,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 11,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1517,9 +1938,14 @@
    "transitorios": [
     "077"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 236,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 11,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1549,9 +1975,14 @@
    "transitorios": [
     "078"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 233,
-   "transitorios_sin_cotejar": 28,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 2,
    "sin_causa": []
   },
   {
@@ -1569,9 +2000,14 @@
    "transitorios": [
     "079"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 228,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 1,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1587,9 +2023,14 @@
    "transitorios": [
     "080"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 228,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 1,
    "sin_causa": []
   },
   {
@@ -1604,9 +2045,14 @@
    "transitorios": [
     "081"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 228,
-   "transitorios_sin_cotejar": 3,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1620,9 +2066,14 @@
     "123"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 227,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1637,9 +2088,14 @@
    "transitorios": [
     "082"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 226,
-   "transitorios_sin_cotejar": 3,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1654,9 +2110,14 @@
    "transitorios": [
     "083"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 226,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1673,9 +2134,14 @@
    "transitorios": [
     "084"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 228,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
+   "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1690,9 +2156,14 @@
    "transitorios": [
     "085"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 228,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1723,9 +2194,14 @@
    "transitorios": [
     "086"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 245,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1740,9 +2216,14 @@
    "transitorios": [
     "087"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 245,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1757,9 +2238,14 @@
    "transitorios": [
     "088"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 246,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1772,9 +2258,14 @@
     "123"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 245,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1789,9 +2280,14 @@
    "transitorios": [
     "089"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 245,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 7,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1806,9 +2302,14 @@
    "transitorios": [
     "090"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 240,
-   "transitorios_sin_cotejar": 3,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1823,9 +2324,14 @@
    "transitorios": [
     "091"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 241,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1840,9 +2346,14 @@
    "transitorios": [
     "092"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 242,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1857,9 +2368,14 @@
    "transitorios": [
     "093"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 243,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1876,9 +2392,14 @@
    "transitorios": [
     "094"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 243,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 1,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1893,9 +2414,14 @@
    "transitorios": [
     "095"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 241,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 1,
    "sin_causa": []
   },
   {
@@ -1910,9 +2436,14 @@
    "transitorios": [
     "096"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 241,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1929,9 +2460,14 @@
    "transitorios": [
     "097"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 244,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1946,9 +2482,14 @@
    "transitorios": [
     "098"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 244,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 9,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1978,9 +2519,14 @@
    "transitorios": [
     "099"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 245,
-   "transitorios_sin_cotejar": 3,
+   "sin_cotejar": 21,
+   "cotejo_optico": 6,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -1995,9 +2541,14 @@
    "transitorios": [
     "100"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 245,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 6,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2012,9 +2563,14 @@
    "transitorios": [
     "101"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 246,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 7,
+   "difieren": 8,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2034,9 +2590,14 @@
    "transitorios": [
     "102"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 251,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2051,9 +2612,14 @@
    "transitorios": [
     "103"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 262,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 14,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 1,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2068,9 +2634,14 @@
    "transitorios": [
     "104"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 262,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 14,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2085,9 +2656,14 @@
    "transitorios": [
     "105"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 264,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 14,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2102,9 +2678,14 @@
    "transitorios": [
     "106"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 264,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 14,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2121,9 +2702,14 @@
    "transitorios": [
     "107"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 264,
-   "transitorios_sin_cotejar": 4,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 14,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2139,9 +2725,14 @@
    "transitorios": [
     "108"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 260,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 14,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2162,9 +2753,14 @@
     "107",
     "109"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 265,
-   "transitorios_sin_cotejar": 5,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 13,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2179,9 +2775,14 @@
    "transitorios": [
     "110"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 261,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 13,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2199,9 +2800,14 @@
    "transitorios": [
     "111"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 255,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 21,
+   "cotejo_optico": 7,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2216,9 +2822,14 @@
    "transitorios": [
     "112"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 254,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 21,
+   "cotejo_optico": 7,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2238,9 +2849,14 @@
    "transitorios": [
     "113"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 246,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 7,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2261,9 +2877,14 @@
    "transitorios": [
     "114"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 271,
-   "transitorios_sin_cotejar": 7,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2278,9 +2899,14 @@
    "transitorios": [
     "115"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 270,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 21,
+   "cotejo_optico": 8,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2296,9 +2922,14 @@
    "transitorios": [
     "116"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 269,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 8,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2313,9 +2944,14 @@
    "transitorios": [
     "117"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 269,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 20,
+   "cotejo_optico": 8,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2338,9 +2974,14 @@
     "115",
     "118"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 280,
-   "transitorios_sin_cotejar": 12,
+   "sin_cotejar": 19,
+   "cotejo_optico": 8,
+   "difieren": 11,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2356,9 +2997,14 @@
    "transitorios": [
     "119"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 278,
-   "transitorios_sin_cotejar": 2,
+   "sin_cotejar": 19,
+   "cotejo_optico": 9,
+   "difieren": 10,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 1,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2373,9 +3019,14 @@
    "transitorios": [
     "120"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 247,
-   "transitorios_sin_cotejar": 5,
+   "sin_cotejar": 16,
+   "cotejo_optico": 7,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2395,9 +3046,14 @@
     "000",
     "121"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 235,
-   "transitorios_sin_cotejar": 3,
+   "sin_cotejar": 15,
+   "cotejo_optico": 5,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 1,
    "sin_causa": []
   },
   {
@@ -2412,9 +3068,14 @@
    "transitorios": [
     "122"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 236,
-   "transitorios_sin_cotejar": 1,
+   "sin_cotejar": 15,
+   "cotejo_optico": 6,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2429,9 +3090,14 @@
    "transitorios": [
     "123"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 238,
-   "transitorios_sin_cotejar": 4,
+   "sin_cotejar": 16,
+   "cotejo_optico": 6,
+   "difieren": 9,
+   "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2447,9 +3113,14 @@
    "transitorios": [
     "124"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 230,
+   "sin_cotejar": 16,
+   "cotejo_optico": 6,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2462,9 +3133,14 @@
     "003"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 231,
+   "sin_cotejar": 17,
+   "cotejo_optico": 6,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2479,9 +3155,14 @@
    "transitorios": [
     "125"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 231,
+   "sin_cotejar": 17,
+   "cotejo_optico": 6,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2498,9 +3179,14 @@
    "transitorios": [
     "126"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 229,
+   "sin_cotejar": 18,
+   "cotejo_optico": 5,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2513,9 +3199,14 @@
     "028"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 229,
+   "sin_cotejar": 18,
+   "cotejo_optico": 5,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2531,9 +3222,14 @@
    "transitorios": [
     "127"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 227,
+   "sin_cotejar": 18,
+   "cotejo_optico": 5,
+   "difieren": 9,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2554,9 +3250,14 @@
    "transitorios": [
     "128"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 208,
+   "sin_cotejar": 17,
+   "cotejo_optico": 5,
+   "difieren": 9,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2575,9 +3276,14 @@
    "transitorios": [
     "129"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 199,
+   "sin_cotejar": 17,
+   "cotejo_optico": 5,
+   "difieren": 8,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2603,9 +3309,14 @@
    "transitorios": [
     "130"
    ],
+   "indice": true,
    "extraido": false,
-   "sin_cotejar": 143,
+   "sin_cotejar": 15,
+   "cotejo_optico": 4,
+   "difieren": 6,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2620,9 +3331,14 @@
    "transitorios": [
     "131"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 140,
+   "sin_cotejar": 15,
+   "cotejo_optico": 4,
+   "difieren": 6,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2637,9 +3353,14 @@
    "transitorios": [
     "132"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 140,
+   "sin_cotejar": 15,
+   "cotejo_optico": 4,
+   "difieren": 6,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2680,9 +3401,14 @@
    "transitorios": [
     "133"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 86,
+   "sin_cotejar": 10,
+   "cotejo_optico": 3,
+   "difieren": 3,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2695,9 +3421,14 @@
     "122"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 87,
+   "sin_cotejar": 11,
+   "cotejo_optico": 3,
+   "difieren": 3,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2712,9 +3443,14 @@
    "transitorios": [
     "134"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 86,
+   "sin_cotejar": 10,
+   "cotejo_optico": 3,
+   "difieren": 3,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2733,9 +3469,14 @@
    "transitorios": [
     "135"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 84,
+   "sin_cotejar": 10,
+   "cotejo_optico": 2,
+   "difieren": 3,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2767,9 +3508,14 @@
    "transitorios": [
     "136"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 70,
+   "sin_cotejar": 8,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2786,9 +3532,14 @@
    "transitorios": [
     "137"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 54,
+   "sin_cotejar": 7,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2802,9 +3553,14 @@
     "137",
     "138"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 54,
+   "sin_cotejar": 7,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2822,9 +3578,14 @@
    "transitorios": [
     "139"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 51,
+   "sin_cotejar": 6,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2842,9 +3603,14 @@
    "transitorios": [
     "140"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 50,
+   "sin_cotejar": 6,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2860,9 +3626,14 @@
    "transitorios": [
     "141"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 49,
+   "sin_cotejar": 6,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2877,9 +3648,14 @@
    "transitorios": [
     "142"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 49,
+   "sin_cotejar": 6,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2894,9 +3670,14 @@
    "transitorios": [
     "143"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 49,
+   "sin_cotejar": 6,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2911,9 +3692,14 @@
    "transitorios": [
     "144"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 48,
+   "sin_cotejar": 5,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2931,9 +3717,14 @@
    "transitorios": [
     "145"
    ],
+   "indice": true,
    "extraido": false,
-   "sin_cotejar": 41,
+   "sin_cotejar": 5,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2948,9 +3739,14 @@
    "transitorios": [
     "146"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 39,
+   "sin_cotejar": 5,
+   "cotejo_optico": 2,
+   "difieren": 1,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2965,9 +3761,14 @@
    "transitorios": [
     "147"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 24,
+   "sin_cotejar": 5,
+   "cotejo_optico": 2,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2982,9 +3783,14 @@
    "transitorios": [
     "148"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 23,
+   "sin_cotejar": 5,
+   "cotejo_optico": 2,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -2997,9 +3803,14 @@
     "004"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 23,
+   "sin_cotejar": 5,
+   "cotejo_optico": 2,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3014,9 +3825,14 @@
    "transitorios": [
     "149"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 23,
+   "sin_cotejar": 5,
+   "cotejo_optico": 2,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3031,9 +3847,14 @@
    "transitorios": [
     "150"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 22,
+   "sin_cotejar": 5,
+   "cotejo_optico": 2,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3052,9 +3873,14 @@
    "transitorios": [
     "151"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 21,
+   "sin_cotejar": 5,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3069,9 +3895,14 @@
    "transitorios": [
     "152"
    ],
+   "indice": true,
    "extraido": false,
-   "sin_cotejar": 21,
+   "sin_cotejar": 5,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3087,9 +3918,14 @@
    "transitorios": [
     "153"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 20,
+   "sin_cotejar": 4,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3104,9 +3940,14 @@
    "transitorios": [
     "154"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 20,
+   "sin_cotejar": 4,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3122,9 +3963,14 @@
    "transitorios": [
     "155"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 18,
+   "sin_cotejar": 4,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3140,9 +3986,14 @@
    "transitorios": [
     "156"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 16,
+   "sin_cotejar": 3,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3156,9 +4007,14 @@
     "137",
     "157"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 16,
+   "sin_cotejar": 3,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3173,9 +4029,14 @@
    "transitorios": [
     "158"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 13,
+   "sin_cotejar": 1,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3190,9 +4051,14 @@
    "transitorios": [
     "159"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 13,
+   "sin_cotejar": 1,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3207,9 +4073,14 @@
    "transitorios": [
     "160"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 13,
+   "sin_cotejar": 1,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3224,9 +4095,14 @@
    "transitorios": [
     "161"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 13,
+   "sin_cotejar": 1,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3241,9 +4117,14 @@
    "transitorios": [
     "162"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 13,
+   "sin_cotejar": 1,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3261,9 +4142,14 @@
    "transitorios": [
     "163"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 10,
+   "sin_cotejar": 0,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3279,9 +4165,14 @@
    "transitorios": [
     "164"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 8,
+   "sin_cotejar": 0,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3296,9 +4187,14 @@
    "transitorios": [
     "165"
    ],
+   "indice": false,
    "extraido": false,
-   "sin_cotejar": 7,
+   "sin_cotejar": 0,
+   "cotejo_optico": 1,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3314,9 +4210,14 @@
    "transitorios": [
     "166"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3331,9 +4232,14 @@
    "transitorios": [
     "167"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3348,9 +4254,14 @@
    "transitorios": [
     "168"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3365,9 +4276,14 @@
    "transitorios": [
     "169"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3383,9 +4299,14 @@
    "transitorios": [
     "170"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3400,9 +4321,14 @@
    "transitorios": [
     "171"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3417,9 +4343,14 @@
    "transitorios": [
     "172"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3434,9 +4365,14 @@
    "transitorios": [
     "173"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3451,9 +4387,14 @@
    "transitorios": [
     "174"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3475,9 +4416,14 @@
    "transitorios": [
     "175"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3492,9 +4438,14 @@
    "transitorios": [
     "176"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3509,9 +4460,14 @@
    "transitorios": [
     "177"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3534,9 +4490,14 @@
    "transitorios": [
     "178"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3556,9 +4517,14 @@
    "transitorios": [
     "179"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3582,9 +4548,14 @@
    "transitorios": [
     "180"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3600,9 +4571,14 @@
    "transitorios": [
     "181"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3617,9 +4593,14 @@
    "transitorios": [
     "182"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3634,9 +4615,14 @@
    "transitorios": [
     "183"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3652,9 +4638,14 @@
    "transitorios": [
     "184"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3669,9 +4660,14 @@
    "transitorios": [
     "185"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3686,9 +4682,14 @@
    "transitorios": [
     "186"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3703,9 +4704,14 @@
    "transitorios": [
     "187"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3718,9 +4724,14 @@
     "016"
    ],
    "transitorios": [],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3734,9 +4745,14 @@
     "165",
     "188"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3756,9 +4772,14 @@
    "transitorios": [
     "189"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3773,9 +4794,14 @@
    "transitorios": [
     "190"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3790,9 +4816,14 @@
    "transitorios": [
     "191"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3807,9 +4838,14 @@
    "transitorios": [
     "192"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3827,9 +4863,14 @@
    "transitorios": [
     "193"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3854,9 +4895,14 @@
    "transitorios": [
     "194"
    ],
+   "indice": true,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3873,9 +4919,14 @@
    "transitorios": [
     "195"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3892,9 +4943,14 @@
    "transitorios": [
     "196"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3910,9 +4966,14 @@
    "transitorios": [
     "197"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3928,9 +4989,14 @@
    "transitorios": [
     "198"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3946,9 +5012,14 @@
    "transitorios": [
     "199"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3963,9 +5034,14 @@
    "transitorios": [
     "200"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3981,9 +5057,14 @@
    "transitorios": [
     "201"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -3998,9 +5079,14 @@
    "transitorios": [
     "202"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4028,9 +5114,14 @@
    "transitorios": [
     "203"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4047,9 +5138,14 @@
    "transitorios": [
     "204"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4064,9 +5160,14 @@
    "transitorios": [
     "205"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4082,9 +5183,14 @@
    "transitorios": [
     "206"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4100,9 +5206,14 @@
    "transitorios": [
     "207"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4124,9 +5235,14 @@
    "transitorios": [
     "208"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4141,9 +5257,14 @@
    "transitorios": [
     "209"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4158,9 +5279,14 @@
    "transitorios": [
     "210"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4175,9 +5301,14 @@
    "transitorios": [
     "211"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4194,9 +5325,14 @@
    "transitorios": [
     "212"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 3,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4211,9 +5347,14 @@
    "transitorios": [
     "213"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4229,9 +5370,14 @@
    "transitorios": [
     "214"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4255,9 +5401,14 @@
    "transitorios": [
     "215"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4302,9 +5453,14 @@
    "transitorios": [
     "216"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4319,9 +5475,14 @@
    "transitorios": [
     "217"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4336,9 +5497,14 @@
    "transitorios": [
     "218"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4353,9 +5519,14 @@
    "transitorios": [
     "219"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4370,9 +5541,14 @@
    "transitorios": [
     "220"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4387,9 +5563,14 @@
    "transitorios": [
     "221"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4408,9 +5589,14 @@
    "transitorios": [
     "222"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4438,9 +5624,14 @@
    "transitorios": [
     "223"
    ],
+   "indice": true,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4456,9 +5647,14 @@
    "transitorios": [
     "224"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4473,9 +5669,14 @@
    "transitorios": [
     "225"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4492,9 +5693,14 @@
    "transitorios": [
     "226"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4560,9 +5766,14 @@
    "transitorios": [
     "227"
    ],
+   "indice": true,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4577,9 +5788,14 @@
    "transitorios": [
     "228"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4594,9 +5810,14 @@
    "transitorios": [
     "229"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4612,9 +5833,14 @@
    "transitorios": [
     "230"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4630,9 +5856,14 @@
    "transitorios": [
     "231"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4649,9 +5880,14 @@
    "transitorios": [
     "232"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4665,9 +5901,14 @@
     "216",
     "233"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4683,9 +5924,14 @@
    "transitorios": [
     "234"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4709,9 +5955,14 @@
    "transitorios": [
     "235"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4726,9 +5977,14 @@
    "transitorios": [
     "236"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4745,9 +6001,14 @@
    "transitorios": [
     "237"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4770,9 +6031,14 @@
    "transitorios": [
     "238"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4787,9 +6053,14 @@
    "transitorios": [
     "239"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4811,9 +6082,14 @@
    "transitorios": [
     "240"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4828,9 +6104,14 @@
    "transitorios": [
     "241"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4845,9 +6126,14 @@
    "transitorios": [
     "242"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4865,9 +6151,14 @@
    "transitorios": [
     "243"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4883,9 +6174,14 @@
    "transitorios": [
     "244"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4901,9 +6197,14 @@
    "transitorios": [
     "245"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4923,9 +6224,14 @@
    "transitorios": [
     "246"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4940,9 +6246,14 @@
    "transitorios": [
     "247"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4957,9 +6268,14 @@
    "transitorios": [
     "248"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4974,9 +6290,14 @@
    "transitorios": [
     "249"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -4991,9 +6312,14 @@
    "transitorios": [
     "250"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5008,9 +6334,14 @@
    "transitorios": [
     "251"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5024,9 +6355,14 @@
     "235",
     "252"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5041,9 +6377,14 @@
    "transitorios": [
     "253"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5059,9 +6400,14 @@
    "transitorios": [
     "254"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5077,9 +6423,14 @@
    "transitorios": [
     "255"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5094,9 +6445,14 @@
    "transitorios": [
     "256"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5109,9 +6465,14 @@
    "transitorios": [
     "257"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5145,9 +6506,14 @@
    "transitorios": [
     "258"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5173,9 +6539,14 @@
    "transitorios": [
     "259"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5190,9 +6561,14 @@
    "transitorios": [
     "260"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5207,9 +6583,14 @@
    "transitorios": [
     "261"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5226,9 +6607,14 @@
    "transitorios": [
     "262"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5244,9 +6630,14 @@
    "transitorios": [
     "263"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5267,9 +6658,14 @@
    "transitorios": [
     "264"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 1,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5285,9 +6681,14 @@
    "transitorios": [
     "265"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5302,9 +6703,14 @@
    "transitorios": [
     "266"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5321,9 +6727,14 @@
    "transitorios": [
     "267"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5351,9 +6762,14 @@
    "transitorios": [
     "268"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5368,9 +6784,14 @@
    "transitorios": [
     "269"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5385,9 +6806,14 @@
    "transitorios": [
     "270"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5403,9 +6829,14 @@
    "transitorios": [
     "271"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5421,9 +6852,14 @@
    "transitorios": [
     "272"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5439,9 +6875,14 @@
    "transitorios": [
     "273"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5461,9 +6902,14 @@
    "transitorios": [
     "274"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5478,9 +6924,14 @@
    "transitorios": [
     "275"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5496,9 +6947,14 @@
    "transitorios": [
     "276"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5513,9 +6969,14 @@
    "transitorios": [
     "277"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5531,9 +6992,14 @@
    "transitorios": [
     "278"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5548,9 +7014,14 @@
    "transitorios": [
     "279"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5565,9 +7036,14 @@
    "transitorios": [
     "280"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5584,9 +7060,14 @@
    "transitorios": [
     "281"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5601,9 +7082,14 @@
    "transitorios": [
     "282"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5625,9 +7111,14 @@
     "258",
     "283"
    ],
+   "indice": false,
    "extraido": false,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5642,9 +7133,14 @@
    "transitorios": [
     "284"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   },
   {
@@ -5661,24 +7157,21 @@
    "transitorios": [
     "285"
    ],
+   "indice": false,
    "extraido": true,
    "sin_cotejar": 0,
+   "cotejo_optico": 0,
+   "difieren": 0,
    "transitorios_sin_cotejar": 0,
+   "transitorios_cotejo_optico": 0,
+   "transitorios_difieren": 0,
    "sin_causa": []
   }
  ],
- "sin_ligar": [
-  "decreto 9 (1931-02-07) sin publicación en la transcripción"
- ],
+ "sin_ligar": [],
  "reformas_omitidas": {
   "027": [
    "1934-03-03"
-  ],
-  "043": [
-   "1931-02-07"
-  ],
-  "045": [
-   "1931-02-07"
   ],
   "073": [
    "1934-12-13",

@@ -75,3 +75,26 @@ def test_un_parrafo_esta_en_su_decreto_sin_la_marca_del_inciso_o_partido_por_el_
                          "Constitución, las cuales no podrán restringirse.", decreto)
     assert not decretos.trae("En los Estados Unidos Mexicanos toda persona gozará de los derechos humanos.", decreto)
     assert not decretos.trae("a. Sobre comercio.", "")
+
+
+def test_el_indice_pone_cada_division_antes_de_su_primer_articulo():
+    rst = ("Título Primero\n--------------\n\nCapítulo I. De las Garantías Individuales\n~~~~~~~~~~~~\n\n"
+           ".. include:: 001.rst\n\n.. include:: 002.rst\n\nCapítulo II. De los Mexicanos\n~~~~~~~~~~~~\n\n"
+           ".. include:: 030.rst\n\nArtículos transitorios\n----------------------\n\n.. include:: T000.rst\n")
+    estructura = r.estructura_de_rst(rst)
+    assert estructura == [("001", "## Título Primero"), ("001", "### Capítulo I. De las Garantías Individuales"),
+                          ("030", "### Capítulo II. De los Mexicanos")]
+    assert r.indice(estructura, {"001": "# Artículo 1o.", "002": "# Artículo 2o.", "030": "# Artículo 30"}) == (
+        "# Constitución Política de los Estados Unidos Mexicanos\n\n## Título Primero\n\n"
+        "### Capítulo I. De las Garantías Individuales\n\n- [Artículo 1o.](articulos/001.md)\n"
+        "- [Artículo 2o.](articulos/002.md)\n\n### Capítulo II. De los Mexicanos\n\n- [Artículo 30](articulos/030.md)\n")
+
+
+def test_una_publicacion_que_la_transcripcion_no_trae_entra_en_su_fecha_con_el_texto_declarado():
+    pasos = [{"fecha": f, "arbol": {}, "indice": None, "estructura": [], "toca": set(), "texto": {}}
+             for f in ("1929-09-06", "1931-12-19")]
+    r.complementar(pasos, [{"fecha": "1931-02-07", "titulo": "Artículos 43 y 45",
+                            "articulos": {"045": ["Los Estados conservan sus límites."]}}])
+    assert [p["fecha"] for p in pasos] == ["1929-09-06", "1931-02-07", "1931-12-19"]
+    assert pasos[1]["toca"] == {"045"} and pasos[1]["propia"]
+    assert r.cuerpo_de_rst(pasos[1]["texto"]["045"]) == ["Los Estados conservan sus límites."]

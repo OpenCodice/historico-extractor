@@ -23,6 +23,7 @@ import bisect
 import collections
 import difflib
 import functools
+import hashlib
 import json
 import os
 import pathlib
@@ -30,7 +31,7 @@ import re
 import shutil
 import subprocess
 
-from . import decretos
+from . import decretos, ocr
 from .cadena import FIRMA, PRIMER_DIA_DE_GIT, _git, _trailers
 
 MESES = {m: n for n, m in enumerate(
@@ -100,6 +101,40 @@ def cuerpo_de_rst(texto: str) -> list[str]:
 
 def transitorios_de_rst(texto: str) -> list[str]:
     return [re.sub(r"^\*\*(.+)\*\*$", r"## \1", p) for p in parrafos_de_rst(texto)]
+
+
+NIVEL = {"-": "##", "~": "###", "^": "####"}
+
+
+def estructura_de_rst(texto: str) -> list[tuple[str, str]]:
+    """Los títulos, capítulos y secciones del articulado, cada uno con la
+    clave del primer artículo que le sigue: (clave, encabezado en Markdown)."""
+    lineas, abiertos, estructura = texto.splitlines(), [], []
+    for linea, subrayado in zip(lineas, lineas[1:] + [""]):
+        if linea.strip() and re.fullmatch(r"([-~^])\1{3,}", subrayado.strip()):
+            if linea.lower().startswith("artículos transitorios"):
+                break
+            abiertos.append(f"{NIVEL[subrayado[0]]} {linea.strip()}")
+        elif m := re.fullmatch(r"\.\. include:: (\d{3})\.rst", linea.strip()):
+            estructura += [(m[1], encabezado) for encabezado in abiertos]
+            abiertos = []
+    return estructura
+
+
+def indice(estructura: list[tuple[str, str]], encabezados: dict[str, str]) -> str:
+    """El índice del articulado: cada división con los artículos que abarca."""
+    abre = collections.defaultdict(list)
+    for clave, encabezado in estructura:
+        abre[clave].append(encabezado)
+    bloques = ["# Constitución Política de los Estados Unidos Mexicanos"]
+    for clave in sorted(encabezados):
+        bloques += abre.pop(clave[:3], [])
+        renglon = f"- [{encabezados[clave].removeprefix('# ')}](articulos/{clave}.md)"
+        if bloques[-1].startswith("- "):
+            bloques[-1] += "\n" + renglon
+        else:
+            bloques.append(renglon)
+    return "\n\n".join(bloques) + "\n"
 
 
 def parrafos_de_md(texto: str) -> tuple[str, list[str]]:
@@ -181,18 +216,32 @@ def leer_transcripcion(repo: pathlib.Path, commit: str) -> list[dict]:
             continue
         sha, cuerpo = bloque.strip().split("\x01", 1)
         m = PUBLICADO.search(cuerpo)
-        arbol = {k: v for k, v in blobs.arbol(sha, "CPEUM/").items() if re.fullmatch(r"T?\d{3}", k)}
+        completo = blobs.arbol(sha, "CPEUM/")
+        arbol = {k: v for k, v in completo.items() if re.fullmatch(r"T?\d{3}", k)}
         if not m or m[2].lower() not in MESES or arbol == anterior:
             anterior = arbol or anterior
             continue
         pasos.append({"sha": sha, "fecha": f"{m[3]}-{MESES[m[2].lower()]:02d}-{int(m[1]):02d}",
-                      "titulo": cuerpo.splitlines()[0], "arbol": arbol,
+                      "titulo": cuerpo.splitlines()[0], "arbol": arbol, "indice": completo.get("cpeum"),
                       "toca": {k for k in arbol if arbol[k] != anterior.get(k)}})
         anterior = arbol
     for p in pasos:
         p["texto"] = {k: blobs.leer(p["arbol"][k]) for k in p["toca"]}
+        p["estructura"] = estructura_de_rst(blobs.leer(p["indice"])) if p["indice"] else []
     blobs.cerrar()
     return pasos
+
+
+def complementar(pasos: list[dict], complementos: list[dict]) -> None:
+    """Mete en su lugar las publicaciones que la transcripción no trae, con el
+    texto declarado (leído del escaneo del decreto)."""
+    for c in complementos:
+        i = max(n for n, p in enumerate(pasos) if p["fecha"] <= c["fecha"])
+        pasos.insert(i + 1, {
+            "sha": None, "fecha": c["fecha"], "titulo": c["titulo"], "propia": True,
+            "arbol": pasos[i]["arbol"], "indice": pasos[i]["indice"], "estructura": pasos[i]["estructura"],
+            "toca": set(c["articulos"]),
+            "texto": {clave: "\n\n".join(parrafos) for clave, parrafos in c["articulos"].items()}})
 
 
 def leer_anclas(repo: pathlib.Path, ref: str, carpeta: str) -> list[dict]:
@@ -393,7 +442,7 @@ def _titulo(paso: dict, cambiados: list[str]) -> str:
     return f"Reforma CPEUM (DOF {paso['fecha']}){cola}"
 
 
-def mensaje(paso: dict, cambios: dict, ancla: dict | None, sin_cotejar: int, transcripcion: dict) -> str:
+def mensaje(paso: dict, cambios: dict, ancla: dict | None, niveles: dict, transcripcion: dict) -> str:
     lineas = [_titulo(paso, sorted(cambios["A"] + cambios["M"] + cambios["D"])), ""]
     if paso["decretos"] and paso["tipo"] == "reforma":
         lineas += [paso["decretos"][0]["titulo"], ""]
@@ -413,18 +462,31 @@ def mensaje(paso: dict, cambios: dict, ancla: dict | None, sin_cotejar: int, tra
                    f"Fuente-Sha256: {ancla['trailers']['Fuente-Sha256']}",
                    f"Extractor: {ancla['trailers']['Extractor']}"]
     else:
-        lineas += ["Verificacion: reconstruido", f"Parrafos-Sin-Cotejar: {sin_cotejar}"]
-    lineas.append(f"Transcripcion: {transcripcion['repo']}@{transcripcion['commit'][:12]}")
+        lineas += ["Verificacion: reconstruido", f"Parrafos-Sin-Cotejar: {niveles['']}"]
+        for nivel, nombre in (("optico", "Cotejo-Optico"), ("difiere", "Distintos-Del-Decreto")):
+            if niveles[nivel]:
+                lineas.append(f"Parrafos-{nombre}: {niveles[nivel]}")
+    lineas.append("Transcripcion: OpenCodice/historico-extractor" if paso.get("propia") else
+                  f"Transcripcion: {transcripcion['repo']}@{transcripcion['commit'][:12]}")
     return "\n".join(lineas) + "\n"
+
+
+def huella(parrafo: str) -> str:
+    return hashlib.sha256(parrafo.encode()).hexdigest()[:16]
 
 
 def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Path, ancla_ref: str,
               cronologia: dict, repo: pathlib.Path, rama: str, pdf_decretos: pathlib.Path | None = None,
-              avisar=print) -> dict:
+              lecturas: pathlib.Path | None = None, juicios: list[dict] = (), avisar=print) -> dict:
     """Deja en `repo` la rama con la cadena completa y devuelve el informe.
     Con `pdf_decretos` (donde se guardan los PDF de los decretos), lo
-    transcrito se coteja contra el decreto que lo publicó."""
+    transcrito se coteja contra el decreto que lo publicó; con `lecturas`
+    (las lecturas ópticas guardadas de los decretos escaneados), contra ellas
+    por parecido. Los `juicios` son los veredictos del agente sobre lo que la
+    lectura óptica no trae letra por letra."""
+    juzgado = {(j["sha256"], j["parrafo"]): j["veredicto"] for j in juicios}
     pasos = leer_transcripcion(origen, transcripcion["commit"])
+    complementar(pasos, transcripcion.get("complementos", []))
     anclas = leer_anclas(anclas_repo, ancla_ref, "cpeum")
     sueltos = ligar_cronologia(pasos, cronologia)
     fechas, cubre, ancla_de = planear(pasos, anclas)
@@ -435,6 +497,8 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
     _git(repo, "symbolic-ref", "HEAD", f"refs/heads/{rama}")
     subprocess.run(["git", "update-ref", "-d", f"refs/heads/{rama}"], cwd=repo, capture_output=True)
     _git(repo, "read-tree", "--empty")
+    for etiqueta in _git(repo, "tag", "-l", "original", "decreto-*").split():
+        _git(repo, "tag", "-d", etiqueta)
     for sobra in repo.iterdir():
         if sobra.name != ".git":
             shutil.rmtree(sobra) if sobra.is_dir() else sobra.unlink()
@@ -444,55 +508,84 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
                "reformas_omitidas": {c: a.omitidas for c, a in articulos.items() if a.omitidas}}
     escrito, publicado, cotejado, transitorio_de = {}, {}, {}, {}
 
-    def en_su_decreto(parrafo: str, nace: int) -> bool:
+    def cotejo(parrafo: str, nace: int) -> str:
+        """`decreto` si la publicación que lo trajo lo tiene letra por letra
+        (en su PDF, en la lectura óptica de su escaneo o a juicio del agente
+        que miró el escaneo), `difiere` si el agente vio otra cosa impresa,
+        `optico` si la lectura solo trae algo que se le parece lo bastante, o
+        cadena vacía."""
         if nace not in publicado:
-            publicado[nace] = ""
-            url = next((a["url"] for a in pasos[nace]["archivos"] if a["formato"] == "pdf"), None)
-            if pdf_decretos and url:
-                archivo, pasos[nace]["sha256"] = decretos.bajar(url, pdf_decretos)
+            publicado[nace] = None
+            archivos = {a["formato"]: a["url"] for a in reversed(pasos[nace]["archivos"])}
+            if pdf_decretos and "pdf" in archivos:
+                archivo, pasos[nace]["sha256"] = decretos.bajar(archivos["pdf"], pdf_decretos)
                 publicado[nace] = decretos.leer(archivo)
+            elif lecturas and "imagen" in archivos:
+                guardada = lecturas / (pathlib.PurePosixPath(archivos["imagen"]).stem + ".json")
+                if guardada.exists():
+                    lectura = json.loads(guardada.read_text(encoding="utf-8"))
+                    pasos[nace]["sha256"] = lectura["sha256"]
+                    publicado[nace] = ocr.Lectura("\n\n".join(lectura["paginas"]))
         if (nace, parrafo) not in cotejado:
-            cotejado[nace, parrafo] = bool(publicado[nace]) and decretos.trae(parrafo, publicado[nace])
+            fuente = publicado[nace]
+            if isinstance(fuente, ocr.Lectura):
+                veredicto = juzgado.get((pasos[nace]["sha256"], huella(parrafo)))
+                cotejado[nace, parrafo] = (
+                    "decreto" if decretos.trae(parrafo, fuente.letras) or veredicto == "igual" else
+                    "difiere" if veredicto == "difiere" else
+                    "optico" if fuente.parecido(parrafo)[0] >= ocr.PARECIDO else "")
+            else:
+                cotejado[nace, parrafo] = "decreto" if fuente and decretos.trae(parrafo, fuente) else ""
         return cotejado[nace, parrafo]
 
     for i, paso in enumerate(pasos):
-        sin_cotejar, sin_causa = 0, []
+        niveles, sin_causa, encabezados = collections.Counter(), [], {}
         for clave, articulo in articulos.items():
             encabezado, parrafos = articulo.texto(i, ancla_de[i])
-            sin_cotejar += sum(1 for p, nace in parrafos if nace is not None and not en_su_decreto(p, nace))
+            niveles.update(cotejo(p, nace) for p, nace in parrafos if nace is not None)
+            encabezados[clave] = encabezado
             contenido = _archivo(encabezado, [p for p, _ in parrafos])
             if escrito.get(clave) != contenido:
                 (repo / "articulos" / f"{clave}.md").write_text(contenido, encoding="utf-8")
                 if i and i not in articulo.eventos:
                     sin_causa.append(clave)
                 escrito[clave] = contenido
-        transitorios_sin_cotejar = 0
+        (repo / "indice.md").write_text(indice(paso["estructura"], encabezados), encoding="utf-8")
+        de_transitorios = collections.Counter()
         for clave in sorted(k for k in paso["toca"] if k.startswith("T")):
             parrafos = transitorios_de_rst(paso["texto"][clave])
             # Un decreto puede reformar los transitorios de otro: cada párrafo
             # se coteja contra la publicación que lo trajo.
-            transitorios_sin_cotejar += sum(
-                1 for p in parrafos
-                if not p.startswith("## ") and not en_su_decreto(p, transitorio_de.setdefault((clave, p), i)))
+            de_transitorios.update(cotejo(p, transitorio_de.setdefault((clave, p), i))
+                                   for p in parrafos if not p.startswith("## "))
             (repo / "transitorios" / f"{clave[1:]}.md").write_text("\n\n".join(parrafos) + "\n", encoding="utf-8")
         _git(repo, "add", "-A")
-        cambios = {"A": [], "M": [], "D": [], "T": []}
+        cambios = {"A": [], "M": [], "D": [], "T": [], "I": []}
         for linea in _git(repo, "diff", "--cached", "--name-status", "--no-renames").splitlines():
             estado, ruta = linea.split("\t")
             ruta = pathlib.PurePosixPath(ruta)
-            cambios["T" if ruta.parent.name == "transitorios" else estado].append(ruta.stem)
+            cambios[{"transitorios": "T", "articulos": estado}.get(ruta.parent.name, "I")].append(ruta.stem)
         extraido = ancla_de[i] is not None and cubre[ancla_de[i]] == i
         fecha = f"{max(paso['fecha'], PRIMER_DIA_DE_GIT)}T12:00:00+00:00"
         _git(repo, "commit", "-q", "--allow-empty", "-m",
-             mensaje(paso, cambios, anclas[ancla_de[i]] if extraido else None, sin_cotejar, transcripcion),
+             mensaje(paso, cambios, anclas[ancla_de[i]] if extraido else None, niveles, transcripcion),
              env={**os.environ, **FIRMA, "GIT_AUTHOR_DATE": fecha, "GIT_COMMITTER_DATE": fecha})
+        # La dirección estable de cada versión es el número que la Cámara le
+        # da al decreto: los hashes cambian si la cadena se regenera.
+        for etiqueta in ["original"] if not i else [f"decreto-{d['numero']:03d}" for d in paso["decretos"]
+                                                    if paso["tipo"] == "reforma"]:
+            _git(repo, "tag", etiqueta)
         informe["pasos"].append({
             "fecha": paso["fecha"], "tipo": paso["tipo"], "decretos": [d["numero"] for d in paso["decretos"]],
             "articulos": sorted(cambios["A"] + cambios["M"] + cambios["D"]), "transitorios": cambios["T"],
-            "extraido": extraido, "sin_cotejar": sin_cotejar, "transitorios_sin_cotejar": transitorios_sin_cotejar,
+            "indice": bool(cambios["I"]),
+            "extraido": extraido, "sin_cotejar": niveles[""], "cotejo_optico": niveles["optico"],
+            "difieren": niveles["difiere"],
+            "transitorios_sin_cotejar": de_transitorios[""], "transitorios_cotejo_optico": de_transitorios["optico"],
+            "transitorios_difieren": de_transitorios["difiere"],
             "sin_causa": sin_causa})
         avisar(f"{paso['fecha']} {paso['tipo']}: {len(informe['pasos'][-1]['articulos'])} artículos,"
-               f" {sin_cotejar} párrafos sin cotejar")
+               f" {niveles['']} párrafos sin cotejar, {niveles['optico']} con cotejo óptico")
     return informe
 
 
@@ -506,7 +599,11 @@ def resumen(informe: dict) -> str:
         f" {extraidos} extraídas, {len(pasos) - extraidos} reconstruidas",
         f"párrafos sin cotejar: máximo {max(p['sin_cotejar'] for p in pasos)},"
         f" en la última reconstruida {next((p['sin_cotejar'] for p in reversed(pasos) if not p['extraido']), 0)}",
-        f"párrafos de transitorios sin cotejar: {sum(p['transitorios_sin_cotejar'] for p in pasos)}",
+        f"párrafos con cotejo óptico: máximo {max(p['cotejo_optico'] for p in pasos)}",
+        f"párrafos distintos de su decreto: máximo {max(p['difieren'] for p in pasos)}",
+        f"párrafos de transitorios: {sum(p['transitorios_sin_cotejar'] for p in pasos)} sin cotejar,"
+        f" {sum(p['transitorios_cotejo_optico'] for p in pasos)} con cotejo óptico,"
+        f" {sum(p['transitorios_difieren'] for p in pasos)} distintos de su decreto",
         f"publicaciones sin cambio: {len(vacios)}",
         f"cambios sin decreto que los cause: {sum(len(c) for _, c in sin_causa)} en {len(sin_causa)} publicaciones",
         f"artículos con reformas que la transcripción omitió: {len(informe['reformas_omitidas'])}",

@@ -38,6 +38,7 @@ Publicacion).
 | `historico/cadena.py` | Por cada versión, en orden: extrae, pasa las compuertas del extractor y hace el commit en la rama del documento, fechado el día del DOF. Continúa una rama a medias si es prefijo del plan con el mismo extractor. |
 | `historico/coherencia.py` | La compuerta de la cadena (ver abajo). |
 | `historico/reconstruccion.py` | La línea del tiempo de la CPEUM desde 1917, un commit por publicación del DOF (ver «Línea del tiempo desde 1917»). |
+| `historico/decretos.py`, `historico/ocr.py`, `lecturas/<clave>/` | El texto de cada decreto para cotejar contra él: los PDF con texto se leen por columnas; los escaneados, por reconocimiento óptico (`python -m historico lecturas cpeum`, solo en macOS), y esa lectura se guarda en `lecturas/` con el sha256 del PDF. |
 | `historico/faltantes.py` | Las publicaciones que anotan los artículos y no tienen versión en la rama. |
 | `historico/reedicion.py` | Prueba, con el texto de los dos PDF, que un cambio sin reforma lo hizo la Cámara. |
 | `almacen/` | El Worker `historico-capturas` (Cloudflare, sobre R2): la copia propia de cada PDF archivado, por su sha256. Leer es público (`GET /{sha256}`, `GET /lista`); guardar pide `HISTORICO_ALMACEN_TOKEN` y el cuerpo tiene que ser un PDF con esa huella. Las tandas leen de ahí antes que de Wayback y guardan lo que bajan (`historico/almacen.py`); `copiar-capturas.yml`, a mano, lleva lo que falte. Se despliega a mano (`npx wrangler deploy` en `almacen/`): este repo no tiene los secrets de Cloudflare. |
@@ -215,9 +216,12 @@ fuentes:
   artículo en la última publicación que cubre un ancla es el del ancla.
 - **Una transcripción pública** de los decretos aplicados uno por uno
   (`lineas.cpeum.transcripcion`: repo y commit fijo). Da la estructura (qué
-  publicación tocó qué párrafo) y el texto de lo que ya no existía en 2006.
-  No converge sola con el texto oficial (omite reformas y normaliza incisos),
-  así que nunca manda sobre un ancla.
+  publicación tocó qué párrafo, y los títulos y capítulos de cada momento) y
+  el texto de lo que ya no existía en 2006. No converge sola con el texto
+  oficial (omite reformas y normaliza incisos), así que nunca manda sobre un
+  ancla. Una publicación que no trae se declara en `complementos`, con el
+  texto leído del escaneo de su decreto (hoy, el decreto 9, de 1931); su
+  commit dice `Transcripcion: OpenCodice/historico-extractor`.
 - **La cronología** de `congreso-mexicano` (`cronologia/cpeum.json`): el
   número, el título y los archivos de cada decreto.
 
@@ -230,9 +234,29 @@ coteja contra el PDF de la publicación que lo trajo (`historico/decretos.py`):
 el texto original de 1917 y los decretos de 1993 en adelante son PDF con
 texto, en columnas, y el párrafo cuenta como cotejado si está ahí letra por
 letra (sin la marca del inciso, que la transcripción normaliza, o partido en
-dos por el membrete de la página). Los decretos de 1921 a 1992 son imágenes:
-lo que nace en ellos y no llega a un ancla es lo único sin cotejar. Los PDF
-se guardan en `capturas/_decretos/`, fuera de git; el commit lleva su sha256.
+dos por el membrete de la página). Los PDF se guardan en
+`capturas/_decretos/`, fuera de git; el commit lleva su sha256.
+
+Los decretos de 1921 a 1992 son imágenes del Diario Oficial. Su lectura
+óptica (`lecturas/cpeum/`) acierta casi todas las letras, pero no todas, así
+que un párrafo que nace en uno de ellos queda en uno de cuatro niveles:
+
+- **cotejado**: la lectura óptica lo trae letra por letra, o un agente que
+  solo juzga lo vio igual en el escaneo;
+- **distinto de su decreto**: el agente leyó otra cosa impresa (el registro
+  dice qué); el texto no se toca, la diferencia se reporta a la transcripción;
+- **cotejo óptico**: la lectura trae al menos el 90 % de sus letras en orden
+  y nadie lo ha juzgado;
+- **sin cotejar**: ni eso (casi siempre, el párrafo no viene en ese decreto).
+
+Los veredictos están en `verificaciones/cpeum-1917.json`, un registro por
+párrafo, ligado al sha256 del escaneo y a la huella del párrafo
+(`reconstruccion.huella`): si cambia cualquiera de los dos, deja de aplicar.
+El agente recibe el párrafo transcrito y el recorte de la página donde la
+lectura óptica lo ubica, y responde `igual`, `difiere` (con cada diferencia)
+o `no_visible`. No cuentan como diferencia la puntuación, las mayúsculas, la
+marca del inciso ni los acentos de las mayúsculas, igual que en el cotejo
+literal.
 
 Entre dos anclas, lo que la Cámara retocó sin reforma (puntuación, acentos,
 notas «sic») no es un cambio de la ley: vale la lectura más reciente hacia
@@ -260,19 +284,32 @@ Transcripcion: ceyusa/cpeum-decretos@<sha>
 Un commit `Verificacion: extraido` lleva en su lugar `Fuente`, `Fuente-Sha256`
 y `Extractor` del ancla; uno cuyo decreto se leyó, `Decreto-Sha256`.
 `Parrafos-Sin-Cotejar` cuenta los párrafos del texto completo en ese commit
-que no vienen de un ancla ni están literales en su decreto.
+que no vienen de un ancla ni están cotejados contra su decreto;
+`Parrafos-Cotejo-Optico` y `Parrafos-Distintos-Del-Decreto`, cuando los hay,
+los de esos niveles.
+
+Cada commit deja además `indice.md` (títulos, capítulos y secciones con sus
+artículos, como estaban en esa fecha) y un tag: `original` el de 1917 y
+`decreto-NNN` el de cada decreto, con el número que le da la Cámara. El tag
+es la dirección estable de una versión; el hash cambia si la cadena se
+regenera.
 
 La compuerta: ningún artículo cambia en una publicación en la que ni la
 transcripción ni las notas de la Cámara dicen que le pasó algo (el comando
 sale con 1). El informe (`coherencia/cpeum-1917.json`) lleva, por
 publicación, sus artículos y cuántos párrafos quedan sin cotejar (del texto
 y de sus transitorios), las reformas que la transcripción omitió y los
-decretos de la cronología que no trae. Medido el 2026-12-18: 296
-publicaciones, 75 extraídas y 221 reconstruidas; la punta es idéntica al
-ancla vigente; sin cotejar, 6 párrafos en 1917, hasta 280 en los ochenta
-(todo lo que traen los decretos escaneados), 24 al cierre de los noventa y
-ninguno desde 2000; de los transitorios, 213 párrafos de decretos escaneados
-y 7 de los posteriores; falta el decreto 9 (1931-02-07).
+decretos de la cronología que no trae. Medido el 2026-12-17: 297
+publicaciones, 75 extraídas y 222 reconstruidas; la punta es idéntica al
+ancla vigente y su índice coincide con los títulos y capítulos de la metadata
+publicada. De los 129 escaneos, 529 párrafos no estaban letra por letra en su
+lectura óptica y pasaron por el agente: 388 iguales, 64 distintos y 77 que el
+recorte no deja ver. En el peor commit (los años treinta) quedan 21 párrafos
+sin cotejar, 14 con cotejo óptico y 19 distintos de su decreto, 49 entre los
+tres; al cierre de los noventa, 5, 2 y 0; desde 2006, ninguno. De los
+transitorios quedan 19 sin cotejar, 9 con cotejo óptico y 16 distintos. La
+transcripción omite reformas de 7 artículos (027, 073, 079, 088, 107, 108,
+135).
 
 ## Commits de datos
 
