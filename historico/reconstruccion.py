@@ -501,13 +501,16 @@ def huella(parrafo: str) -> str:
 
 def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Path, ancla_ref: str,
               cronologia: dict, repo: pathlib.Path, rama: str, pdf_decretos: pathlib.Path | None = None,
-              lecturas: pathlib.Path | None = None, juicios: list[dict] = (), avisar=print) -> dict:
+              lecturas: pathlib.Path | None = None, juicios: list[dict] = (), avisar=print,
+              estructura: pathlib.Path | None = None) -> dict:
     """Deja en `repo` la rama con la cadena completa y devuelve el informe.
     Con `pdf_decretos` (donde se guardan los PDF de los decretos), lo
     transcrito se coteja contra el decreto que lo publicó; con `lecturas`
     (las lecturas ópticas guardadas de los decretos escaneados), contra ellas
     por parecido. Los `juicios` son los veredictos del agente sobre lo que la
-    lectura óptica no trae letra por letra."""
+    lectura óptica no trae letra por letra. Los archivos de `estructura` (el
+    README y la licencia del repo) van en un commit inicial, antes del texto
+    original."""
     juzgado = {(j["sha256"], j["parrafo"]): j["veredicto"] for j in juicios}
     pasos = leer_transcripcion(origen, transcripcion["commit"])
     complementar(pasos, transcripcion.get("complementos", []))
@@ -526,6 +529,13 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
     for sobra in repo.iterdir():
         if sobra.name != ".git":
             shutil.rmtree(sobra) if sobra.is_dir() else sobra.unlink()
+    if estructura:
+        for archivo in sorted(estructura.iterdir()):
+            shutil.copy(archivo, repo / archivo.name)
+        _git(repo, "add", "-A")
+        inicio = f"{PRIMER_DIA_DE_GIT}T12:00:00+00:00"
+        _git(repo, "commit", "-q", "-m", "Estructura del repositorio: licencia y README\n\nTipo: indice\n",
+             env={**os.environ, **FIRMA, "GIT_AUTHOR_DATE": inicio, "GIT_COMMITTER_DATE": inicio})
     (repo / "articulos").mkdir()
     (repo / "transitorios").mkdir()
     informe = {"pasos": [], "sin_ligar": sueltos,

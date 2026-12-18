@@ -16,6 +16,7 @@
     "cpeum": {
       "rama": "cpeum-1917",
       "anclas": "cpeum",
+      "estructura": "lineas/cpeum",
       "transcripcion": {
         "repo": "ceyusa/cpeum-decretos",
         "commit": "a369bbf86a825120608aa1e04f496d01b6b0edf6",

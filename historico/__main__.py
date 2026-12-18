@@ -118,7 +118,8 @@ def main(argv=None) -> int:
         informe = reconstruccion.construir(
             linea["transcripcion"], args.transcripcion, args.anclas, f"origin/{linea['anclas']}",
             json.loads(args.cronologia.read_text(encoding="utf-8")), args.out, linea["rama"], args.decretos,
-            RAIZ / "lecturas" / args.clave, json.loads(juicios.read_text(encoding="utf-8")) if juicios.exists() else [])
+            RAIZ / "lecturas" / args.clave, json.loads(juicios.read_text(encoding="utf-8")) if juicios.exists() else [],
+            estructura=RAIZ / linea["estructura"] if linea.get("estructura") else None)
         if args.json:
             args.json.write_text(json.dumps(informe, ensure_ascii=False, indent=1) + "\n")
         print(reconstruccion.resumen(informe))

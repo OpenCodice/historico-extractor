@@ -298,6 +298,10 @@ publicación, no de las notas), y un tag: `original` el de 1917 y
 es la dirección estable de una versión; el hash cambia si la cadena se
 regenera.
 
+La cadena empieza con un commit `Tipo: indice` que trae el README y la
+licencia del repo (`lineas/cpeum/`, declarado en `lineas.cpeum.estructura`);
+el texto original es el siguiente.
+
 La compuerta: ningún artículo cambia en una publicación en la que ni la
 transcripción ni las notas de la Cámara dicen que le pasó algo (el comando
 sale con 1). El informe (`coherencia/cpeum-1917.json`) lleva, por
