@@ -256,6 +256,139 @@ def leer_transcripcion(repo: pathlib.Path, commit: str) -> list[dict]:
     return pasos
 
 
+ERRATA = re.compile(r"Fe de erratas|Aclaración")
+
+
+def _estado(pasos: list[dict], hasta: int, clave: str) -> list[str]:
+    """Los párrafos del artículo tras la publicación `hasta`."""
+    for paso in reversed(pasos[:hasta + 1]):
+        if clave in paso["toca"]:
+            return cuerpo_de_rst(paso["texto"][clave])
+    raise ValueError(f"el artículo {clave} no existe en la publicación {hasta}")
+
+
+def _poner(paso: dict, clave: str, parrafos: list[str]) -> None:
+    paso["toca"].add(clave)
+    paso["texto"][clave] = "\n\n".join(parrafos)
+
+
+def _unico(parrafos: list[str], cumple, que: str) -> int:
+    indices = [n for n, p in enumerate(parrafos) if cumple(p)]
+    if len(indices) != 1:
+        raise ValueError(f"{que}: {len(indices)} párrafos, se esperaba uno")
+    return indices[0]
+
+
+def _trasladar(base: list[str], antes: list[str], despues: list[str], que: str) -> list[str]:
+    """Aplica sobre `base` lo que cambia de `antes` a `despues`. Solo si ese
+    cambio cae en párrafos que `base` y `antes` comparten."""
+    en_base, salida = _mismo(antes, base), list(base)
+    cambios = [op for op in difflib.SequenceMatcher(None, antes, despues, autojunk=False).get_opcodes()
+               if op[0] != "equal"]
+    for _, i1, i2, j1, j2 in reversed(cambios):
+        if i2 > i1:
+            destino = [en_base.get(i) for i in range(i1, i2)]
+            if None in destino or destino != list(range(destino[0], destino[0] + i2 - i1)):
+                raise ValueError(f"{que}: las dos publicaciones cambian el mismo párrafo")
+            inicio, fin = destino[0], destino[-1] + 1
+        elif i1 and i1 - 1 in en_base:
+            inicio = fin = en_base[i1 - 1] + 1
+        elif i1 in en_base:
+            inicio = fin = en_base[i1]
+        else:
+            raise ValueError(f"{que}: no se sabe dónde cae el párrafo nuevo")
+        salida[inicio:fin] = despues[j1:j2]
+    return salida
+
+
+def ordenar(pasos: list[dict]) -> None:
+    """Pone en orden de fecha las publicaciones que la transcripción trae
+    después de una posterior (una aclaración antes del decreto siguiente).
+    Si las dos tocan el mismo artículo, cada una se queda con sus párrafos."""
+    i = 1
+    while i < len(pasos):
+        if pasos[i]["fecha"] >= pasos[i - 1]["fecha"]:
+            i += 1
+            continue
+        tarde, pronto = pasos[i - 1], pasos[i]
+        que = f"{pronto['fecha']} tras {tarde['fecha']}"
+        if not tarde["estructura"] == pronto["estructura"] == pasos[i - 2]["estructura"]:
+            raise ValueError(f"{que}: cambia la estructura y no se pueden reordenar")
+        for clave in sorted(tarde["toca"] & pronto["toca"]):
+            if clave.startswith("T"):
+                raise ValueError(f"{que}: las dos tocan el transitorio {clave}")
+            final = pronto["texto"][clave]
+            _poner(pronto, clave, _trasladar(_estado(pasos, i - 2, clave), cuerpo_de_rst(tarde["texto"][clave]),
+                                             cuerpo_de_rst(final), f"{que}, artículo {clave}"))
+            tarde["texto"][clave] = final
+        pasos[i - 1], pasos[i] = pronto, tarde
+        i = max(1, i - 1)
+
+
+def corregir(pasos: list[dict], correcciones: list[dict]) -> None:
+    """Un error de copia de la transcripción, declarado con lo que imprimió el
+    DOF: se corrige desde la publicación en que nació. La publicación que
+    solo lo enmendaba deja de tocar el artículo."""
+    for c in correcciones:
+        clave, hechas = c["articulo"], 0
+        for i, paso in enumerate(pasos):
+            if clave not in paso["toca"] or paso["fecha"] < c["desde"]:
+                continue
+            parrafos = cuerpo_de_rst(paso["texto"][clave])
+            hechas += sum(c["dice"] in p for p in parrafos)
+            _poner(paso, clave, [p.replace(c["dice"], c["debe_decir"]) for p in parrafos])
+            if i and cuerpo_de_rst(paso["texto"][clave]) == _estado(pasos, i - 1, clave):
+                paso["toca"].discard(clave)
+                del paso["texto"][clave]
+        if not hechas:
+            raise ValueError(f"corrección del artículo {clave}: la transcripción no dice «{c['dice']}»")
+
+
+def separar_erratas(pasos: list[dict], erratas: list[dict]) -> None:
+    """Una fe de erratas que la transcripción aplicó dentro de su decreto: el
+    decreto vuelve a decir lo que imprimió el DOF y lo enmendado entra en la
+    fecha de la fe de erratas, en su publicación (que se crea si no viene)."""
+    for e in erratas:
+        clave, que = e["articulo"], f"errata del {e['fecha']}, artículo {e['articulo']}"
+        d = _unico(pasos, lambda p: p["fecha"] == e["decreto"] and clave in p["toca"], f"{que}: decreto")
+        enmendado = cuerpo_de_rst(pasos[d]["texto"][clave])
+        impreso = list(enmendado)
+        for dice, debe_decir in e["cambios"]:
+            n = _unico(impreso, lambda p: debe_decir in p, f"{que}: «{debe_decir}»")
+            if impreso[n].count(debe_decir) != 1:
+                raise ValueError(f"{que}: «{debe_decir}» aparece más de una vez")
+            impreso[n] = impreso[n].replace(debe_decir, dice)
+        suyas = [n for n, p in enumerate(pasos) if p["fecha"] == e["fecha"] and ERRATA.match(p["titulo"])]
+        if len(suyas) > 1:
+            raise ValueError(f"{que}: hay {len(suyas)} publicaciones de erratas ese día")
+        if not suyas:
+            previo = max(n for n, p in enumerate(pasos) if p["fecha"] <= e["fecha"])
+            pasos.insert(previo + 1, {
+                "sha": None, "fecha": e["fecha"], "titulo": e["titulo"], "propia": True,
+                "arbol": pasos[previo]["arbol"], "indice": pasos[previo]["indice"],
+                "estructura": pasos[previo]["estructura"], "toca": set(), "texto": {}})
+            suyas = [previo + 1]
+        if any(clave in p["toca"] for p in pasos[d + 1:suyas[0] + 1]):
+            raise ValueError(f"{que}: otra publicación toca el artículo antes de la fe de erratas")
+        _poner(pasos[d], clave, impreso)
+        _poner(pasos[suyas[0]], clave, enmendado)
+
+
+def adelantar(pasos: list[dict], adelantos: list[dict]) -> None:
+    """Un párrafo que la transcripción aplicó con una publicación posterior a
+    la que lo trajo: entra en la suya."""
+    for a in adelantos:
+        clave, que = a["articulo"], f"adelanto al {a['fecha']}, artículo {a['articulo']}"
+        suya = _unico(pasos, lambda p: p["fecha"] == a["fecha"] and not ERRATA.match(p["titulo"]), f"{que}: decreto")
+        otra = _unico(pasos, lambda p: p["fecha"] == a["aplicado"] and clave in p["toca"], f"{que}: aplicado")
+        if clave in pasos[suya]["toca"] or any(clave in p["toca"] for p in pasos[suya + 1:otra]):
+            raise ValueError(f"{que}: el artículo cambia entre las dos publicaciones")
+        parrafos, despues = _estado(pasos, suya - 1, clave), cuerpo_de_rst(pasos[otra]["texto"][clave])
+        empieza = lambda p: p.startswith(a["parrafo"])
+        parrafos[_unico(parrafos, empieza, f"{que}: antes")] = despues[_unico(despues, empieza, f"{que}: después")]
+        _poner(pasos[suya], clave, parrafos)
+
+
 def complementar(pasos: list[dict], complementos: list[dict]) -> None:
     """Mete en su lugar las publicaciones que la transcripción no trae, con el
     texto declarado (leído del escaneo del decreto)."""
@@ -294,7 +427,7 @@ def ligar_cronologia(pasos: list[dict], cronologia: dict) -> list[str]:
     sueltos = []
     pasos[0] |= {"tipo": "alta", "decretos": [], "archivos": cronologia["original"]["publicaciones"][0]["archivos"]}
     for paso in pasos[1:]:
-        es_errata = re.match(r"Fe de erratas|Aclaración", paso["titulo"])
+        es_errata = ERRATA.match(paso["titulo"])
         if es_errata and erratas.get(paso["fecha"]):
             de = erratas[paso["fecha"]]
             paso |= {"tipo": "erratas", "etiqueta": de[0][1]["etiqueta"],
@@ -314,7 +447,8 @@ class Articulo:
     """Un artículo a lo largo de la cadena: sus estados en la transcripción y
     en las anclas, y el texto que le toca en cada publicación."""
 
-    def __init__(self, clave: str, pasos: list[dict], anclas: list[dict], fechas: list[str], cubre: list[int]):
+    def __init__(self, clave: str, pasos: list[dict], anclas: list[dict], fechas: list[str], cubre: list[int],
+                 sin_efecto: frozenset[str] = frozenset()):
         self.clave, self.fechas, self.cubre = clave, fechas, cubre
         self.en, self.estados = [], []
         for i, paso in enumerate(pasos):
@@ -324,7 +458,7 @@ class Articulo:
         self.sigue = [_mismo(a, b) for a, b in zip(self.estados, self.estados[1:])]
         anotadas = set().union(*(fechas_de_notas(a["texto"][clave]) for a in anclas))
         tocadas = {fechas[i] for i in self.en}
-        self.omitidas = sorted(f for f in anotadas - tocadas if fechas[0] < f <= fechas[-1])
+        self.omitidas = sorted(f for f in anotadas - tocadas - sin_efecto if fechas[0] < f <= fechas[-1])
         # La publicación en que cae una reforma que la transcripción omitió:
         # la última de esa fecha o, si no hay, la primera posterior.
         self.paso_omitida = {f: (bisect.bisect_right(fechas, f) - 1 if f in fechas else bisect.bisect_left(fechas, f))
@@ -438,12 +572,11 @@ class Articulo:
 
 
 def planear(pasos: list[dict], anclas: list[dict]) -> tuple[list[str], list[int], list[int | None]]:
-    """Fecha efectiva de cada publicación (la transcripción trae alguna
-    aclaración antes que su decreto), la última publicación que cubre cada
+    """La fecha de cada publicación, la última publicación que cubre cada
     ancla y el ancla que cubre a cada publicación."""
-    fechas = []
-    for paso in pasos:
-        fechas.append(max(paso["fecha"], fechas[-1] if fechas else ""))
+    fechas = [paso["fecha"] for paso in pasos]
+    if fechas != sorted(fechas):
+        raise ValueError("las publicaciones no están en orden de fecha")
     cubre = [bisect.bisect_right(fechas, a["fecha"]) - 1 for a in anclas]
     ancla_de = []
     for i in range(len(pasos)):
@@ -513,11 +646,17 @@ def construir(transcripcion: dict, origen: pathlib.Path, anclas_repo: pathlib.Pa
     original."""
     juzgado = {(j["sha256"], j["parrafo"]): j["veredicto"] for j in juicios}
     pasos = leer_transcripcion(origen, transcripcion["commit"])
+    ordenar(pasos)
+    corregir(pasos, transcripcion.get("correcciones", []))
+    separar_erratas(pasos, transcripcion.get("erratas_en_el_decreto", []))
+    adelantar(pasos, transcripcion.get("aplicado_despues", []))
     complementar(pasos, transcripcion.get("complementos", []))
+    sin_efecto = transcripcion.get("notas_sin_efecto", {})
     anclas = leer_anclas(anclas_repo, ancla_ref, "cpeum")
     sueltos = ligar_cronologia(pasos, cronologia)
     fechas, cubre, ancla_de = planear(pasos, anclas)
-    articulos = {c: Articulo(c, pasos, anclas, fechas, cubre) for c in sorted(anclas[0]["arbol"])}
+    articulos = {c: Articulo(c, pasos, anclas, fechas, cubre, frozenset(sin_efecto.get(c, ())))
+                 for c in sorted(anclas[0]["arbol"])}
     if not (repo / ".git").exists():
         repo.mkdir(parents=True, exist_ok=True)
         _git(repo, "init", "-q")

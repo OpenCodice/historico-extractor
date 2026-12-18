@@ -1,3 +1,4 @@
+import pytest
 from historico import decretos, reconstruccion as r
 
 
@@ -98,6 +99,96 @@ def test_una_publicacion_que_la_transcripcion_no_trae_entra_en_su_fecha_con_el_t
     assert [p["fecha"] for p in pasos] == ["1929-09-06", "1931-02-07", "1931-12-19"]
     assert pasos[1]["toca"] == {"045"} and pasos[1]["propia"]
     assert r.cuerpo_de_rst(pasos[1]["texto"]["045"]) == ["Los Estados conservan sus límites."]
+
+
+def _publicacion(fecha, textos, titulo="Artículo 1"):
+    return {"fecha": fecha, "titulo": titulo, "arbol": {}, "indice": None, "estructura": [], "toca": set(textos),
+            "texto": {k: "\n\n".join(v) for k, v in textos.items()}}
+
+
+def _estados(pasos, clave="001"):
+    return [(p["fecha"], r.cuerpo_de_rst(p["texto"][clave])) for p in pasos if clave in p["toca"]]
+
+
+def test_una_aclaracion_transcrita_antes_del_decreto_siguiente_queda_en_su_fecha():
+    pasos = [_publicacion("1951-02-19", {"001": ["I. Uno.", "II. Dos podrá."]}),
+             _publicacion("1975-03-17", {"001": ["I. Uno.", "II. Dos podrán."], "002": ["Enmendado."]}, "Fe de erratas"),
+             _publicacion("1975-02-17", {"001": ["I. Uno reformado.", "II. Dos podrán."]})]
+    r.ordenar(pasos)
+    assert _estados(pasos) == [("1951-02-19", ["I. Uno.", "II. Dos podrá."]),
+                               ("1975-02-17", ["I. Uno reformado.", "II. Dos podrá."]),
+                               ("1975-03-17", ["I. Uno reformado.", "II. Dos podrán."])]
+    assert pasos[2]["toca"] == {"001", "002"}
+
+
+def test_dos_publicaciones_fuera_de_orden_que_cambian_el_mismo_parrafo_no_se_reordenan():
+    pasos = [_publicacion("1951-02-19", {"001": ["I. Uno."]}),
+             _publicacion("1975-03-17", {"001": ["I. Uno enmendado."]}, "Fe de erratas"),
+             _publicacion("1975-02-17", {"001": ["I. Uno reformado."]})]
+    with pytest.raises(ValueError, match="mismo párrafo"):
+        r.ordenar(pasos)
+
+
+def test_un_error_de_copia_se_corrige_desde_que_nacio_y_quien_lo_enmendaba_ya_no_toca_el_articulo():
+    pasos = [_publicacion("1917-02-05", {"001": ["Otro podrá abstenerse."]}),
+             _publicacion("1951-02-19", {"001": ["Pero podrá abstenerse."]}),
+             _publicacion("1975-03-17", {"001": ["Pero podrán abstenerse."], "002": ["Enmendado."]}, "Fe de erratas")]
+    r.corregir(pasos, [{"articulo": "001", "desde": "1951-02-19", "dice": "podrá abstenerse",
+                        "debe_decir": "podrán abstenerse"}])
+    assert _estados(pasos) == [("1917-02-05", ["Otro podrá abstenerse."]), ("1951-02-19", ["Pero podrán abstenerse."])]
+    assert pasos[2]["toca"] == {"002"}
+    with pytest.raises(ValueError, match="no dice"):
+        r.corregir(pasos, [{"articulo": "001", "desde": "1951-02-19", "dice": "no está", "debe_decir": "x"}])
+
+
+def test_una_errata_aplicada_dentro_del_decreto_vuelve_a_su_fecha():
+    pasos = [_publicacion("1917-02-05", {"001": ["Dotados con aguas."]}),
+             _publicacion("1934-01-10", {"001": ["Dotados con bosques, tierras y aguas."]}),
+             _publicacion("1934-03-22", {"002": ["Otro."]}),
+             _publicacion("1951-02-19", {"002": ["Otro, y más."]}),
+             _publicacion("1951-03-14", {"003": ["Tercero."]}, "Fe de erratas")]
+    r.separar_erratas(pasos, [
+        {"fecha": "1934-03-03", "titulo": "Aclaración", "decreto": "1934-01-10", "articulo": "001",
+         "cambios": [["con terrenos, tierras", "con bosques, tierras"]]},
+        {"fecha": "1951-03-14", "titulo": "Fe de erratas", "decreto": "1951-02-19", "articulo": "002",
+         "cambios": [["Otro y más", "Otro, y más"]]}])
+    assert _estados(pasos) == [("1917-02-05", ["Dotados con aguas."]),
+                               ("1934-01-10", ["Dotados con terrenos, tierras y aguas."]),
+                               ("1934-03-03", ["Dotados con bosques, tierras y aguas."])]
+    assert pasos[2]["propia"] and pasos[2]["titulo"] == "Aclaración"
+    assert _estados(pasos, "002")[1:] == [("1951-02-19", ["Otro y más."]), ("1951-03-14", ["Otro, y más."])]
+    assert pasos[5]["toca"] == {"002", "003"} and not pasos[5].get("propia")
+
+
+def test_una_errata_no_se_separa_si_lo_enmendado_no_esta_una_sola_vez():
+    pasos = [_publicacion("1934-01-10", {"001": ["Con bosques.", "Con bosques también."]})]
+    with pytest.raises(ValueError, match="2 párrafos"):
+        r.separar_erratas(pasos, [{"fecha": "1934-03-03", "titulo": "Aclaración", "decreto": "1934-01-10",
+                                   "articulo": "001", "cambios": [["Con terrenos", "Con bosques"]]}])
+
+
+def test_un_parrafo_aplicado_con_la_publicacion_siguiente_entra_en_la_suya():
+    pasos = [_publicacion("1917-02-05", {"073": ["XXIV. Contaduría.", "XXV. Derogada.", "VI. Jueces."]}),
+             _publicacion("1934-12-13", {"003": ["La educación."]}, "Artículos 3 y 73"),
+             _publicacion("1934-12-15", {"073": ["XXIV. Contaduría.", "XXV. Para establecer escuelas.",
+                                                 "VI. Los Jueces."]})]
+    r.adelantar(pasos, [{"fecha": "1934-12-13", "aplicado": "1934-12-15", "articulo": "073", "parrafo": "XXV. "}])
+    assert _estados(pasos, "073")[1:] == [
+        ("1934-12-13", ["XXIV. Contaduría.", "XXV. Para establecer escuelas.", "VI. Jueces."]),
+        ("1934-12-15", ["XXIV. Contaduría.", "XXV. Para establecer escuelas.", "VI. Los Jueces."])]
+
+
+def test_una_nota_declarada_sin_efecto_no_cuenta_como_reforma_omitida():
+    pasos = [_paso("1917-02-05", {"001": ["Uno."]}), _paso("1995-01-03", {}), _paso("2006-04-07", {})]
+    anclas = [{"fecha": "2006-04-07", "texto": {"001": "# Artículo 1o.\n\nUno.\n\n_Fe de erratas DOF 03-01-1995_"}}]
+    fechas, cubre, _ = r.planear(pasos, anclas)
+    assert r.Articulo("001", pasos, anclas, fechas, cubre).omitidas == ["1995-01-03"]
+    assert r.Articulo("001", pasos, anclas, fechas, cubre, frozenset({"1995-01-03"})).omitidas == []
+
+
+def test_las_publicaciones_fuera_de_orden_no_se_planean():
+    with pytest.raises(ValueError, match="orden de fecha"):
+        r.planear([_paso("1975-03-17", {}), _paso("1975-02-17", {})], [])
 
 
 def test_la_metadata_lleva_titulo_capitulo_y_fechas_de_cada_articulo():

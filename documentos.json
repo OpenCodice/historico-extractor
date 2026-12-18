@@ -33,7 +33,58 @@
               ]
             }
           }
-        ]
+        ],
+        "correcciones": [
+          {
+            "articulo": "107",
+            "desde": "1951-02-19",
+            "dice": "pero podrá abstenerse",
+            "debe_decir": "pero podrán abstenerse"
+          }
+        ],
+        "erratas_en_el_decreto": [
+          {
+            "fecha": "1934-03-03",
+            "titulo": "Aclaración",
+            "decreto": "1934-01-10",
+            "articulo": "027",
+            "cambios": [
+              [
+                "dotados con terrenos, tierras y aguas",
+                "dotados con bosques, tierras y aguas"
+              ]
+            ]
+          },
+          {
+            "fecha": "1951-03-14",
+            "titulo": "Fe de erratas",
+            "decreto": "1951-02-19",
+            "articulo": "073",
+            "cambios": [
+              [
+                "hará un tercer nombramiento que",
+                "hará un tercer nombramiento y que"
+              ],
+              [
+                "someterá a la aprobación de la Cámara de Diputados y",
+                "someterá a la aprobación de la Cámara de Diputados, y"
+              ]
+            ]
+          }
+        ],
+        "aplicado_despues": [
+          {
+            "fecha": "1934-12-13",
+            "aplicado": "1934-12-15",
+            "articulo": "073",
+            "parrafo": "XXV. "
+          }
+        ],
+        "notas_sin_efecto": {
+          "108": [
+            "1995-01-03"
+          ]
+        }
       }
     }
   },

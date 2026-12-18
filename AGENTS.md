@@ -223,6 +223,15 @@ fuentes:
   ancla. Una publicación que no trae se declara en `complementos`, con el
   texto leído del escaneo de su decreto (hoy, el decreto 9, de 1931); su
   commit dice `Transcripcion: OpenCodice/historico-extractor`.
+  Lo demás en que se aparta del DOF también se declara ahí, cada cosa leída
+  del escaneo de su publicación: una fe de erratas que aplicó dentro del
+  decreto (`erratas_en_el_decreto`: el decreto vuelve a decir lo que se
+  imprimió y lo enmendado entra en la fecha de la fe de erratas), un párrafo
+  que aplicó con la publicación siguiente (`aplicado_despues`), un error de
+  copia (`correcciones`) y una nota de la Cámara que no cambia el texto
+  (`notas_sin_efecto`). Las publicaciones que trae fuera de orden de fecha se
+  reordenan solas, y la cadena no se arma si dos de ellas cambian el mismo
+  párrafo.
 - **La cronología** de `congreso-mexicano` (`cronologia/cpeum.json`): el
   número, el título y los archivos de cada decreto.
 
