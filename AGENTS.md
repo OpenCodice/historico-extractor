@@ -445,4 +445,6 @@ extraídas), 227 leyes con más de una versión, 239 versiones que acumulan más
 de una publicación, y ninguna falla. Regenerar da los mismos hashes. En las
 224 uniones entre lo archivado y lo extraído el diff mezcla la reforma con
 las diferencias entre dos versiones del extractor (mediana: 3 artículos).
-Todavía no se publica ni lo usa ningún flujo.
+Los tags están publicados en `OpenCodice/leyes-federales` desde el 2026-12-21
+(GitHub rechaza un push con todos a la vez: van en lotes de 100). Todavía no
+los usa ningún flujo: una reforma nueva no agrega su tag sola.
