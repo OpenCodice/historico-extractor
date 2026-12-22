@@ -70,10 +70,12 @@ def main(argv=None) -> int:
     sp.add_argument("--json", type=pathlib.Path)
 
     sp = sub.add_parser("federales", help="la línea del tiempo de las leyes federales, de lo archivado y lo extraído")
-    sp.add_argument("--historico", type=pathlib.Path, required=True, help="clon del repo de versiones archivadas")
-    sp.add_argument("--extraccion", type=pathlib.Path, required=True, help="clon de leyes-federales")
-    sp.add_argument("--out", type=pathlib.Path, required=True)
+    sp.add_argument("--historico", type=pathlib.Path, help="clon del repo de versiones archivadas")
+    sp.add_argument("--extraccion", type=pathlib.Path, help="clon de leyes-federales")
+    sp.add_argument("--out", type=pathlib.Path, help="repo donde quedan los tags")
     sp.add_argument("--json", type=pathlib.Path)
+    sp.add_argument("--comprobar", type=pathlib.Path, metavar="CLON",
+                    help="en vez de armar, comprueba los tags de ese clon de leyes-federales contra su main")
     sp = sub.add_parser("lecturas", help="lee por reconocimiento óptico los decretos escaneados (solo en macOS)")
     sp.add_argument("clave")
     sp.add_argument("--cronologia", required=True, type=pathlib.Path)
@@ -109,11 +111,14 @@ def main(argv=None) -> int:
         return 0
     if args.orden == "federales":
         from . import federal
-        informe = federal.construir(args.historico, args.extraccion, args.out, "leyes-federales",
-                                    RAIZ / "lineas" / "leyes-federales")
+        if args.comprobar:
+            fallas = federal.comprobar(args.comprobar)
+            print("\n".join(fallas) or "todas las versiones cuadran con main")
+            return 1 if fallas else 0
+        informe = federal.construir(args.historico, args.extraccion, args.out)
         if args.json:
             args.json.write_text(json.dumps(informe, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        return 1 if informe["distintos_de_la_extraccion"] else 0
+        return 1 if informe["fallas"] else 0
     if args.orden == "lecturas":
         cronologia = json.loads(args.cronologia.read_text(encoding="utf-8"))
         for decreto in cronologia["decretos"]:

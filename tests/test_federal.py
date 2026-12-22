@@ -21,9 +21,8 @@ EXTRACCION = [
 
 def test_cada_version_extraida_lleva_el_texto_de_su_ultima_correccion():
     leyes = federal.versiones_extraidas(EXTRACCION)
-    assert [(v["tipo"], v["texto"], v["fecha"]) for v in leyes["lft"]] == [
-        ("alta", "a3", "2026-05-14"), ("reforma", "a5", "2026-12-01")]
-    assert [(v["tipo"], v["texto"]) for v in leyes["lgs"]] == [("alta", "a2"), ("retiro", None)]
+    assert [(v["texto"], v["fecha"]) for v in leyes["lft"]] == [("a3", "2026-05-14"), ("a5", "2026-12-01")]
+    assert "lgs" not in leyes
     assert leyes["lft"][1]["etiqueta"] == "LFT"
 
 
@@ -34,29 +33,35 @@ def test_de_lo_archivado_solo_entra_lo_anterior_a_la_version_del_alta():
     assert [v["texto"] for v in federal.versiones_archivadas(rama, "lft", "LFT", "2026-05-14")] == ["h1", "h2"]
 
 
-def test_las_versiones_de_todas_las_leyes_van_por_fecha_y_la_primera_de_cada_ley_es_su_alta():
-    extraidas = federal.versiones_extraidas(EXTRACCION)
-    archivadas = {"lft": federal.versiones_archivadas(
-        [_c("h1", "2006-01-17", "Versión LFT", Publicacion="2006-01-17")], "lft", "LFT", "2026-05-14")}
-    pasos = federal.planear(extraidas, archivadas)
-    assert [(p["clave"], p["fecha"], p["tipo"], p["extraida"]) for p in pasos] == [
-        ("lft", "2006-01-17", "alta", False), ("lgs", "2024-06-07", "alta", True),
-        ("lft", "2026-05-14", "reforma", True), ("lft", "2026-12-01", "reforma", True),
-        ("lgs", "2026-12-08", "retiro", True)]
+def test_dos_versiones_del_mismo_pdf_son_una_sola_y_queda_la_extraida():
+    archivada = {"clave": "pef", "texto": "h1", "fecha": "2025-11-21", "origen": "notas", "extraida": False,
+                 "fuente": {"Fuente-Sha256": ["ab"]}}
+    extraida = {"clave": "pef", "texto": "a1", "fecha": "2026-11-16", "origen": "portada", "extraida": True,
+                "fuente": {"Fuente-Sha256": ["ab"]}}
+    otra = {**extraida, "texto": "a2", "fecha": "2026-12-01", "fuente": {"Fuente-Sha256": ["cd"]}}
+    assert [(v["texto"], v["fecha"]) for v in federal.serie([archivada], [extraida, otra])] == [
+        ("a1", "2025-11-21"), ("a2", "2026-12-01")]
+
+
+def test_una_version_dice_las_publicaciones_que_acumula():
+    reformas = {"2012-04-09": ["2"], "2012-11-30": ["3"], "2015-06-12": ["4"]}
+    assert federal.publicaciones(reformas, "2006-01-17", "2012-11-30") == ["2012-04-09", "2012-11-30"]
+    assert federal.publicaciones(reformas, "2012-11-30", "2019-05-01") == ["2015-06-12", "2019-05-01"]
 
 
 def test_el_mensaje_dice_de_donde_salio_el_texto():
-    paso = {"clave": "lft", "tipo": "reforma", "fecha": "2012-11-30", "etiqueta": "LFT", "extraida": False,
-            "trailers": {"Publicacion": ["2012-04-09", "2012-11-30"], "Publicacion-Origen": ["notas"],
-                         "Fuente": ["https://web.archive.org/x/LFT.pdf"], "Fuente-Sha256": ["ab"],
-                         "Extractor": ["OpenCodice/fiscal-extractor@17fc8b1"]}}
-    texto = federal.mensaje(paso, {"A": ["003-bis"], "M": ["002", "047"], "D": []})
+    version = {"clave": "lft", "fecha": "2012-11-30", "etiqueta": "LFT", "extraida": False, "origen": "notas",
+               "texto": "h2", "fuente": {"Fuente": ["https://web.archive.org/x/LFT.pdf"], "Fuente-Sha256": ["ab"],
+                                         "Extractor": ["OpenCodice/fiscal-extractor@17fc8b1"]}}
+    texto = federal.mensaje(version, False, ["2012-04-09", "2012-11-30"], 0,
+                            {"A": ["003-bis"], "M": ["002", "047"], "D": []})
     assert texto.splitlines()[0] == "Reforma LFT (DOF 2012-11-30): arts. 2, 3 bis, 47"
     assert "Publicacion: 2012-04-09\nPublicacion: 2012-11-30\nPublicacion-Origen: notas\nMedio: DOF\n" in texto
     assert "Articulos-Adicionados: 003-bis\nArticulos-Modificados: 002, 047\nVerificacion: archivado\n" in texto
     assert texto.endswith("Extractor: OpenCodice/fiscal-extractor@17fc8b1\n")
-    muchos = federal.mensaje(paso, {"A": [], "M": [f"{n:03d}" for n in range(1, 20)], "D": []})
-    assert muchos.splitlines()[0] == "Reforma LFT (DOF 2012-11-30): 19 artículos"
+    primera = federal.mensaje({**version, "extraida": True}, True, ["2012-11-30"], 26, {"A": ["001"], "M": [], "D": []})
+    assert primera.splitlines()[0] == "Primera versión de LFT (DOF 2012-11-30)"
+    assert "Tipo: version\n" in primera and "Reformas-Anteriores: 26\nVerificacion: extraido\nExtraccion: h2\n" in primera
 
 
 def _repo(ruta, commits):
@@ -79,40 +84,39 @@ def _repo(ruta, commits):
     return git
 
 
-def test_la_punta_de_la_cadena_es_la_extraccion_y_la_historia_de_cada_ley_empieza_en_su_archivo(tmp_path):
+def test_cada_ley_es_una_cadena_de_tags_que_termina_en_el_texto_vigente(tmp_path):
     git = _repo(tmp_path / "extraccion", [
-        ("Estructura\n\nTipo: indice", {"README.md": "extracción\n", "LICENSE": "CC0\n"}),
-        ("Alta de LFT\n\nDocumento: lft\nTipo: alta\nPublicacion: 2012-11-30\nFuente: https://x/LFT.pdf",
-         {"lft/001.md": "uno de 2012 mal leido\n", "lft/002.md": "dos nuevo\n", "metadata/lft/reformas.json": "{}\n"}),
+        ("Estructura\n\nTipo: indice", {"README.md": "extracción\n"}),
+        ("Alta de LFT\n\nDocumento: lft\nTipo: alta\nPublicacion: 2012-11-30\nFuente: https://x/LFT.pdf\n"
+         "Fuente-Sha256: p2012\nExtractor: e1",
+         {"lft/001.md": "uno de 2012 mal leido\n", "lft/002.md": "dos nuevo\n",
+          "metadata/lft/reformas.json": '{"2009-05-01": ["001"], "2012-11-30": ["002"]}\n'}),
         ("Alta de LGS\n\nDocumento: lgs\nTipo: alta\nPublicacion: 1984-02-07", {"lgs/001.md": "salud\n"}),
-        ("Corrección de extracción LFT: art. 1\n\nDocumento: lft\nTipo: correccion", {"lft/001.md": "uno de 2012\n"}),
-        ("Registro\n\nTipo: indice", {"fuentes.json": "{}\n"}),
+        ("Corrección de extracción LFT: art. 1\n\nDocumento: lft\nTipo: correccion\nFuente-Sha256: p2012\n"
+         "Extractor: e2", {"lft/001.md": "uno de 2012\n"}),
     ])
     git("update-ref", "refs/remotes/origin/main", "HEAD")
+    correccion = git("rev-parse", "HEAD").strip()
     git = _repo(tmp_path / "historico", [
-        ("Versión LFT (DOF 2006-01-17)\n\nDocumento: lft\nTipo: version\nPublicacion: 2006-01-17",
-         {"lft/001.md": "uno de 2006\n"}),
-        ("Versión LFT (DOF 2012-11-30)\n\nDocumento: lft\nTipo: version\nPublicacion: 2012-11-30",
-         {"lft/001.md": "uno de 2012\n", "lft/002.md": "dos nuevo\n"}),
+        ("Versión LFT (DOF 2006-01-17)\n\nDocumento: lft\nTipo: version\nPublicacion: 2006-01-17\n"
+         "Fuente-Sha256: p2006", {"lft/001.md": "uno de 2006\n"}),
+        ("Versión LFT (DOF 2012-11-29)\n\nDocumento: lft\nTipo: version\nPublicacion: 2012-11-29\n"
+         "Fuente-Sha256: p2012", {"lft/001.md": "uno de 2012 leido de otro modo\n", "lft/002.md": "dos nuevo\n"}),
     ])
     git("update-ref", "refs/remotes/origin/lft", "HEAD")
-    estructura = tmp_path / "estructura"
-    estructura.mkdir()
-    (estructura / "README.md").write_text("línea\n")
-    (estructura / "LICENSE").write_text("CC0\n")
     salida = tmp_path / "salida"
-    informe = federal.construir(tmp_path / "historico", tmp_path / "extraccion", salida, "linea", estructura,
-                                avisar=lambda _: None)
+    informe = federal.construir(tmp_path / "historico", tmp_path / "extraccion", salida, avisar=lambda _: None)
     ver = lambda *a: subprocess.run(["git", *a], cwd=salida, check=True, capture_output=True, text=True).stdout
-    assert informe["distintos_de_la_extraccion"] == []
-    assert ver("log", "--reverse", "--format=%s %ad", "--date=short", "linea").splitlines() == [
-        "Estructura del repositorio: licencia y README 1970-01-02",
-        "Alta de LGS (DOF 1984-02-07) 1984-02-07",
-        "Alta de LFT (DOF 2006-01-17) 2006-01-17",
-        "Reforma LFT (DOF 2012-11-30): arts. 1, 2 2012-11-30",
-        "Registro de fuentes e índices al día 2012-11-30"]
-    assert ver("show", "lft/2006-01-17:lft/001.md") == "uno de 2006\n"
-    assert ver("show", "linea:lft/001.md") == "uno de 2012\n"
-    assert ver("show", "linea:README.md") == "línea\n"
-    assert "Verificacion: extraido\nFuente: https://x/LFT.pdf" in ver("log", "-1", "--format=%B", "lft/2012-11-30")
-    assert "Verificacion: archivado" in ver("log", "-1", "--format=%B", "lft/2006-01-17")
+    assert informe["fallas"] == []
+    assert ver("tag", "-l").split() == ["lft/2006-01-17", "lft/2012-11-30", "lgs/1984-02-07"]
+    assert ver("log", "--format=%s", "lft/2012-11-30").splitlines() == [
+        "Reforma LFT (DOF 2012-11-30): arts. 1, 2", "Primera versión de LFT (DOF 2006-01-17)"]
+    ultimo = ver("log", "-1", "--format=%B", "lft/2012-11-30")
+    assert "Publicacion: 2009-05-01\nPublicacion: 2012-11-30\n" in ultimo
+    assert f"Verificacion: extraido\nExtraccion: {correccion}\nFuente-Sha256: p2012\nExtractor: e2" in ultimo
+    assert ver("rev-parse", "lft/2012-11-30:lft") == ver("rev-parse", "refs/extraccion:lft")
+    assert ver("ls-tree", "-r", "--name-only", "lgs/1984-02-07").split() == ["lgs/001.md"]
+
+    ver("update-ref", "refs/tags/lft/2012-11-30", ver("rev-parse", "lft/2006-01-17").strip())
+    assert federal.comprobar(salida, "refs/extraccion") == [
+        "lft: sus tags no son una sola cadena en orden de fecha"]

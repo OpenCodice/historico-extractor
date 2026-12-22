@@ -408,14 +408,41 @@ cadenas necesitan los clones de ambos extractores junto a este repo, cada uno
 con su `.venv`. Git: directo en `main`, commits en español, sin coautoría de
 asistentes.
 
-## Línea del tiempo de las leyes federales (candidata)
+## Historia de cada ley federal
 
 `python -m historico federales --historico <clon de historico> --extraccion
-<clon de leyes-federales> --out <repo>` arma, sin extraer nada, una sola cadena
-con las versiones de todas las leyes federales por fecha del DOF
-(`historico/federal.py`): de cada ley, las versiones archivadas anteriores a la
-versión con que se dio de alta (`Verificacion: archivado`) y después su alta y
-sus reformas de la extracción vigente, cada una con el texto de su última
-corrección (`Verificacion: extraido`). Un tag `{ley}/{fecha}` por versión. La
-punta tiene que ser, archivo por archivo, la de `leyes-federales`: si no, el
-comando falla. Es una candidata: no se publica ni la usa ningún flujo.
+<clon de leyes-federales> --out <repo>` arma, sin extraer nada, la historia de
+cada ley federal (`historico/federal.py`): una cadena de commits por ley, sin
+rama, con un tag `{ley}/{fecha}` por versión cuyo padre es la versión
+anterior. `main` de `leyes-federales` no cambia, y regenerar una ley no mueve
+las demás.
+
+De cada ley entran las versiones archivadas anteriores a la versión con que
+se dio de alta (`Verificacion: archivado`) y después su alta y sus reformas
+de la extracción vigente, cada una con el texto y la fuente de su última
+corrección (`Verificacion: extraido`, y `Extraccion`: el commit de `main` del
+que sale). El texto es byte a byte el del extractor, con sus notas. Reglas:
+
+- una versión es un PDF: dos seguidas con el mismo `Fuente-Sha256` son una
+  sola, y queda la extraída;
+- el primer commit de una ley no es su alta sino la versión más antigua que
+  se tiene (`Tipo: version`), y dice cuántas reformas traía ya
+  (`Reformas-Anteriores`, de `metadata/{ley}/reformas.json`);
+- una versión lleva una línea `Publicacion` por cada fecha de reforma que
+  trae de más sobre la anterior: más de una dice que no hay copia de las
+  versiones intermedias.
+
+Todo se comprueba con git y nada más: `python -m historico federales
+--comprobar <clon de leyes-federales>` exige que los tags de cada ley sean
+una sola cadena en orden de fecha, que ninguna versión repita el PDF de la
+anterior, que sus publicaciones y sus listas de artículos sean las de
+`reformas.json` y las de su diff, que el árbol de cada versión extraída sea
+el del commit de `main` que nombra, y que la última versión de cada ley sea
+su texto vigente. A mano: `git diff lft/2026-05-14 main -- lft` no da nada.
+
+Medido el 2026-12-21: 1,792 versiones de 325 leyes (1,464 archivadas y 328
+extraídas), 227 leyes con más de una versión, 239 versiones que acumulan más
+de una publicación, y ninguna falla. Regenerar da los mismos hashes. En las
+224 uniones entre lo archivado y lo extraído el diff mezcla la reforma con
+las diferencias entre dos versiones del extractor (mediana: 3 artículos).
+Todavía no se publica ni lo usa ningún flujo.
