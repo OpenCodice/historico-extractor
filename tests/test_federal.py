@@ -120,3 +120,40 @@ def test_cada_ley_es_una_cadena_de_tags_que_termina_en_el_texto_vigente(tmp_path
     ver("update-ref", "refs/tags/lft/2012-11-30", ver("rev-parse", "lft/2006-01-17").strip())
     assert federal.comprobar(salida, "refs/extraccion") == [
         "lft: sus tags no son una sola cadena en orden de fecha"]
+
+
+def test_actualizar_agrega_el_tag_de_una_reforma_nueva_y_no_mueve_los_demas(tmp_path):
+    git = _repo(tmp_path / "datos", [
+        ("Alta de LFT\n\nDocumento: lft\nTipo: alta\nPublicacion: 2012-11-30\nFuente-Sha256: p2012",
+         {"lft/001.md": "uno de 2012\n", "metadata/lft/reformas.json": '{"2012-11-30": ["001"]}\n'}),
+    ])
+    git("update-ref", "refs/remotes/origin/main", "HEAD")
+    _repo(tmp_path / "historico", [
+        ("Versión LFT (DOF 2006-01-17)\n\nDocumento: lft\nTipo: version\nPublicacion: 2006-01-17\n"
+         "Fuente-Sha256: p2006", {"lft/001.md": "uno de 2006\n"}),
+    ])("update-ref", "refs/remotes/origin/lft", "HEAD")
+    federal.construir(tmp_path / "historico", tmp_path / "datos", tmp_path / "salida", avisar=lambda _: None)
+    git("fetch", "-q", str(tmp_path / "salida"), "refs/tags/*:refs/tags/*")
+    antes = git("for-each-ref", "--format=%(refname) %(objectname)", "refs/tags")
+
+    callar = lambda _: None
+    assert federal.actualizar(tmp_path / "datos", avisar=callar)["cambios"] == {
+        "nuevos": [], "borrados": [], "movidos": []}
+
+    (tmp_path / "datos" / "lft" / "001.md").write_text("uno de 2019\n")
+    (tmp_path / "datos" / "metadata" / "lft" / "reformas.json").write_text(
+        '{"2012-11-30": ["001"], "2019-05-01": ["001"]}\n')
+    git("commit", "-qam", "Reforma LFT (DOF 2019-05-01): art. 1\n\nDocumento: lft\nTipo: reforma\n"
+        "Publicacion: 2019-05-01\nFuente-Sha256: p2019")
+    git("update-ref", "refs/remotes/origin/main", "HEAD")
+    informe = federal.actualizar(tmp_path / "datos", avisar=callar)
+    assert informe["fallas"] == []
+    assert informe["cambios"] == {"nuevos": ["lft/2019-05-01"], "borrados": [], "movidos": []}
+    assert git("for-each-ref", "--format=%(refname) %(objectname)", "refs/tags").startswith(antes.strip())
+
+    (tmp_path / "datos" / "lft" / "001.md").write_text("uno de 2019 bien leído\n")
+    git("commit", "-qam", "Corrección de extracción LFT: art. 1\n\nDocumento: lft\nTipo: correccion\n"
+        "Fuente-Sha256: p2019")
+    git("update-ref", "refs/remotes/origin/main", "HEAD")
+    assert federal.actualizar(tmp_path / "datos", avisar=callar)["cambios"] == {
+        "nuevos": [], "borrados": [], "movidos": ["lft/2019-05-01"]}

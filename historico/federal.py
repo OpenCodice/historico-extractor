@@ -174,25 +174,16 @@ def _reformas(repo: pathlib.Path, ref: str, clave: str) -> dict:
     return {} if codigo else json.loads(texto)
 
 
-def construir(historico: pathlib.Path, extraccion: pathlib.Path, repo: pathlib.Path,
-              ref: str = "origin/main", avisar=print) -> dict:
-    """Deja en `repo` los tags de todas las leyes y devuelve el informe."""
-    if not (repo / ".git").exists():
-        repo.mkdir(parents=True, exist_ok=True)
-        _git(repo, "init", "-q")
-    _git(repo, "fetch", "-q", "--no-tags", str(historico.resolve()), "+refs/remotes/origin/*:refs/archivadas/*")
-    _git(repo, "fetch", "-q", "--no-tags", str(extraccion.resolve()), f"+refs/remotes/{ref}:refs/extraccion")
-    viejos = _git(repo, "for-each-ref", "--format=delete %(refname)", "refs/tags")
-    if viejos:
-        subprocess.run(["git", "update-ref", "--stdin"], cwd=repo, input=viejos + "\n", text=True, check=True)
-    extraidas = versiones_extraidas(_commits(repo, "refs/extraccion"))
-    ramas = set(_git(repo, "for-each-ref", "--format=%(refname:lstrip=2)", "refs/archivadas").split())
+def _armar(repo: pathlib.Path, extraccion: str, archivados) -> tuple[dict[str, str], dict]:
+    """Hace los commits de todas las leyes y devuelve el sha que le toca a
+    cada tag y el informe. `archivados(clave)`: los commits de las versiones
+    archivadas de esa ley."""
+    extraidas = versiones_extraidas(_commits(repo, extraccion))
     entorno = {**os.environ, **FIRMA}
-    informe = {"leyes": {}}
+    tags, informe = {}, {"leyes": {}}
     for clave, suyas in sorted(extraidas.items()):
-        archivadas = versiones_archivadas(_commits(repo, f"refs/archivadas/{clave}"), clave, suyas[0]["etiqueta"],
-                                          suyas[0]["fecha"]) if clave in ramas else []
-        reformas = _reformas(repo, "refs/extraccion", clave)
+        archivadas = versiones_archivadas(archivados(clave), clave, suyas[0]["etiqueta"], suyas[0]["fecha"])
+        reformas = _reformas(repo, extraccion, clave)
         padre, arbol, previa, hechas = None, VACIO, None, []
         for v in serie(archivadas, suyas):
             nuevo = _arbol(repo, v["texto"], clave)
@@ -204,26 +195,89 @@ def construir(historico: pathlib.Path, extraccion: pathlib.Path, repo: pathlib.P
             cuando = f"{max(v['fecha'], PRIMER_DIA_DE_GIT)}T12:00:00+00:00"
             padre = _git(repo, "commit-tree", nuevo, *(["-p", padre] if padre else []), "-m", texto,
                          env={**entorno, "GIT_AUTHOR_DATE": cuando, "GIT_COMMITTER_DATE": cuando}).strip()
-            _git(repo, "update-ref", f"refs/tags/{clave}/{v['fecha']}", padre)
+            tags[f"{clave}/{v['fecha']}"] = padre
             hechas.append({"fecha": v["fecha"], "extraida": v["extraida"], "publicaciones": len(fechas),
                            "articulos": sum(map(len, cambios.values())),
                            "union": bool(previa) and v["extraida"] and not previa["extraida"]})
             arbol, previa = nuevo, v
         informe["leyes"][clave] = hechas
+    return tags, informe
+
+
+def _tags(repo: pathlib.Path) -> dict[str, str]:
+    """Los tags de versión que hay en el repo: `{ley}/{fecha}` → sha."""
+    lineas = _git(repo, "for-each-ref", "--format=%(refname:lstrip=2) %(objectname)", "refs/tags").splitlines()
+    return {nombre: sha for nombre, sha in map(str.split, lineas) if re.fullmatch(r".+/\d{4}-\d\d-\d\d", nombre)}
+
+
+def _poner(repo: pathlib.Path, tags: dict[str, str]) -> dict[str, list[str]]:
+    """Deja en el repo exactamente esos tags y dice cuáles cambiaron."""
+    antes = _tags(repo)
+    cambios = {"nuevos": sorted(set(tags) - set(antes)), "borrados": sorted(set(antes) - set(tags)),
+               "movidos": sorted(t for t in set(tags) & set(antes) if tags[t] != antes[t])}
+    ordenes = [f"update {'refs/tags/' + t} {tags[t]}" for t in cambios["nuevos"] + cambios["movidos"]]
+    ordenes += [f"delete refs/tags/{t}" for t in cambios["borrados"]]
+    if ordenes:
+        subprocess.run(["git", "update-ref", "--stdin"], cwd=repo, input="\n".join(ordenes) + "\n", text=True,
+                       check=True)
+    return cambios
+
+
+def construir(historico: pathlib.Path, extraccion: pathlib.Path, repo: pathlib.Path,
+              ref: str = "origin/main", avisar=print) -> dict:
+    """Arma en `repo` la historia de todas las leyes desde las ramas del
+    repo de versiones archivadas, y devuelve el informe."""
+    if not (repo / ".git").exists():
+        repo.mkdir(parents=True, exist_ok=True)
+        _git(repo, "init", "-q")
+    _git(repo, "fetch", "-q", "--no-tags", str(historico.resolve()), "+refs/remotes/origin/*:refs/archivadas/*")
+    _git(repo, "fetch", "-q", "--no-tags", str(extraccion.resolve()), f"+refs/remotes/{ref}:refs/extraccion")
+    ramas = set(_git(repo, "for-each-ref", "--format=%(refname:lstrip=2)", "refs/archivadas").split())
+    tags, informe = _armar(repo, "refs/extraccion",
+                           lambda clave: _commits(repo, f"refs/archivadas/{clave}") if clave in ramas else [])
+    _poner(repo, tags)
     informe["fallas"] = comprobar(repo, "refs/extraccion")
     avisar(resumen(informe))
     return informe
+
+
+def actualizar(repo: pathlib.Path, extraccion: str = "origin/main", avisar=print) -> dict:
+    """Pone al día los tags de un clon del repo de datos con lo que haya
+    entrado a `main`: el tag de cada reforma nueva, la cadena de una ley
+    nueva, y el de una versión cuyo texto corrigió la extracción (su tag se
+    mueve). Las versiones archivadas son las que ya están en sus tags; con lo
+    mismo en `main`, da los mismos hashes y no cambia nada."""
+    puntas = {}
+    for tag, sha in sorted(_tags(repo).items()):
+        puntas[tag.rpartition("/")[0]] = sha
+    archivados = lambda clave: [c for c in _commits(repo, puntas[clave])  # noqa: E731
+                                if _uno(c["trailers"], "Verificacion") == "archivado"] if clave in puntas else []
+    tags, informe = _armar(repo, extraccion, archivados)
+    informe["cambios"] = _poner(repo, tags)
+    informe["fallas"] = comprobar(repo, extraccion)
+    avisar(resumen(informe))
+    return informe
+
+
+POR_PUSH = 100
+
+
+def publicar(repo: pathlib.Path, cambios: dict[str, list[str]], remoto: str = "origin") -> None:
+    """Sube los tags que cambiaron. GitHub rechaza un push con demasiados
+    tags, así que van por lotes."""
+    refs = [f"+refs/tags/{t}:refs/tags/{t}" for t in cambios["nuevos"] + cambios["movidos"]]
+    refs += [f":refs/tags/{t}" for t in cambios["borrados"]]
+    for n in range(0, len(refs), POR_PUSH):
+        _git(repo, "push", "-q", remoto, *refs[n:n + POR_PUSH])
 
 
 def comprobar(repo: pathlib.Path, extraccion: str = "origin/main") -> list[str]:
     """Lo que no cuadra entre los tags y la extracción, leyendo solo git."""
     fallas = []
     tags = collections.defaultdict(list)
-    for linea in _git(repo, "for-each-ref", "--format=%(refname:lstrip=2) %(objectname)", "refs/tags").splitlines():
-        nombre, sha = linea.split()
+    for nombre, sha in _tags(repo).items():
         clave, _, fecha = nombre.rpartition("/")
-        if re.fullmatch(r"\d{4}-\d\d-\d\d", fecha):
-            tags[clave].append((fecha, sha))
+        tags[clave].append((fecha, sha))
     vigentes = versiones_extraidas(_commits(repo, extraccion))
     fallas += [f"{clave}: está en la extracción y no tiene versiones" for clave in sorted(set(vigentes) - set(tags))]
     for clave, suyos in sorted(tags.items()):
@@ -271,4 +325,5 @@ def resumen(informe: dict) -> str:
         f"versiones que acumulan más de una publicación: {sum(v['publicaciones'] > 1 for v in versiones)}",
         f"uniones entre lo archivado y lo extraído: {len(uniones)}, "
         f"con {sum(v['articulos'] for v in uniones)} artículos distintos en total",
-        f"fallas de la comprobación: {len(informe['fallas'])}"] + informe["fallas"][:20])
+        f"fallas de la comprobación: {len(informe['fallas'])}"] + informe["fallas"][:20]
+        + [f"tags {que}: {len(cuales)}" for que, cuales in informe.get("cambios", {}).items()])
